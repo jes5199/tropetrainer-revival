@@ -155,6 +155,41 @@ attributes, **not** lyric notation — the harness inventories only `Verse/@Heb`
 So the open problem is not "classify the codes" but **segment the notation correctly** (where does one
 code/vowel/consonant end and the next begin) — which is the tokenizer below.
 
+## Dynamic capture: the HebChar record (ground truth)
+
+The post-`GetPhonemes` representation is no longer hypothetical — it was **captured live** under
+Wine+gdb by breaking in `Syllabicate` and dumping each `HebChar` object. Raw capture + decoded table:
+`docs/evidence/hebchar-syllabicate-capture.txt` (gdb script alongside; decoder
+`tools/decode-hebchar-capture.py`). Field offsets from `docs/TROPE-TO-VOICE.md` §10.1 were confirmed
+live. The `Cons`/`Vowel`/`VowelSound` fields are Xojo string handles (data pointer at `handle+4` → inline
+`[len][text]`; `uint32` length also at `handle+12`).
+
+What the capture settles:
+
+- **`Syllabicate` runs once per morpheme.** The notation's `/` splits prefixes from stems into separate
+  `HebWord`s; e.g. `B.:]5/R")$I73YT` is syllabified as `B.:` (the prefix, one call) and `R")$IYT` (the
+  stem, another). So morpheme boundaries matter and a tokenizer must split on `/` first.
+- **`StartOfSyllable` gives boundaries directly.** Decoded Genesis words, e.g. `)ELOHIYM` →
+  `):E | LO | HIYM` (e-lo-him); `B.:RFKFH` → `B.: | RF | KFH` (be-ra-chah). This is the per-position
+  oracle the count check alone could not provide.
+- **A char is a nucleus ⟺ its `VowelSound` is non-empty**, and `VowelSound` is the *resolved phonetic
+  vowel* (`AH` patach/qamats, `EY` tsere, `IY` hiriq-yod, `O` holam, `EH` segol, `AX` vocal shewa, `E1`
+  chatef-segol, …), computed by `GetPhonemes`. This is **the real rule** my heuristic approximated.
+- **Vocal vs. silent shewa is decided by `VowelSound`, live-confirmed:** a vocal shewa carries
+  `VowelSound="AX"` with `StartOfSyllable=1` (it *is* a nucleus, e.g. `B.:` in be-ra-chah); a silent
+  shewa has **empty** `VowelSound` and no `StartOfSyllable` (e.g. the `K:` in `RA K:`). This is exactly
+  the `Syllabicate` predicate `VowelSound==""` recovered statically in §10.1 — now proven dynamically.
+
+Consequence for the tokenizer: faithful syllabification is not a function of the raw characters; it
+requires reproducing `GetPhonemes`' `VowelSound` assignment (vowel resolution incl. the vocal/silent-
+shewa and matres decisions). The capture gives both the oracle (`StartOfSyllable`) and the target
+(`VowelSound`) to build and validate that against.
+
+*Capture caveat:* the getter breakpoint (`0x01ea02e3`) fires for char indices `i≥1`; index `0` is
+accessed by another path, so a word's very first char can be missing from the dump (visible as a
+leading non-`*` char on some words). This is a capture artifact, not app behavior; a second breakpoint
+for the `i=0` access would close it.
+
 ## Open items (in priority order)
 1. **Reimplement the tokenizer against the post-`GetPhonemes` HebChar record** (not the raw string):
    dynamically capture `VowelSound` + `StartOfSyllable`/`EndOfSyllable` per char around `GetPhonemes`
