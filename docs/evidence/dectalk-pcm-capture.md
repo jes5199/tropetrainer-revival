@@ -30,4 +30,18 @@ steady 16 KB buffer. (Capture was bounded to 16 buffers ≈ 6.66 s; raise the li
 gdb script: `hebchar`-style (see this directory). winmm addresses are per-process-instance (stable
 while the app runs; recompute `base + RVA` after any restart).
 
-_Live capture by `tropetrainer-revival`. Pairs with `dectalk-speak-breisheet-rishon.txt`._
+## Parity + a non-determinism caveat
+
+`tropetrainer-revival-js`'s emulator, fed the matching `-207` string, reproduces this WAV to **0.998
+waveform correlation across all 6.6 s, with the first 1,492 samples bit-identical**, F0 208 = 208.
+
+The remaining tail divergence is **by-design non-determinism in the original engine — proven by
+observation.** Two *independent fresh syntheses* of the same reading (two separate app launches, both
+pitch-207, both first-play) are **bit-identical for exactly the first 1,492 samples (135 ms), then
+diverge** (81% of later samples differ, mean |Δ| ≈ 44 at a ~5500 peak). So two real captures of the
+same reading disagree past the same boundary the emulator hit. Mechanism: `dtUS.dll` (US002.ttt)
+imports **`GetTickCount`** (KERNEL32) and **`timeGetTime`** (WINMM) — wall-clock-seeded jitter/dither at
+synthesis time. **Bit-parity past the 135 ms deterministic prefix is impossible against the original;**
+validate a reimplementation by correlation (0.998 here), not bit-equality.
+
+_Live capture by `tropetrainer-revival`. Matching string: `dectalk-speak-breisheet-rishon-207.txt`._
