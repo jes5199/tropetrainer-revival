@@ -70,6 +70,7 @@ separate, under `activation-and-crypto/` (see that directory's README).
 | `tools/extract-tefillah.py` | dump Deluxe prayers + services to `data/` from TfTr.db |
 | `tools/inventory-trope-xml.py` | inventory the trope-definition XML attributes |
 | `tools/align-lyrics-notes.py` | align Deluxe prayer lyrics ↔ decoded note events (notation-grammar study) |
+| `tools/tokenize-notation.py` | segment Kinnor Hebrew-ASCII notation into syllables (best-effort; `--eval`) |
 
 ## Extracted content (`data/`)
 - `data/readings.jsonl` — 12,175 verses (text + trope codes + English)

@@ -48,6 +48,37 @@ boundary *positions* must be validated by the per-syllable `<Elem>` alignment, n
 traced `Dur2Frac` keys on *presence of a dot*, so `s.` and `s..` both map; still, a reimplementation
 must not silently rewrite these.
 
+## The syllable tokenizer: what's proven, what's heuristic
+
+`tools/tokenize-notation.py` segments a word into syllables; `--eval` scores its syllable *count*
+against the no-repeat ground truth (1,722 songs). Findings, from most to least certain:
+
+**Proven — the syllable-nucleus set.** A nucleus is a full vowel (`A F E I O U "`), a chatef/reduced
+vowel (`:`+vowel), a **shureq** (`W.`, vav+dagesh = /u/), or a **vocal shewa**. Counting just the first
+three (vowels + chatef + shureq, no shewa) **never exceeds** the true syllable count — 0 overcounts
+over all 1,722 songs — so every one of those is a genuine nucleus. This resolves the earlier
+undercount: the misses were almost all shureqs (e.g. `HAL:LW.` = ha-le-**lu**, `(FL"Y/NW.` = a-lei-**nu**,
+`$AB.:XW./HW.` = sha-be-**chu**-**hu**).
+
+**Proven — shewa is the dominant free variable.** The true count lies between "count no shewas" and
+"count all bare shewas" in **86.8%** of songs, and ~**71%** of bare shewas are vocal. So the model is
+structurally right and the open question is *which* shewas are vocal.
+
+**Heuristic — the vocal/silent rule.** The tool marks a bare shewa **silent** only when it closes a
+syllable (preceded by a vowelled consonant, not doubled, and the next consonant starts a fresh vowel),
+**vocal** otherwise. This is an approximation of the real (vowel-length-dependent) Hebrew rule. With it,
+exact syllable-count match is **~11%** and within ±1 is **~37%**; common words tokenize correctly
+(`HA|L:|LW.`, `(F|L"|YNW.`, `B.:|)O|WCAR` = be-o-tsar, `)F|MAR` = a-mar). The remaining error is two
+named, genuinely hard sub-problems:
+1. **vocal vs. silent shewa** — depends on syllable openness / vowel length, which the app decides in
+   code;
+2. **defective matres lectionis** — e.g. holem written as a bare vav (`Y:HWFH` = ye-**ho**-wah, the `HW`
+   is the vowel), which ~13% of songs need beyond vowels/chatef/shureq/shewa.
+
+The authoritative syllabifier is the executable's own routine; this tool is a documented best-effort
+whose nucleus set is proven and whose shewa/matres rules are explicitly approximate. **It must not be
+treated as byte-exact.**
+
 ## A worked alignment (concrete, no inference beyond the data)
 
 `Or Olam` (YK Shacharit, Nusach Ashkenaz) — 1 verse, 18 syllables, 2 rest elems (`-2`):
@@ -91,9 +122,10 @@ So the open problem is not "classify the codes" but **segment the notation corre
 code/vowel/consonant end and the next begin) — which is the tokenizer below.
 
 ## Open items (in priority order)
-1. **Build the Heb→syllable tokenizer** and validate it against the no-repeat songs — count match
-   (necessary) *and* per-syllable boundary positions against the `<Elem>` stream (sufficient). This is
-   the core deliverable.
+1. **Finish the Heb→syllable tokenizer** (`tools/tokenize-notation.py` is the best-effort start):
+   nail the vocal/silent-shewa rule and defective matres — ideally from the executable's own
+   syllabifier — to push past the current ~11% exact / ~37%-within-1 count match, then validate
+   per-syllable *boundary positions* against the `<Elem>` stream, not just totals.
 2. **Resolve `25`** (the one frequent code still outside the dispatch) and confirm segmentation of
    multi-code literals like `1462` by positional alignment with the `<Elem>` stream.
 3. Confirm `Lyr_Idx = -1` semantics (melisma?) vs `-2` (rest).
