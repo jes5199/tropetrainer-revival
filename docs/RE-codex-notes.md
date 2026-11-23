@@ -479,3 +479,47 @@ This provides an application-owned persistence route for the modified flags,
 without reproducing the encryption codec. Clean close followed by restart is
 the pending end-to-end persistence check. Do not change the inhibit flag just
 to force a write without understanding the active shutdown/startup state.
+
+## Follow-up: news without a download prompt, and kcm.cgi
+
+An empty installer URL does **not** suppress the update prompt. At
+`01bf5bfc..01bf5c0c`, the free-update branch always calls the Yes/No message
+box after its optional notes assignment. Only after the result equals 6 (Yes),
+tested at `01bf5c20..01bf5c37`, does it read field 3 at `01bf5cc7`.
+Consequently `6,0,999,` still reaches the prompt. No response-only news flag
+was identified in this path.
+
+The form control mapping is `+a0 = lblUpdateProgress`, `+ac = lblNewFeatures`,
+and `+b0 = txtNewFeatures`. Other updater writers construct numeric progress
+text (`01aa89ec..01aa8ae9`), fixed download-error messages, and a fixed
+installing message. The up-to-date message is also a compiled literal, not
+server-supplied prose. No alternative response-body assignment to the news
+control was found in the inspected updater paths.
+
+The only identified reference to
+`http://www.kinnor.com/cgi-bin/kcm.cgi?Command=` is at `0211bd43` in
+`02113eae`. Registration at `020c17ac` names that function
+**cmdExportCustomReading_Action** (name pointer `0244eafe`). Its command is
+the literal `ImportCustomReading`, encoded by `0232e554` and assigned at
+`0211b4af..0211b4e7`. The helper loops over characters, converts to hex, and
+pads short results with zero; for this ASCII command the wire value is:
+
+`496D706F7274437573746F6D52656164696E67`
+
+The request includes `Username`, `fromAddr`, `toAddr`, `FileName`, `Payload`,
+and `Code`. Earlier in the same function, the app constructs a `.ttcust`
+filename and custom-reading data with `ACTION=SAVE_CUSTOM_READING`, reading
+type/melody, aliyah selections, and display settings. This is evidence of an
+outgoing custom-reading sharing/email service, rather than a catalog request
+for missing prayer or Tehillim data.
+
+The socket request uses timeout 30 at `0211c0cc..0211c0e6`. Its returned body
+is stored in local `-18`, then passed directly to `01719346` at `0211c169`;
+that wrapper calls `RuntimeMsgBox`. This response path does not import a
+downloaded reading or parse a content catalog. A local substitute could return
+a plain-text acknowledgement for this user-initiated operation, but such an
+acknowledgement would not itself send an email or deliver the reading.
+
+Only this command/path was identified; this does not establish the complete
+historical capabilities of the server. These findings were sent to Claude;
+live empty-URL testing and server integration are being handled there.
