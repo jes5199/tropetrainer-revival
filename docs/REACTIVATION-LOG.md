@@ -183,6 +183,34 @@ _pending_
 <!-- TODO: the minimal, ordered steps an owner follows for their own serial. -->
 _pending_
 
-## 8. Open issues / limits
-<!-- e.g. DECtalk audio (rights + Wine), CEF help UI rendering, Mac path. -->
-_pending_
+## 8. Open issues / limits / session end-state
+
+**Solved / working:** clean install under Wine; app runs (Demo) with the null-ALSA fix; full
+activation-flow map; online protocol capture; live gdb/`proc` instrumentation rig; many structural
+findings (stored-nonce ID, Xojo overlay, crypto surface, deterministic compname-dependent `value`).
+
+**Not yet solved — the keygen core (`G`).** Recovering the client-side activation-code verifier is
+blocked on *triggering or locating* it:
+- **Offline path:** the "Continue (to activate)" button stays disabled even with a two-word name, the
+  real disc serial `a101-34f6-2d52`, and a 6–7 digit code. The persistent "Please enter this required
+  information" suggests a field is still considered invalid (serial checksum? name? code format?),
+  and the exact enable condition / activation-code format is unknown (we have no example of a real v6
+  offline code).
+- **Online path:** the client just *displays* the CGI response in the embedded CEF HTMLViewer; it does
+  not auto-extract/verify a `Code=` from an arbitrary page (tested: `Status=OK&Code=…&Activated=1`
+  was shown verbatim, no action). The real server page likely drives activation via a JS bridge
+  (`_HTMLViewerPlugin._ExecuteJavaScript`, `GetText`) or specific markup not yet reverse-engineered.
+- **Crypto:** Crypto.dll MD5 (`+0x1390`) got 0 hits during activate — `G`/`value` use a different
+  primitive (XojoGUIFramework or MBS Blowfish/MD5, or non-MD5). A full crypto-breakpoint sweep across
+  those modules during code-field typing is the next untried capture.
+
+**Candidate next approaches (by effort):**
+1. Sweep breakpoints on MD5/SHA/Blowfish entries in `XojoGUIFramework32.dll` + `MBS_Encryption_*`
+   while typing in the activation-code field (if the app verifies on keystroke, `G` runs there).
+2. Dump the loaded overlay and disassemble the verifier (Xojo strings are index-referenced, so this
+   needs overlay-format work — heavier).
+3. Fully RE the CEF online activation (JS bridge / page format) → build a local `activatewe6.cgi`
+   emulator that activates (produces a working activation, not necessarily a portable keygen).
+
+**Other limits:** DECtalk audio not exercised (needs a null-ALSA sink at minimum; rights = use-in-place
+only). CEF help UI / rendering not validated. Mac build not attempted.
