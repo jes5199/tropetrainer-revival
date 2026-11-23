@@ -1,0 +1,54 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<Song JustMelody="TRUE" Description="Shabbat Preliminary Service|HaShem Malach - Shab. Preliminary">
+  <Music>
+    <Elem Idx="0" Dur="e" Pitch="g" Lyr_Idx="-1" Motif_Tag="P" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="TRUE"/>
+    <Elem Idx="1" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="TRUE"/>
+    <Elem Idx="2" Dur="q" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="3" Dur="q" Pitch="b" Lyr_Idx="-1" Motif_Tag="{" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="4" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="5" Dur="q" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="6" Dur="e" Pitch="D" Lyr_Idx="-1" Motif_Tag="[" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="7" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="8" Dur="h" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="9" Dur="e" Pitch="a" Lyr_Idx="-1" Motif_Tag="O" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="TRUE" Syl_Start="TRUE" Syl_End="TRUE"/>
+    <Elem Idx="10" Dur="e" Pitch="C" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="TRUE"/>
+    <Elem Idx="11" Dur="h" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="12" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="~" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="13" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="14" Dur="q" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="15" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="X" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="16" Dur="q" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="17" Dur="h" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="18" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="M" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="TRUE" Syl_Start="TRUE" Syl_End="TRUE"/>
+    <Elem Idx="19" Dur="q" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="20" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="21" Dur="h" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="22" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="J" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="TRUE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="23" Dur="q" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="24" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="25" Dur="q" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="26" Dur="e" Pitch="a" Lyr_Idx="-1" Motif_Tag="N" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="27" Dur="q" Pitch="C" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="28" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="29" Dur="h" Pitch="g" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="30" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="*" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="31" Dur="q" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="32" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="33" Dur="q" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="34" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="35" Dur="h" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="36" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="I" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="37" Dur="q" Pitch="D" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="38" Dur="e" Pitch="b" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="39" Dur="h" Pitch="a" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="40" Dur="e" Pitch="D" Lyr_Idx="-1" Motif_Tag="V" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="TRUE" Syl_End="FALSE"/>
+    <Elem Idx="41" Dur="e" Pitch="E" Lyr_Idx="-1" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="42" Dur="q" Pitch="D" Lyr_Idx="-2" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="43" Dur="e" Pitch="b" Lyr_Idx="-2" Motif_Tag="g" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="44" Dur="q" Pitch="D" Lyr_Idx="-2" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+    <Elem Idx="45" Dur="e" Pitch="b" Lyr_Idx="-2" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="46" Dur="e" Pitch="a" Lyr_Idx="-2" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="FALSE" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="FALSE"/>
+    <Elem Idx="47" Dur="h" Pitch="g" Lyr_Idx="-2" Motif_Tag="" Pivot="FALSE" Carry="FALSE" EOP="MINOR" Upbeat="FALSE" Syl_Start="FALSE" Syl_End="TRUE"/>
+  </Music>
+</Song>

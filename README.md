@@ -43,8 +43,10 @@ plaintext. The hard-coded passphrase is `DaLifneiMiAtt`. Decrypt any of them to 
 one verse; `Reading_Text` is a zlib stream of **Kinnor's Hebrew-ASCII notation** — consonants as Latin
 letters/symbols, punctuation for vowels/marks, and **two-digit trope codes** embedded in each word
 (`71` MERCHA, `73` TIPCHA, `74` MUNACH, `75` SILLUQ, `92` ETNACHTA, `00` SOF_PASUK, `35/95` METEG, …).
-`Reading_XLat` is the English translation.
-→ `docs/US004-FORMAT.md`, `docs/CONTENT-INVENTORY.md`, extracted to `data/`.
+`Reading_XLat` is the English translation. The Deluxe `TfTr.db` adds **1,940 prayers** as `<Song>` XML
+that carries the same lyric notation *plus* the decoded note-event stream (`<Elem Dur Pitch Lyr_Idx
+Syl_Start Syl_End …>`) — a parallel corpus for the trope→voice algorithm.
+→ `docs/US004-FORMAT.md`, `docs/TEFILLAH-FORMAT.md`, `docs/CONTENT-INVENTORY.md`, extracted to `data/`.
 
 ### 4. Trope → voice (the chant)
 Each trope code selects a melody from the plaintext `tropedef.xml` (67 styles/traditions: note(s),
@@ -78,24 +80,28 @@ finalized.)
 | `tools/universal-server.py` | activate any request to the max edition; also answers/repurposes the update check |
 | `tools/decrypt-realsql.py` | decrypt US004.ttt / TfTr.db / KinnorP → plain SQLite |
 | `tools/extract-content.py` | dump readings + tutorials to `data/` from US004.ttt |
+| `tools/extract-tefillah.py` | dump Deluxe prayers + services to `data/` from TfTr.db |
 | `tools/inventory-trope-xml.py` | inventory the trope-definition XML attributes |
 
 ## Extracted content (`data/`)
 - `data/readings.jsonl` — 12,175 verses (text + trope codes + English)
 - `data/tutorials/` — 232 lesson pages
+- `data/prayers/` — 1,940 Deluxe prayer `<Song>` definitions (lyric notation + decoded note events)
+- `data/prayers-index.jsonl`, `data/services.json` — prayer metadata + 41 services (2,358 selections)
 - `data/encodings/` — plaintext trope-definition XMLs (`tropedef*.xml`, `tropenames3.xml`, `sedrot.xml`, …)
 
 ## Status
 Done: activation/keygen (v6 + v5), server emulation, edition analysis, DB decryption, full readings
-extraction + formats, trope colors, update/news, and the voice pipeline characterized. Evidence in
-`docs/evidence/`.
-In progress / next: finalize the trope→voice algorithm (units, assimilation, phoneme grammar); the
-per-word working-DB intermediate; decrypt the Deluxe `TfTr.db` (prayer data) when that CD is imaged;
-then the webapp reimplementation (render chant audio from the trope data out of band).
+extraction + formats, **Deluxe prayer/service extraction** (1,940 prayers), trope colors, update/news,
+and the voice pipeline characterized. Evidence in `docs/evidence/`.
+In progress / next: finalize the trope→voice algorithm (units, assimilation, phoneme grammar) — now
+aided by the Deluxe `<Song>` note-event corpus; decode the Hebrew-ASCII notation grammar into
+word/syllable/trope fields (aligning US004 text against the Deluxe `<Elem>` syllable stream); then the
+webapp reimplementation (render chant audio from the trope data out of band).
 
 ## Docs index
 - Activation: `KEYGEN.md`, `ACTIVATION.md`, `RESPONSE-FIELDS.md`, `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`
-- Data & formats: `CONTENT-INVENTORY.md`, `REALSQL-CODEC.md`, `US004-FORMAT.md`
+- Data & formats: `CONTENT-INVENTORY.md`, `REALSQL-CODEC.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`
 - Voice/algorithm: `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
 - UI & services: `TROPE-COLORS.md`, `UPDATES.md`
 - Reverse-engineering notes & history: `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`

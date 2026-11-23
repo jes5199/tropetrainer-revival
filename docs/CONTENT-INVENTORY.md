@@ -13,10 +13,14 @@ not redistribution.
 | file | size | format | encryption | holds |
 |---|---|---|---|---|
 | `Trope Trainer/US004.ttt` | 8,902,656 | REALSQLDatabase (SQLite) | **encrypted**, key `DaLifneiMiAtt` (entropy 8.00) | Torah/Haftarah/Megillot readings: per-word Hebrew text + vowels + trope assignment + music/timing |
-| `Tefillah Trainer/TfTr.db` | 8,225,792 | REALSQLDatabase (SQLite) | **encrypted**, same format (entropy 8.00) | **Deluxe-only** prayer + Tehillim text |
+| `Tefillah Trainer/TfTr.db` | 8,225,792 | REALSQLDatabase (SQLite) | **encrypted**, same format (entropy 8.00) | **Deluxe-only** prayer/service corpus: 1,940 prayers, 41 services |
 
 Both decrypt with `DaLifneiMiAtt` via `REALSQLDatabase.dll` (the engine ships with the app). `US004.ttt`
-is byte-identical between Standard and Deluxe. **Status: decryption + schema dump is the next task.**
+is byte-identical between Standard and Deluxe. **Status: both decrypted and extracted** — US004 →
+`data/readings.jsonl` (`docs/US004-FORMAT.md`); TfTr.db → `data/prayers/` + `data/services.json`
+(`docs/TEFILLAH-FORMAT.md`). The Deluxe prayer `<Song>` XML additionally exposes the decoded
+note-event stream (`<Elem Dur Pitch Lyr_Idx Syl_Start Syl_End …>`), a parallel corpus for the
+trope→voice algorithm.
 
 ## 2. Trope / reading definitions — `Trope Trainer/Encodings/` (all plaintext XML, extractable now)
 
@@ -63,7 +67,8 @@ Chanting audio is **not** stored as files — it's synthesized at playback by DE
    reading record end-to-end (text + trope). *(in progress — this is the current task)*
 2. **Encodings/*.xml** → parse into clean structured data (trope→music table, trope-name table, reading
    catalog). Mostly direct.
-3. **TfTr.db** (when the Deluxe CD arrives tomorrow) → same decryption, prayer/Tehillim text.
+3. **TfTr.db** → ✅ done: decrypted with the same codec, 1,940 prayers + 41 services extracted
+   (`tools/extract-tefillah.py`, `docs/TEFILLAH-FORMAT.md`).
 4. **Intro.mas** → already WAV; keep as-is.
 5. Cross-link: `sedrot.xml` ranges ↔ `US004.ttt` text ↔ `tropedef.xml` melodies ↔ DECtalk (the
    algorithm doc, `docs/TROPE-TO-VOICE.md`).
