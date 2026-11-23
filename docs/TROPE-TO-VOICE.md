@@ -773,3 +773,66 @@ These provide capture points for the selected NOTES object in the surrounding
 melody-processing paths. Syllable allocation, including redistribution of
 upbeats and multi-note runs, is still a separate unresolved step; context
 precedence alone does not establish it.
+
+### 11.3 Allocation trace: numeric duration conversion established
+
+Tracing selected NOTES into `02228e47` identifies the routine containing the
+DURATION reads. This helper is called from the melody-processing path, for
+example at `0229bc2b` and `0229bcf9`. Its full syllable-allocation state
+machine is not yet reconstructed. One downstream conversion is now explicit
+and contradicts the earlier corpus-derived claim that XML duration is always
+a count of 32nd-note units with quarter=8.
+
+At `0223289e` the helper reads a NOTE's DURATION; `022328c4` calls Val,
+`022328e6` converts to integer, and `022328f7` saves it in local -0x174.
+Conditional arithmetic can then change it. The resulting integer is passed
+to `02268066` at `02233b2f`, `022341fe`, and other emission sites. That
+converter returns one duration string using the following explicit cases:
+
+| Integer input to 02268066 | Returned token |
+| --- | --- |
+| 1 | w |
+| 2 | h |
+| 3 | q. |
+| 4–5 | q |
+| 6–7 | e. |
+| 8–11 | e |
+| 12–15 | s. |
+| 16–22 | s |
+| 23–31 | t. |
+| 32–47 | t |
+| 48 and above (signed int32) | f. |
+| 0 or negative | null/empty string handle |
+
+In particular, **10 maps to e**, not a tied q+s. The converter does not split
+an input into multiple events and does not produce milliseconds. Its nominal
+values behave like note denominators (4→quarter, 8→eighth), with explicit
+quantization for other inputs. The surprising upper cases are preserved:
+there are separate >63 and >47 tests, both returning f.; do not replace this
+with an idealized reciprocal or nearest-duration formula.
+
+Evidence: [annotated converter](evidence/duration-encoding-02268066.txt),
+entry `02268066`, return `02268ad2`. Small-input branches begin at
+`02268128`; grouped 9/10/11 at `02268370`; grouped 17–22 at `02268588`;
+upper thresholds at `0226899c` and `022689e5`. This is static evidence; a
+live call/return capture remains useful to cross-check the active path.
+
+This table applies to the **adjusted integer reaching the converter**. It
+does not erase the preceding transformations or prove every raw DURATION
+reaches it unchanged. For the read at `0223289e`, observed transformations
+include a conditional multiplication by 3 (`02232bc6`–`02232c33`) and a
+branch using `Round(d * (1 + k/5))`, versus
+`Round(d * (1 + (k-1)/5))`, where k is local -0xc4
+(`02232c39`–`02232ed4`). The flag/parameter meanings remain unresolved.
+
+The earlier argument that deterministic behavior rules out quantization at
+midpoints was invalid: deterministic tie-breaking is possible. Likewise,
+CONTINUE/EXTRA/Carry/Pivot names alone do not prove a tie-splitting mechanism.
+A captured output quarter at a given tempo does not identify which raw XML
+duration produced it without tracing these transformations.
+
+For a live duration fixture, capture the raw attribute string at `022328b4`,
+the parsed integer at `022328f7` (EAX), and the input to `02268066`
+(`[ESP+4]` at entry), then its returned Xojo string handle in EAX. Pair this
+with the selected context and emitted lyric index before inferring a complete
+syllable-to-note allocation.

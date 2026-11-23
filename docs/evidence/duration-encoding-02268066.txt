@@ -1,0 +1,795 @@
+Annotated static disassembly; v6 saved overlay base 0x015e0000.
+Runtime string/refcount calls annotated; exception metadata may decode as instructions.
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+02268066 <.data+0xc88066>:
+ 2268066:	55                   	push   ebp
+ 2268067:	8b ec                	mov    ebp,esp
+ 2268069:	81 ec 90 00 00 00    	sub    esp,0x90
+ 226806f:	53                   	push   ebx
+ 2268070:	56                   	push   esi
+ 2268071:	89 a5 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],esp
+ 2268077:	8b c5                	mov    eax,ebp
+ 2268079:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 226807c:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 226807f:	33 c0                	xor    eax,eax
+ 2268081:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268084:	88 45 ee             	mov    BYTE PTR [ebp-0x12],al
+ 2268087:	88 45 ec             	mov    BYTE PTR [ebp-0x14],al
+ 226808a:	88 45 ea             	mov    BYTE PTR [ebp-0x16],al
+ 226808d:	88 45 e8             	mov    BYTE PTR [ebp-0x18],al
+ 2268090:	88 45 e6             	mov    BYTE PTR [ebp-0x1a],al
+ 2268093:	88 45 e4             	mov    BYTE PTR [ebp-0x1c],al
+ 2268096:	88 45 e2             	mov    BYTE PTR [ebp-0x1e],al
+ 2268099:	88 45 e0             	mov    BYTE PTR [ebp-0x20],al
+ 226809c:	88 45 de             	mov    BYTE PTR [ebp-0x22],al
+ 226809f:	88 45 dc             	mov    BYTE PTR [ebp-0x24],al
+ 22680a2:	88 45 da             	mov    BYTE PTR [ebp-0x26],al
+ 22680a5:	88 45 d8             	mov    BYTE PTR [ebp-0x28],al
+ 22680a8:	88 45 d6             	mov    BYTE PTR [ebp-0x2a],al
+ 22680ab:	88 45 d4             	mov    BYTE PTR [ebp-0x2c],al
+ 22680ae:	88 45 d2             	mov    BYTE PTR [ebp-0x2e],al
+ 22680b1:	88 45 d0             	mov    BYTE PTR [ebp-0x30],al
+ 22680b4:	88 45 ce             	mov    BYTE PTR [ebp-0x32],al
+ 22680b7:	88 45 cc             	mov    BYTE PTR [ebp-0x34],al
+ 22680ba:	88 45 ca             	mov    BYTE PTR [ebp-0x36],al
+ 22680bd:	88 45 c8             	mov    BYTE PTR [ebp-0x38],al
+ 22680c0:	88 45 c6             	mov    BYTE PTR [ebp-0x3a],al
+ 22680c3:	88 45 c4             	mov    BYTE PTR [ebp-0x3c],al
+ 22680c6:	88 45 c2             	mov    BYTE PTR [ebp-0x3e],al
+ 22680c9:	88 45 c0             	mov    BYTE PTR [ebp-0x40],al
+ 22680cc:	88 45 be             	mov    BYTE PTR [ebp-0x42],al
+ 22680cf:	88 45 bc             	mov    BYTE PTR [ebp-0x44],al
+ 22680d2:	88 45 ba             	mov    BYTE PTR [ebp-0x46],al
+ 22680d5:	88 45 b8             	mov    BYTE PTR [ebp-0x48],al
+ 22680d8:	88 45 b6             	mov    BYTE PTR [ebp-0x4a],al
+ 22680db:	88 45 b4             	mov    BYTE PTR [ebp-0x4c],al
+ 22680de:	88 45 b2             	mov    BYTE PTR [ebp-0x4e],al
+ 22680e1:	88 45 b0             	mov    BYTE PTR [ebp-0x50],al
+ 22680e4:	88 45 ae             	mov    BYTE PTR [ebp-0x52],al
+ 22680e7:	88 45 ac             	mov    BYTE PTR [ebp-0x54],al
+ 22680ea:	88 45 aa             	mov    BYTE PTR [ebp-0x56],al
+ 22680ed:	88 45 a8             	mov    BYTE PTR [ebp-0x58],al
+ 22680f0:	88 45 a6             	mov    BYTE PTR [ebp-0x5a],al
+ 22680f3:	88 45 a4             	mov    BYTE PTR [ebp-0x5c],al
+ 22680f6:	88 45 a2             	mov    BYTE PTR [ebp-0x5e],al
+ 22680f9:	88 45 a0             	mov    BYTE PTR [ebp-0x60],al
+ 22680fc:	88 45 9e             	mov    BYTE PTR [ebp-0x62],al
+ 22680ff:	88 45 9c             	mov    BYTE PTR [ebp-0x64],al
+ 2268102:	88 45 9a             	mov    BYTE PTR [ebp-0x66],al
+ 2268105:	88 45 98             	mov    BYTE PTR [ebp-0x68],al
+ 2268108:	88 45 96             	mov    BYTE PTR [ebp-0x6a],al
+ 226810b:	88 45 94             	mov    BYTE PTR [ebp-0x6c],al
+ 226810e:	88 45 92             	mov    BYTE PTR [ebp-0x6e],al
+ 2268111:	88 45 90             	mov    BYTE PTR [ebp-0x70],al
+ 2268114:	88 45 8e             	mov    BYTE PTR [ebp-0x72],al
+ 2268117:	88 45 8c             	mov    BYTE PTR [ebp-0x74],al
+ 226811a:	88 45 8a             	mov    BYTE PTR [ebp-0x76],al
+ 226811d:	e8 be 99 b4 73       	call   0x75db1ae0 <RuntimeStackCheck>
+ 2268122:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268128:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226812b:	b9 01 00 00 00       	mov    ecx,0x1
+ 2268130:	3b c1                	cmp    eax,ecx
+ 2268132:	0f 94 c2             	sete   dl
+ 2268135:	83 e2 01             	and    edx,0x1
+ 2268138:	88 55 ee             	mov    BYTE PTR [ebp-0x12],dl
+ 226813b:	33 db                	xor    ebx,ebx
+ 226813d:	3b d3                	cmp    edx,ebx
+ 226813f:	0f 84 2c 00 00 00    	je     0x2268171
+ 2268145:	50                   	push   eax
+ 2268146:	50                   	push   eax
+ 2268147:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 226814a:	68 b8 30 3d 02       	push   0x23d30b8 STRING b'w'
+ 226814f:	e8 cc 80 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268154:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 226815a:	33 c0                	xor    eax,eax
+ 226815c:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226815f:	b9 b8 30 3d 02       	mov    ecx,0x23d30b8 STRING b'w'
+ 2268164:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268167:	e9 10 09 00 00       	jmp    0x2268a7c
+ 226816c:	e9 0b 09 00 00       	jmp    0x2268a7c
+ 2268171:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268174:	b9 02 00 00 00       	mov    ecx,0x2
+ 2268179:	3b c1                	cmp    eax,ecx
+ 226817b:	0f 94 c2             	sete   dl
+ 226817e:	83 e2 01             	and    edx,0x1
+ 2268181:	88 55 ec             	mov    BYTE PTR [ebp-0x14],dl
+ 2268184:	33 db                	xor    ebx,ebx
+ 2268186:	3b d3                	cmp    edx,ebx
+ 2268188:	0f 84 2c 00 00 00    	je     0x22681ba
+ 226818e:	50                   	push   eax
+ 226818f:	50                   	push   eax
+ 2268190:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268193:	68 d4 30 3d 02       	push   0x23d30d4 STRING b'h'
+ 2268198:	e8 83 80 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226819d:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 22681a3:	33 c0                	xor    eax,eax
+ 22681a5:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 22681a8:	b9 d4 30 3d 02       	mov    ecx,0x23d30d4 STRING b'h'
+ 22681ad:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 22681b0:	e9 c7 08 00 00       	jmp    0x2268a7c
+ 22681b5:	e9 c2 08 00 00       	jmp    0x2268a7c
+ 22681ba:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 22681bd:	b9 03 00 00 00       	mov    ecx,0x3
+ 22681c2:	3b c1                	cmp    eax,ecx
+ 22681c4:	0f 94 c2             	sete   dl
+ 22681c7:	83 e2 01             	and    edx,0x1
+ 22681ca:	88 55 ea             	mov    BYTE PTR [ebp-0x16],dl
+ 22681cd:	33 db                	xor    ebx,ebx
+ 22681cf:	3b d3                	cmp    edx,ebx
+ 22681d1:	0f 84 2c 00 00 00    	je     0x2268203
+ 22681d7:	50                   	push   eax
+ 22681d8:	50                   	push   eax
+ 22681d9:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 22681dc:	68 f0 42 3d 02       	push   0x23d42f0 STRING b'q.'
+ 22681e1:	e8 3a 80 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 22681e6:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 22681ec:	33 c0                	xor    eax,eax
+ 22681ee:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 22681f1:	b9 f0 42 3d 02       	mov    ecx,0x23d42f0 STRING b'q.'
+ 22681f6:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 22681f9:	e9 7e 08 00 00       	jmp    0x2268a7c
+ 22681fe:	e9 79 08 00 00       	jmp    0x2268a7c
+ 2268203:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268206:	b9 04 00 00 00       	mov    ecx,0x4
+ 226820b:	3b c1                	cmp    eax,ecx
+ 226820d:	0f 94 c2             	sete   dl
+ 2268210:	83 e2 01             	and    edx,0x1
+ 2268213:	88 55 e8             	mov    BYTE PTR [ebp-0x18],dl
+ 2268216:	33 db                	xor    ebx,ebx
+ 2268218:	3b d3                	cmp    edx,ebx
+ 226821a:	0f 84 2c 00 00 00    	je     0x226824c
+ 2268220:	50                   	push   eax
+ 2268221:	50                   	push   eax
+ 2268222:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268225:	68 0c 31 3d 02       	push   0x23d310c STRING b'q'
+ 226822a:	e8 f1 7f b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226822f:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268235:	33 c0                	xor    eax,eax
+ 2268237:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226823a:	b9 0c 31 3d 02       	mov    ecx,0x23d310c STRING b'q'
+ 226823f:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268242:	e9 35 08 00 00       	jmp    0x2268a7c
+ 2268247:	e9 30 08 00 00       	jmp    0x2268a7c
+ 226824c:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226824f:	b9 05 00 00 00       	mov    ecx,0x5
+ 2268254:	3b c1                	cmp    eax,ecx
+ 2268256:	0f 94 c2             	sete   dl
+ 2268259:	83 e2 01             	and    edx,0x1
+ 226825c:	88 55 e6             	mov    BYTE PTR [ebp-0x1a],dl
+ 226825f:	33 db                	xor    ebx,ebx
+ 2268261:	3b d3                	cmp    edx,ebx
+ 2268263:	0f 84 2c 00 00 00    	je     0x2268295
+ 2268269:	50                   	push   eax
+ 226826a:	50                   	push   eax
+ 226826b:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 226826e:	68 0c 31 3d 02       	push   0x23d310c STRING b'q'
+ 2268273:	e8 a8 7f b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268278:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 226827e:	33 c0                	xor    eax,eax
+ 2268280:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268283:	b9 0c 31 3d 02       	mov    ecx,0x23d310c STRING b'q'
+ 2268288:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 226828b:	e9 ec 07 00 00       	jmp    0x2268a7c
+ 2268290:	e9 e7 07 00 00       	jmp    0x2268a7c
+ 2268295:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268298:	b9 06 00 00 00       	mov    ecx,0x6
+ 226829d:	3b c1                	cmp    eax,ecx
+ 226829f:	0f 94 c2             	sete   dl
+ 22682a2:	83 e2 01             	and    edx,0x1
+ 22682a5:	88 55 e4             	mov    BYTE PTR [ebp-0x1c],dl
+ 22682a8:	33 db                	xor    ebx,ebx
+ 22682aa:	3b d3                	cmp    edx,ebx
+ 22682ac:	0f 84 2c 00 00 00    	je     0x22682de
+ 22682b2:	50                   	push   eax
+ 22682b3:	50                   	push   eax
+ 22682b4:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 22682b7:	68 0c 43 3d 02       	push   0x23d430c STRING b'e.'
+ 22682bc:	e8 5f 7f b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 22682c1:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 22682c7:	33 c0                	xor    eax,eax
+ 22682c9:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 22682cc:	b9 0c 43 3d 02       	mov    ecx,0x23d430c STRING b'e.'
+ 22682d1:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 22682d4:	e9 a3 07 00 00       	jmp    0x2268a7c
+ 22682d9:	e9 9e 07 00 00       	jmp    0x2268a7c
+ 22682de:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 22682e1:	b9 07 00 00 00       	mov    ecx,0x7
+ 22682e6:	3b c1                	cmp    eax,ecx
+ 22682e8:	0f 94 c2             	sete   dl
+ 22682eb:	83 e2 01             	and    edx,0x1
+ 22682ee:	88 55 e2             	mov    BYTE PTR [ebp-0x1e],dl
+ 22682f1:	33 db                	xor    ebx,ebx
+ 22682f3:	3b d3                	cmp    edx,ebx
+ 22682f5:	0f 84 2c 00 00 00    	je     0x2268327
+ 22682fb:	50                   	push   eax
+ 22682fc:	50                   	push   eax
+ 22682fd:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268300:	68 0c 43 3d 02       	push   0x23d430c STRING b'e.'
+ 2268305:	e8 16 7f b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226830a:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268310:	33 c0                	xor    eax,eax
+ 2268312:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268315:	b9 0c 43 3d 02       	mov    ecx,0x23d430c STRING b'e.'
+ 226831a:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 226831d:	e9 5a 07 00 00       	jmp    0x2268a7c
+ 2268322:	e9 55 07 00 00       	jmp    0x2268a7c
+ 2268327:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226832a:	b9 08 00 00 00       	mov    ecx,0x8
+ 226832f:	3b c1                	cmp    eax,ecx
+ 2268331:	0f 94 c2             	sete   dl
+ 2268334:	83 e2 01             	and    edx,0x1
+ 2268337:	88 55 e0             	mov    BYTE PTR [ebp-0x20],dl
+ 226833a:	33 db                	xor    ebx,ebx
+ 226833c:	3b d3                	cmp    edx,ebx
+ 226833e:	0f 84 2c 00 00 00    	je     0x2268370
+ 2268344:	50                   	push   eax
+ 2268345:	50                   	push   eax
+ 2268346:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268349:	68 74 11 3c 02       	push   0x23c1174 STRING b'e'
+ 226834e:	e8 cd 7e b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268353:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268359:	33 c0                	xor    eax,eax
+ 226835b:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226835e:	b9 74 11 3c 02       	mov    ecx,0x23c1174 STRING b'e'
+ 2268363:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268366:	e9 11 07 00 00       	jmp    0x2268a7c
+ 226836b:	e9 0c 07 00 00       	jmp    0x2268a7c
+ 2268370:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268373:	b9 09 00 00 00       	mov    ecx,0x9
+ 2268378:	3b c1                	cmp    eax,ecx
+ 226837a:	0f 94 c2             	sete   dl
+ 226837d:	83 e2 01             	and    edx,0x1
+ 2268380:	88 55 de             	mov    BYTE PTR [ebp-0x22],dl
+ 2268383:	33 db                	xor    ebx,ebx
+ 2268385:	3b d3                	cmp    edx,ebx
+ 2268387:	0f 85 20 00 00 00    	jne    0x22683ad
+ 226838d:	be 0a 00 00 00       	mov    esi,0xa
+ 2268392:	3b c6                	cmp    eax,esi
+ 2268394:	0f 94 c1             	sete   cl
+ 2268397:	83 e1 01             	and    ecx,0x1
+ 226839a:	88 4d dc             	mov    BYTE PTR [ebp-0x24],cl
+ 226839d:	3b cb                	cmp    ecx,ebx
+ 226839f:	0f 85 08 00 00 00    	jne    0x22683ad
+ 22683a5:	88 5d da             	mov    BYTE PTR [ebp-0x26],bl
+ 22683a8:	e9 08 00 00 00       	jmp    0x22683b5
+ 22683ad:	b8 01 00 00 00       	mov    eax,0x1
+ 22683b2:	88 45 da             	mov    BYTE PTR [ebp-0x26],al
+ 22683b5:	8a 45 da             	mov    al,BYTE PTR [ebp-0x26]
+ 22683b8:	83 f8 00             	cmp    eax,0x0
+ 22683bb:	83 e0 01             	and    eax,0x1
+ 22683be:	33 c9                	xor    ecx,ecx
+ 22683c0:	3b c1                	cmp    eax,ecx
+ 22683c2:	0f 85 23 00 00 00    	jne    0x22683eb
+ 22683c8:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22683cb:	bb 0b 00 00 00       	mov    ebx,0xb
+ 22683d0:	3b d3                	cmp    edx,ebx
+ 22683d2:	0f 94 c0             	sete   al
+ 22683d5:	83 e0 01             	and    eax,0x1
+ 22683d8:	88 45 d8             	mov    BYTE PTR [ebp-0x28],al
+ 22683db:	3b c1                	cmp    eax,ecx
+ 22683dd:	0f 85 08 00 00 00    	jne    0x22683eb
+ 22683e3:	88 4d d6             	mov    BYTE PTR [ebp-0x2a],cl
+ 22683e6:	e9 08 00 00 00       	jmp    0x22683f3
+ 22683eb:	b8 01 00 00 00       	mov    eax,0x1
+ 22683f0:	88 45 d6             	mov    BYTE PTR [ebp-0x2a],al
+ 22683f3:	8a 45 d6             	mov    al,BYTE PTR [ebp-0x2a]
+ 22683f6:	83 f8 00             	cmp    eax,0x0
+ 22683f9:	83 e0 01             	and    eax,0x1
+ 22683fc:	33 c9                	xor    ecx,ecx
+ 22683fe:	3b c1                	cmp    eax,ecx
+ 2268400:	0f 84 2c 00 00 00    	je     0x2268432
+ 2268406:	50                   	push   eax
+ 2268407:	50                   	push   eax
+ 2268408:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 226840b:	68 74 11 3c 02       	push   0x23c1174 STRING b'e'
+ 2268410:	e8 0b 7e b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268415:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 226841b:	33 c0                	xor    eax,eax
+ 226841d:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268420:	b9 74 11 3c 02       	mov    ecx,0x23c1174 STRING b'e'
+ 2268425:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268428:	e9 4f 06 00 00       	jmp    0x2268a7c
+ 226842d:	e9 4a 06 00 00       	jmp    0x2268a7c
+ 2268432:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268435:	b9 0c 00 00 00       	mov    ecx,0xc
+ 226843a:	3b c1                	cmp    eax,ecx
+ 226843c:	0f 94 c2             	sete   dl
+ 226843f:	83 e2 01             	and    edx,0x1
+ 2268442:	88 55 d4             	mov    BYTE PTR [ebp-0x2c],dl
+ 2268445:	33 db                	xor    ebx,ebx
+ 2268447:	3b d3                	cmp    edx,ebx
+ 2268449:	0f 84 2c 00 00 00    	je     0x226847b
+ 226844f:	50                   	push   eax
+ 2268450:	50                   	push   eax
+ 2268451:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268454:	68 28 43 3d 02       	push   0x23d4328 STRING b's.'
+ 2268459:	e8 c2 7d b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226845e:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268464:	33 c0                	xor    eax,eax
+ 2268466:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268469:	b9 28 43 3d 02       	mov    ecx,0x23d4328 STRING b's.'
+ 226846e:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268471:	e9 06 06 00 00       	jmp    0x2268a7c
+ 2268476:	e9 01 06 00 00       	jmp    0x2268a7c
+ 226847b:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226847e:	b9 0d 00 00 00       	mov    ecx,0xd
+ 2268483:	3b c1                	cmp    eax,ecx
+ 2268485:	0f 94 c2             	sete   dl
+ 2268488:	83 e2 01             	and    edx,0x1
+ 226848b:	88 55 d2             	mov    BYTE PTR [ebp-0x2e],dl
+ 226848e:	33 db                	xor    ebx,ebx
+ 2268490:	3b d3                	cmp    edx,ebx
+ 2268492:	0f 85 22 00 00 00    	jne    0x22684ba
+ 2268498:	be 0e 00 00 00       	mov    esi,0xe
+ 226849d:	3b c6                	cmp    eax,esi
+ 226849f:	0f 94 c3             	sete   bl
+ 22684a2:	83 e3 01             	and    ebx,0x1
+ 22684a5:	88 5d d0             	mov    BYTE PTR [ebp-0x30],bl
+ 22684a8:	33 c9                	xor    ecx,ecx
+ 22684aa:	3b d9                	cmp    ebx,ecx
+ 22684ac:	0f 85 08 00 00 00    	jne    0x22684ba
+ 22684b2:	88 4d ce             	mov    BYTE PTR [ebp-0x32],cl
+ 22684b5:	e9 08 00 00 00       	jmp    0x22684c2
+ 22684ba:	b8 01 00 00 00       	mov    eax,0x1
+ 22684bf:	88 45 ce             	mov    BYTE PTR [ebp-0x32],al
+ 22684c2:	8a 45 ce             	mov    al,BYTE PTR [ebp-0x32]
+ 22684c5:	83 f8 00             	cmp    eax,0x0
+ 22684c8:	83 e0 01             	and    eax,0x1
+ 22684cb:	33 c9                	xor    ecx,ecx
+ 22684cd:	3b c1                	cmp    eax,ecx
+ 22684cf:	0f 85 23 00 00 00    	jne    0x22684f8
+ 22684d5:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22684d8:	bb 0f 00 00 00       	mov    ebx,0xf
+ 22684dd:	3b d3                	cmp    edx,ebx
+ 22684df:	0f 94 c0             	sete   al
+ 22684e2:	83 e0 01             	and    eax,0x1
+ 22684e5:	88 45 cc             	mov    BYTE PTR [ebp-0x34],al
+ 22684e8:	3b c1                	cmp    eax,ecx
+ 22684ea:	0f 85 08 00 00 00    	jne    0x22684f8
+ 22684f0:	88 4d ca             	mov    BYTE PTR [ebp-0x36],cl
+ 22684f3:	e9 08 00 00 00       	jmp    0x2268500
+ 22684f8:	b8 01 00 00 00       	mov    eax,0x1
+ 22684fd:	88 45 ca             	mov    BYTE PTR [ebp-0x36],al
+ 2268500:	8a 45 ca             	mov    al,BYTE PTR [ebp-0x36]
+ 2268503:	83 f8 00             	cmp    eax,0x0
+ 2268506:	83 e0 01             	and    eax,0x1
+ 2268509:	33 c9                	xor    ecx,ecx
+ 226850b:	3b c1                	cmp    eax,ecx
+ 226850d:	0f 84 2c 00 00 00    	je     0x226853f
+ 2268513:	50                   	push   eax
+ 2268514:	50                   	push   eax
+ 2268515:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268518:	68 28 43 3d 02       	push   0x23d4328 STRING b's.'
+ 226851d:	e8 fe 7c b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268522:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268528:	33 c0                	xor    eax,eax
+ 226852a:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226852d:	b9 28 43 3d 02       	mov    ecx,0x23d4328 STRING b's.'
+ 2268532:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268535:	e9 42 05 00 00       	jmp    0x2268a7c
+ 226853a:	e9 3d 05 00 00       	jmp    0x2268a7c
+ 226853f:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268542:	b9 10 00 00 00       	mov    ecx,0x10
+ 2268547:	3b c1                	cmp    eax,ecx
+ 2268549:	0f 94 c2             	sete   dl
+ 226854c:	83 e2 01             	and    edx,0x1
+ 226854f:	88 55 c8             	mov    BYTE PTR [ebp-0x38],dl
+ 2268552:	33 db                	xor    ebx,ebx
+ 2268554:	3b d3                	cmp    edx,ebx
+ 2268556:	0f 84 2c 00 00 00    	je     0x2268588
+ 226855c:	50                   	push   eax
+ 226855d:	50                   	push   eax
+ 226855e:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268561:	68 f0 11 3c 02       	push   0x23c11f0 STRING b's'
+ 2268566:	e8 b5 7c b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226856b:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268571:	33 c0                	xor    eax,eax
+ 2268573:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268576:	b9 f0 11 3c 02       	mov    ecx,0x23c11f0 STRING b's'
+ 226857b:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 226857e:	e9 f9 04 00 00       	jmp    0x2268a7c
+ 2268583:	e9 f4 04 00 00       	jmp    0x2268a7c
+ 2268588:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226858b:	b9 11 00 00 00       	mov    ecx,0x11
+ 2268590:	3b c1                	cmp    eax,ecx
+ 2268592:	0f 94 c2             	sete   dl
+ 2268595:	83 e2 01             	and    edx,0x1
+ 2268598:	88 55 c6             	mov    BYTE PTR [ebp-0x3a],dl
+ 226859b:	33 db                	xor    ebx,ebx
+ 226859d:	3b d3                	cmp    edx,ebx
+ 226859f:	0f 85 22 00 00 00    	jne    0x22685c7
+ 22685a5:	be 12 00 00 00       	mov    esi,0x12
+ 22685aa:	3b c6                	cmp    eax,esi
+ 22685ac:	0f 94 c3             	sete   bl
+ 22685af:	83 e3 01             	and    ebx,0x1
+ 22685b2:	88 5d c4             	mov    BYTE PTR [ebp-0x3c],bl
+ 22685b5:	33 c9                	xor    ecx,ecx
+ 22685b7:	3b d9                	cmp    ebx,ecx
+ 22685b9:	0f 85 08 00 00 00    	jne    0x22685c7
+ 22685bf:	88 4d c2             	mov    BYTE PTR [ebp-0x3e],cl
+ 22685c2:	e9 08 00 00 00       	jmp    0x22685cf
+ 22685c7:	b8 01 00 00 00       	mov    eax,0x1
+ 22685cc:	88 45 c2             	mov    BYTE PTR [ebp-0x3e],al
+ 22685cf:	8a 45 c2             	mov    al,BYTE PTR [ebp-0x3e]
+ 22685d2:	83 f8 00             	cmp    eax,0x0
+ 22685d5:	83 e0 01             	and    eax,0x1
+ 22685d8:	33 c9                	xor    ecx,ecx
+ 22685da:	3b c1                	cmp    eax,ecx
+ 22685dc:	0f 85 23 00 00 00    	jne    0x2268605
+ 22685e2:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22685e5:	bb 13 00 00 00       	mov    ebx,0x13
+ 22685ea:	3b d3                	cmp    edx,ebx
+ 22685ec:	0f 94 c0             	sete   al
+ 22685ef:	83 e0 01             	and    eax,0x1
+ 22685f2:	88 45 c0             	mov    BYTE PTR [ebp-0x40],al
+ 22685f5:	3b c1                	cmp    eax,ecx
+ 22685f7:	0f 85 08 00 00 00    	jne    0x2268605
+ 22685fd:	88 4d be             	mov    BYTE PTR [ebp-0x42],cl
+ 2268600:	e9 08 00 00 00       	jmp    0x226860d
+ 2268605:	b8 01 00 00 00       	mov    eax,0x1
+ 226860a:	88 45 be             	mov    BYTE PTR [ebp-0x42],al
+ 226860d:	8a 45 be             	mov    al,BYTE PTR [ebp-0x42]
+ 2268610:	83 f8 00             	cmp    eax,0x0
+ 2268613:	83 e0 01             	and    eax,0x1
+ 2268616:	33 c9                	xor    ecx,ecx
+ 2268618:	3b c1                	cmp    eax,ecx
+ 226861a:	0f 85 23 00 00 00    	jne    0x2268643
+ 2268620:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 2268623:	bb 14 00 00 00       	mov    ebx,0x14
+ 2268628:	3b d3                	cmp    edx,ebx
+ 226862a:	0f 94 c0             	sete   al
+ 226862d:	83 e0 01             	and    eax,0x1
+ 2268630:	88 45 bc             	mov    BYTE PTR [ebp-0x44],al
+ 2268633:	3b c1                	cmp    eax,ecx
+ 2268635:	0f 85 08 00 00 00    	jne    0x2268643
+ 226863b:	88 4d ba             	mov    BYTE PTR [ebp-0x46],cl
+ 226863e:	e9 08 00 00 00       	jmp    0x226864b
+ 2268643:	b8 01 00 00 00       	mov    eax,0x1
+ 2268648:	88 45 ba             	mov    BYTE PTR [ebp-0x46],al
+ 226864b:	8a 45 ba             	mov    al,BYTE PTR [ebp-0x46]
+ 226864e:	83 f8 00             	cmp    eax,0x0
+ 2268651:	83 e0 01             	and    eax,0x1
+ 2268654:	33 c9                	xor    ecx,ecx
+ 2268656:	3b c1                	cmp    eax,ecx
+ 2268658:	0f 85 23 00 00 00    	jne    0x2268681
+ 226865e:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 2268661:	bb 15 00 00 00       	mov    ebx,0x15
+ 2268666:	3b d3                	cmp    edx,ebx
+ 2268668:	0f 94 c0             	sete   al
+ 226866b:	83 e0 01             	and    eax,0x1
+ 226866e:	88 45 b8             	mov    BYTE PTR [ebp-0x48],al
+ 2268671:	3b c1                	cmp    eax,ecx
+ 2268673:	0f 85 08 00 00 00    	jne    0x2268681
+ 2268679:	88 4d b6             	mov    BYTE PTR [ebp-0x4a],cl
+ 226867c:	e9 08 00 00 00       	jmp    0x2268689
+ 2268681:	b8 01 00 00 00       	mov    eax,0x1
+ 2268686:	88 45 b6             	mov    BYTE PTR [ebp-0x4a],al
+ 2268689:	8a 45 b6             	mov    al,BYTE PTR [ebp-0x4a]
+ 226868c:	83 f8 00             	cmp    eax,0x0
+ 226868f:	83 e0 01             	and    eax,0x1
+ 2268692:	33 c9                	xor    ecx,ecx
+ 2268694:	3b c1                	cmp    eax,ecx
+ 2268696:	0f 85 23 00 00 00    	jne    0x22686bf
+ 226869c:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 226869f:	bb 16 00 00 00       	mov    ebx,0x16
+ 22686a4:	3b d3                	cmp    edx,ebx
+ 22686a6:	0f 94 c0             	sete   al
+ 22686a9:	83 e0 01             	and    eax,0x1
+ 22686ac:	88 45 b4             	mov    BYTE PTR [ebp-0x4c],al
+ 22686af:	3b c1                	cmp    eax,ecx
+ 22686b1:	0f 85 08 00 00 00    	jne    0x22686bf
+ 22686b7:	88 4d b2             	mov    BYTE PTR [ebp-0x4e],cl
+ 22686ba:	e9 08 00 00 00       	jmp    0x22686c7
+ 22686bf:	b8 01 00 00 00       	mov    eax,0x1
+ 22686c4:	88 45 b2             	mov    BYTE PTR [ebp-0x4e],al
+ 22686c7:	8a 45 b2             	mov    al,BYTE PTR [ebp-0x4e]
+ 22686ca:	83 f8 00             	cmp    eax,0x0
+ 22686cd:	83 e0 01             	and    eax,0x1
+ 22686d0:	33 c9                	xor    ecx,ecx
+ 22686d2:	3b c1                	cmp    eax,ecx
+ 22686d4:	0f 84 2c 00 00 00    	je     0x2268706
+ 22686da:	50                   	push   eax
+ 22686db:	50                   	push   eax
+ 22686dc:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 22686df:	68 f0 11 3c 02       	push   0x23c11f0 STRING b's'
+ 22686e4:	e8 37 7b b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 22686e9:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 22686ef:	33 c0                	xor    eax,eax
+ 22686f1:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 22686f4:	b9 f0 11 3c 02       	mov    ecx,0x23c11f0 STRING b's'
+ 22686f9:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 22686fc:	e9 7b 03 00 00       	jmp    0x2268a7c
+ 2268701:	e9 76 03 00 00       	jmp    0x2268a7c
+ 2268706:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 2268709:	b9 17 00 00 00       	mov    ecx,0x17
+ 226870e:	3b c1                	cmp    eax,ecx
+ 2268710:	0f 94 c2             	sete   dl
+ 2268713:	83 e2 01             	and    edx,0x1
+ 2268716:	88 55 b0             	mov    BYTE PTR [ebp-0x50],dl
+ 2268719:	33 db                	xor    ebx,ebx
+ 226871b:	3b d3                	cmp    edx,ebx
+ 226871d:	0f 85 22 00 00 00    	jne    0x2268745
+ 2268723:	be 18 00 00 00       	mov    esi,0x18
+ 2268728:	3b c6                	cmp    eax,esi
+ 226872a:	0f 94 c3             	sete   bl
+ 226872d:	83 e3 01             	and    ebx,0x1
+ 2268730:	88 5d ae             	mov    BYTE PTR [ebp-0x52],bl
+ 2268733:	33 c9                	xor    ecx,ecx
+ 2268735:	3b d9                	cmp    ebx,ecx
+ 2268737:	0f 85 08 00 00 00    	jne    0x2268745
+ 226873d:	88 4d ac             	mov    BYTE PTR [ebp-0x54],cl
+ 2268740:	e9 08 00 00 00       	jmp    0x226874d
+ 2268745:	b8 01 00 00 00       	mov    eax,0x1
+ 226874a:	88 45 ac             	mov    BYTE PTR [ebp-0x54],al
+ 226874d:	8a 45 ac             	mov    al,BYTE PTR [ebp-0x54]
+ 2268750:	83 f8 00             	cmp    eax,0x0
+ 2268753:	83 e0 01             	and    eax,0x1
+ 2268756:	33 c9                	xor    ecx,ecx
+ 2268758:	3b c1                	cmp    eax,ecx
+ 226875a:	0f 84 2c 00 00 00    	je     0x226878c
+ 2268760:	50                   	push   eax
+ 2268761:	50                   	push   eax
+ 2268762:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268765:	68 44 43 3d 02       	push   0x23d4344 STRING b't.'
+ 226876a:	e8 b1 7a b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226876f:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268775:	33 c0                	xor    eax,eax
+ 2268777:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226877a:	b9 44 43 3d 02       	mov    ecx,0x23d4344 STRING b't.'
+ 226877f:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268782:	e9 f5 02 00 00       	jmp    0x2268a7c
+ 2268787:	e9 f0 02 00 00       	jmp    0x2268a7c
+ 226878c:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226878f:	b9 19 00 00 00       	mov    ecx,0x19
+ 2268794:	3b c1                	cmp    eax,ecx
+ 2268796:	0f 94 c2             	sete   dl
+ 2268799:	83 e2 01             	and    edx,0x1
+ 226879c:	88 55 aa             	mov    BYTE PTR [ebp-0x56],dl
+ 226879f:	33 db                	xor    ebx,ebx
+ 22687a1:	3b d3                	cmp    edx,ebx
+ 22687a3:	0f 85 22 00 00 00    	jne    0x22687cb
+ 22687a9:	be 1a 00 00 00       	mov    esi,0x1a
+ 22687ae:	3b c6                	cmp    eax,esi
+ 22687b0:	0f 94 c3             	sete   bl
+ 22687b3:	83 e3 01             	and    ebx,0x1
+ 22687b6:	88 5d a8             	mov    BYTE PTR [ebp-0x58],bl
+ 22687b9:	33 c9                	xor    ecx,ecx
+ 22687bb:	3b d9                	cmp    ebx,ecx
+ 22687bd:	0f 85 08 00 00 00    	jne    0x22687cb
+ 22687c3:	88 4d a6             	mov    BYTE PTR [ebp-0x5a],cl
+ 22687c6:	e9 08 00 00 00       	jmp    0x22687d3
+ 22687cb:	b8 01 00 00 00       	mov    eax,0x1
+ 22687d0:	88 45 a6             	mov    BYTE PTR [ebp-0x5a],al
+ 22687d3:	8a 45 a6             	mov    al,BYTE PTR [ebp-0x5a]
+ 22687d6:	83 f8 00             	cmp    eax,0x0
+ 22687d9:	83 e0 01             	and    eax,0x1
+ 22687dc:	33 c9                	xor    ecx,ecx
+ 22687de:	3b c1                	cmp    eax,ecx
+ 22687e0:	0f 85 23 00 00 00    	jne    0x2268809
+ 22687e6:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22687e9:	bb 1b 00 00 00       	mov    ebx,0x1b
+ 22687ee:	3b d3                	cmp    edx,ebx
+ 22687f0:	0f 94 c0             	sete   al
+ 22687f3:	83 e0 01             	and    eax,0x1
+ 22687f6:	88 45 a4             	mov    BYTE PTR [ebp-0x5c],al
+ 22687f9:	3b c1                	cmp    eax,ecx
+ 22687fb:	0f 85 08 00 00 00    	jne    0x2268809
+ 2268801:	88 4d a2             	mov    BYTE PTR [ebp-0x5e],cl
+ 2268804:	e9 08 00 00 00       	jmp    0x2268811
+ 2268809:	b8 01 00 00 00       	mov    eax,0x1
+ 226880e:	88 45 a2             	mov    BYTE PTR [ebp-0x5e],al
+ 2268811:	8a 45 a2             	mov    al,BYTE PTR [ebp-0x5e]
+ 2268814:	83 f8 00             	cmp    eax,0x0
+ 2268817:	83 e0 01             	and    eax,0x1
+ 226881a:	33 c9                	xor    ecx,ecx
+ 226881c:	3b c1                	cmp    eax,ecx
+ 226881e:	0f 85 23 00 00 00    	jne    0x2268847
+ 2268824:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 2268827:	bb 1c 00 00 00       	mov    ebx,0x1c
+ 226882c:	3b d3                	cmp    edx,ebx
+ 226882e:	0f 94 c0             	sete   al
+ 2268831:	83 e0 01             	and    eax,0x1
+ 2268834:	88 45 a0             	mov    BYTE PTR [ebp-0x60],al
+ 2268837:	3b c1                	cmp    eax,ecx
+ 2268839:	0f 85 08 00 00 00    	jne    0x2268847
+ 226883f:	88 4d 9e             	mov    BYTE PTR [ebp-0x62],cl
+ 2268842:	e9 08 00 00 00       	jmp    0x226884f
+ 2268847:	b8 01 00 00 00       	mov    eax,0x1
+ 226884c:	88 45 9e             	mov    BYTE PTR [ebp-0x62],al
+ 226884f:	8a 45 9e             	mov    al,BYTE PTR [ebp-0x62]
+ 2268852:	83 f8 00             	cmp    eax,0x0
+ 2268855:	83 e0 01             	and    eax,0x1
+ 2268858:	33 c9                	xor    ecx,ecx
+ 226885a:	3b c1                	cmp    eax,ecx
+ 226885c:	0f 85 23 00 00 00    	jne    0x2268885
+ 2268862:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 2268865:	bb 1d 00 00 00       	mov    ebx,0x1d
+ 226886a:	3b d3                	cmp    edx,ebx
+ 226886c:	0f 94 c0             	sete   al
+ 226886f:	83 e0 01             	and    eax,0x1
+ 2268872:	88 45 9c             	mov    BYTE PTR [ebp-0x64],al
+ 2268875:	3b c1                	cmp    eax,ecx
+ 2268877:	0f 85 08 00 00 00    	jne    0x2268885
+ 226887d:	88 4d 9a             	mov    BYTE PTR [ebp-0x66],cl
+ 2268880:	e9 08 00 00 00       	jmp    0x226888d
+ 2268885:	b8 01 00 00 00       	mov    eax,0x1
+ 226888a:	88 45 9a             	mov    BYTE PTR [ebp-0x66],al
+ 226888d:	8a 45 9a             	mov    al,BYTE PTR [ebp-0x66]
+ 2268890:	83 f8 00             	cmp    eax,0x0
+ 2268893:	83 e0 01             	and    eax,0x1
+ 2268896:	33 c9                	xor    ecx,ecx
+ 2268898:	3b c1                	cmp    eax,ecx
+ 226889a:	0f 85 23 00 00 00    	jne    0x22688c3
+ 22688a0:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22688a3:	bb 1e 00 00 00       	mov    ebx,0x1e
+ 22688a8:	3b d3                	cmp    edx,ebx
+ 22688aa:	0f 94 c0             	sete   al
+ 22688ad:	83 e0 01             	and    eax,0x1
+ 22688b0:	88 45 98             	mov    BYTE PTR [ebp-0x68],al
+ 22688b3:	3b c1                	cmp    eax,ecx
+ 22688b5:	0f 85 08 00 00 00    	jne    0x22688c3
+ 22688bb:	88 4d 96             	mov    BYTE PTR [ebp-0x6a],cl
+ 22688be:	e9 08 00 00 00       	jmp    0x22688cb
+ 22688c3:	b8 01 00 00 00       	mov    eax,0x1
+ 22688c8:	88 45 96             	mov    BYTE PTR [ebp-0x6a],al
+ 22688cb:	8a 45 96             	mov    al,BYTE PTR [ebp-0x6a]
+ 22688ce:	83 f8 00             	cmp    eax,0x0
+ 22688d1:	83 e0 01             	and    eax,0x1
+ 22688d4:	33 c9                	xor    ecx,ecx
+ 22688d6:	3b c1                	cmp    eax,ecx
+ 22688d8:	0f 85 23 00 00 00    	jne    0x2268901
+ 22688de:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22688e1:	bb 1f 00 00 00       	mov    ebx,0x1f
+ 22688e6:	3b d3                	cmp    edx,ebx
+ 22688e8:	0f 94 c0             	sete   al
+ 22688eb:	83 e0 01             	and    eax,0x1
+ 22688ee:	88 45 94             	mov    BYTE PTR [ebp-0x6c],al
+ 22688f1:	3b c1                	cmp    eax,ecx
+ 22688f3:	0f 85 08 00 00 00    	jne    0x2268901
+ 22688f9:	88 4d 92             	mov    BYTE PTR [ebp-0x6e],cl
+ 22688fc:	e9 08 00 00 00       	jmp    0x2268909
+ 2268901:	b8 01 00 00 00       	mov    eax,0x1
+ 2268906:	88 45 92             	mov    BYTE PTR [ebp-0x6e],al
+ 2268909:	8a 45 92             	mov    al,BYTE PTR [ebp-0x6e]
+ 226890c:	83 f8 00             	cmp    eax,0x0
+ 226890f:	83 e0 01             	and    eax,0x1
+ 2268912:	33 c9                	xor    ecx,ecx
+ 2268914:	3b c1                	cmp    eax,ecx
+ 2268916:	0f 84 2c 00 00 00    	je     0x2268948
+ 226891c:	50                   	push   eax
+ 226891d:	50                   	push   eax
+ 226891e:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268921:	68 44 43 3d 02       	push   0x23d4344 STRING b't.'
+ 2268926:	e8 f5 78 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 226892b:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268931:	33 c0                	xor    eax,eax
+ 2268933:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268936:	b9 44 43 3d 02       	mov    ecx,0x23d4344 STRING b't.'
+ 226893b:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 226893e:	e9 39 01 00 00       	jmp    0x2268a7c
+ 2268943:	e9 34 01 00 00       	jmp    0x2268a7c
+ 2268948:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 226894b:	b9 20 00 00 00       	mov    ecx,0x20
+ 2268950:	3b c1                	cmp    eax,ecx
+ 2268952:	0f 94 c2             	sete   dl
+ 2268955:	83 e2 01             	and    edx,0x1
+ 2268958:	88 55 90             	mov    BYTE PTR [ebp-0x70],dl
+ 226895b:	33 db                	xor    ebx,ebx
+ 226895d:	3b d3                	cmp    edx,ebx
+ 226895f:	0f 84 2c 00 00 00    	je     0x2268991
+ 2268965:	50                   	push   eax
+ 2268966:	50                   	push   eax
+ 2268967:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 226896a:	68 c0 0e 3c 02       	push   0x23c0ec0 STRING b't'
+ 226896f:	e8 ac 78 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268974:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 226897a:	33 c0                	xor    eax,eax
+ 226897c:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 226897f:	b9 c0 0e 3c 02       	mov    ecx,0x23c0ec0 STRING b't'
+ 2268984:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268987:	e9 f0 00 00 00       	jmp    0x2268a7c
+ 226898c:	e9 eb 00 00 00       	jmp    0x2268a7c
+ 2268991:	33 c0                	xor    eax,eax
+ 2268993:	88 45 8e             	mov    BYTE PTR [ebp-0x72],al
+ 2268996:	88 45 8c             	mov    BYTE PTR [ebp-0x74],al
+ 2268999:	88 45 8a             	mov    BYTE PTR [ebp-0x76],al
+ 226899c:	b9 3f 00 00 00       	mov    ecx,0x3f
+ 22689a1:	8b 55 f8             	mov    edx,DWORD PTR [ebp-0x8]
+ 22689a4:	3b ca                	cmp    ecx,edx
+ 22689a6:	0f 9c c3             	setl   bl
+ 22689a9:	83 e3 01             	and    ebx,0x1
+ 22689ac:	88 5d 8e             	mov    BYTE PTR [ebp-0x72],bl
+ 22689af:	33 c9                	xor    ecx,ecx
+ 22689b1:	3b d9                	cmp    ebx,ecx
+ 22689b3:	0f 84 2c 00 00 00    	je     0x22689e5
+ 22689b9:	50                   	push   eax
+ 22689ba:	50                   	push   eax
+ 22689bb:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 22689be:	68 60 43 3d 02       	push   0x23d4360 STRING b'f.'
+ 22689c3:	e8 58 78 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 22689c8:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 22689ce:	33 c0                	xor    eax,eax
+ 22689d0:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 22689d3:	b9 60 43 3d 02       	mov    ecx,0x23d4360 STRING b'f.'
+ 22689d8:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 22689db:	e9 9c 00 00 00       	jmp    0x2268a7c
+ 22689e0:	e9 92 00 00 00       	jmp    0x2268a77
+ 22689e5:	b8 2f 00 00 00       	mov    eax,0x2f
+ 22689ea:	8b 4d f8             	mov    ecx,DWORD PTR [ebp-0x8]
+ 22689ed:	3b c1                	cmp    eax,ecx
+ 22689ef:	0f 9c c2             	setl   dl
+ 22689f2:	83 e2 01             	and    edx,0x1
+ 22689f5:	88 55 8c             	mov    BYTE PTR [ebp-0x74],dl
+ 22689f8:	33 db                	xor    ebx,ebx
+ 22689fa:	3b d3                	cmp    edx,ebx
+ 22689fc:	0f 84 2c 00 00 00    	je     0x2268a2e
+ 2268a02:	50                   	push   eax
+ 2268a03:	50                   	push   eax
+ 2268a04:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268a07:	68 60 43 3d 02       	push   0x23d4360 STRING b'f.'
+ 2268a0c:	e8 0f 78 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268a11:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268a17:	33 c0                	xor    eax,eax
+ 2268a19:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268a1c:	b9 60 43 3d 02       	mov    ecx,0x23d4360 STRING b'f.'
+ 2268a21:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268a24:	e9 53 00 00 00       	jmp    0x2268a7c
+ 2268a29:	e9 49 00 00 00       	jmp    0x2268a77
+ 2268a2e:	b8 1f 00 00 00       	mov    eax,0x1f
+ 2268a33:	8b 4d f8             	mov    ecx,DWORD PTR [ebp-0x8]
+ 2268a36:	3b c1                	cmp    eax,ecx
+ 2268a38:	0f 9c c2             	setl   dl
+ 2268a3b:	83 e2 01             	and    edx,0x1
+ 2268a3e:	88 55 8a             	mov    BYTE PTR [ebp-0x76],dl
+ 2268a41:	33 db                	xor    ebx,ebx
+ 2268a43:	3b d3                	cmp    edx,ebx
+ 2268a45:	0f 84 2c 00 00 00    	je     0x2268a77
+ 2268a4b:	50                   	push   eax
+ 2268a4c:	50                   	push   eax
+ 2268a4d:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 2268a50:	68 c0 0e 3c 02       	push   0x23c0ec0 STRING b't'
+ 2268a55:	e8 c6 77 b4 73       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 2268a5a:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268a60:	33 c0                	xor    eax,eax
+ 2268a62:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 2268a65:	b9 c0 0e 3c 02       	mov    ecx,0x23c0ec0 STRING b't'
+ 2268a6a:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 2268a6d:	e9 0a 00 00 00       	jmp    0x2268a7c
+ 2268a72:	e9 00 00 00 00       	jmp    0x2268a77
+ 2268a77:	e9 00 00 00 00       	jmp    0x2268a7c
+ 2268a7c:	33 c0                	xor    eax,eax
+ 2268a7e:	89 45 80             	mov    DWORD PTR [ebp-0x80],eax
+ 2268a81:	e9 0e 00 00 00       	jmp    0x2268a94
+ 2268a86:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 2268a89:	00 80 ff ff ff 8b    	add    BYTE PTR [eax-0x74000001],al
+ 2268a8f:	a5                   	movs   DWORD PTR es:[edi],DWORD PTR ds:[esi]
+ 2268a90:	7c ff                	jl     0x2268a91
+ 2268a92:	ff                   	(bad)
+ 2268a93:	ff 8b 45 80 33 c9    	dec    DWORD PTR [ebx-0x36cc7fbb]
+ 2268a99:	3b c1                	cmp    eax,ecx
+ 2268a9b:	0f 84 25 00 00 00    	je     0x2268ac6
+ 2268aa1:	50                   	push   eax
+ 2268aa2:	50                   	push   eax
+ 2268aa3:	50                   	push   eax
+ 2268aa4:	50                   	push   eax
+ 2268aa5:	e8 66 21 c2 73       	call   0x75e8ac10 <RuntimeReraiseException>
+ 2268aaa:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268ab0:	50                   	push   eax
+ 2268ab1:	50                   	push   eax
+ 2268ab2:	50                   	push   eax
+ 2268ab3:	ff 75 80             	push   DWORD PTR [ebp-0x80]
+ 2268ab6:	e8 75 cf a4 73       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 2268abb:	8b a5 7c ff ff ff    	mov    esp,DWORD PTR [ebp-0x84]
+ 2268ac1:	33 c0                	xor    eax,eax
+ 2268ac3:	89 45 80             	mov    DWORD PTR [ebp-0x80],eax
+ 2268ac6:	8b 45 f0             	mov    eax,DWORD PTR [ebp-0x10]
+ 2268ac9:	5e                   	pop    esi
+ 2268aca:	5b                   	pop    ebx
+ 2268acb:	81 c4 90 00 00 00    	add    esp,0x90
+ 2268ad1:	5d                   	pop    ebp
+ 2268ad2:	c3                   	ret
