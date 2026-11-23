@@ -71,18 +71,22 @@ P = trunc_toward_zero( Round(13.75 · 2^((N + T − 9) / 12)) \ 2 )   ; \ = inte
 > frequencies* and are **wrong in direction and mechanism**; `codex-tropetrainer-revival` traced the
 > actual converter and `tropetrainer-revival-js` checked it against the golden Rishon string. The real
 > story:
-> - The number is a **note denominator**, resolved by an **explicit integer converter** at `02268066`
->   (not `V/32`, not round-to-nearest-ruled-out). Codex's partial table: `1→w, 2→h, 3→q., 4/5→q,
->   6/7→e., 8→e`; continuing (per the golden string) `12→s.`, `16→s`, `32→t`. So `4`=quarter, `8`=eighth,
->   `16`=sixteenth, `32`=thirty-second; `3/6/12/24` are the **dotted** values; **non-dyadic inputs
->   quantize** to a neighbor (`5→q` like `4`, `7→e.` like `6`) — so **no tie/split is needed** and §A.3's
->   "splitting" question is moot.
-> - Tempo is **46 bpm**, not 92: the golden string gives code `4→652 ms`, `8→326`, `16→163`, `32→82`,
->   all exact `Dur2ms(letter)` at **bpm 46, multiplier 2** (only code `8` happened to agree at 92, which
->   is how the original inference went wrong).
-> - DURATION read at `0223289e` → `Val/FPToInt` (local `-174`, `022328f7`) → conditional scaling →
->   converter `02268066` (allocator `02228e47`). Open: the exact scaling vs. nominal mapping (capturable
->   live at those addresses) and the full converter table (Codex finishing).
+> - The number is resolved by an **explicit integer converter** at `02268066` (not `V/32`, not
+>   round-to-nearest; **no splitting**). **Full table, statically verified** (authoritative copy:
+>   `TROPE-TO-VOICE.md` §11.3 + `docs/evidence/duration-encoding-02268066.txt`):
+>   `1→w · 2→h · 3→q. · 4–5→q · 6–7→e. · 8–11→e · 12–15→s. · 16–22→s · 23–31→t. · 32–47→t · ≥48→f. · ≤0→null`.
+>   So each **range** quantizes to one letter (e.g. `8–11` all → eighth) — non-dyadic inputs just land in
+>   a range, so §A.3's "splitting" question is moot.
+> - The converter's input is the **adjusted** duration, *after* the allocator's conditional scaling
+>   (`02228e47`): one branch `d*=3`, another `Round(d*(1+k/5))` vs `Round(d*(1+(k-1)/5))`. So the raw XML
+>   `DURATION` is scaled before the table — capture both to align.
+> - Tempo is **46 bpm**, not 92: the golden string gives `4→652 ms`, `8→326`, `16→163`, `32→82`, all
+>   exact `Dur2ms(letter)` at **bpm 46, multiplier 2** (only code `8` agreed at 92 — how the original
+>   inference went wrong).
+> - Chain: DURATION read `0223289e` → `Val/FPToInt` (`022328f7`) → scaling (`02228e47`) → converter
+>   `02268066`. Live fixtures (Codex): raw attr `022328b4`, parsed int `022328f7`, adjusted int at
+>   `02268066`, return token in EAX. **Numeric→token is now resolved;** the full syllable
+>   assignment/state machine is still open.
 >
 > The frequency-based material below is kept for its data (value/letter counts) but its **conclusions
 > are retracted** per this banner.
