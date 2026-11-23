@@ -108,6 +108,55 @@ keys into HEB_VALUE strings. A name's HEB_VALUE can itself contain several
 accent/stress markers. Use the executable's dispatch, rather than extracting
 arbitrary digits from those display spellings to manufacture a lookup table.
 
+Further dispatch branches resolve most of the initially unknown two-digit
+chunks reported by the prayer alignment harness. This is executable evidence,
+not classification by the chunk's frequency or position:
+
+| Code(s) | Assigned name | Comparison address | Assignment address |
+| --- | --- | --- | --- |
+| `01`, `31` | SEGOL | `02265496`, `022654cb` | `02265541` |
+| `60` | OLEH | `022655c3` | `0226560b` |
+| `64` | ILLUY | `0226568d` | `022656d0` |
+| `65` | SHALSHELET | `02265752` | `0226579a` |
+| `80` | ZAKEF_KATON | `0226581c` | `02265864` |
+| `85` | ZAKEF_GADOL | `022658e6` | `0226592e` |
+| `13` | DECHI | `022659b0` | `022659f8` |
+| `81` | REVIA | `02265b92` | `02265bda` |
+| `91` | TEVIR | `02265c5c` | `02265ca4` |
+| `02`, `82` | ZARKA / TZINNORIT; see below | `02265d26`, `02265d5b` | `02265e33`, `02265ef8`, `02265f8f` |
+| `03` | PASHTA | `02266065` | `022660ad` |
+| `33` | DOUBLE_PASHTA | `0226612f` | `02266177` |
+| `10` | YETIV | `022661f9` | `02266241` |
+| `11` | MUGRASH | `022662c3` | `02266306` |
+| `61` | AZLA / GERESH; see below | `02266388` | `022663e3`, `02266412` |
+| `62` | GERSHAYIM | `022664b0` | `022664f8` |
+| `83` | PAZER | `0226657a` | `022665c2` |
+| `14`, `44` | TELISHA_GEDOLA | `02266644`, `02266679` | `022666ef` |
+| `1462` | TELISHA_GEDOLA_AND_GERSHAYIM | `02266771` | `022667b9` |
+| `84` | KARNEI_FARAH | `0226683b` | `02266883` |
+| `72` | MERCHA_CHEFULAH | `02266b59` | `02266b9c` |
+| `70` | MAPACH | `02266c1e` | `02266d15`, `02266da9`, `02266e75` |
+| `94` | DARGA | `02266f4b` | `02266f8e` |
+| `63` | KADMA | `02267010` | `0226711d` |
+| `04`, `24` | TELISHA_KETANA | `0226719f`, `022671d4` | `02267245` |
+| `93` | YERACH_BEN-YOMO | `022672c7` | `0226730a` |
+| `05` | PESIK | `0226738c` | `022673d4` |
+
+For `61`, Boolean local `-12` selects AZLA when true, GERESH when false
+(`022663cb..02266412`); the originating Boolean's complete semantics are not
+yet traced. For `02`/`82`, a non-Tehillim reading selects ZARKA. In Tehillim,
+`82` selects TZINNORIT and the other case selects ZARKA. These branches also
+set output flags and placement strings, so the name table alone is not a
+complete replacement for the method. The MAPACH/KADMA branches likewise
+contain Tehillim/neighbor-dependent flag logic.
+
+**`1462` is explicitly compared as one literal string.** A frequency inventory
+that splits it into `14` and `62` is useful for exploration but must not be
+mistaken for the runtime grammar. This does not establish whether that compound
+is passed directly from a raw digit run or constructed upstream. Code `25`
+was not identified in this dispatch and remains unresolved; neither absence
+here nor its frequency proves it is a vowel or stress marker.
+
 The app has methods named `GetPhonemes` (`01e378c5`) and `ProcTrope`
 (`01e995b0`), plus fields named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
 `iTropeGroup`, `sLeftTropeName`, `iLeftTropeSyllable`, `sRightTropeName`,
