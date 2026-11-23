@@ -53,16 +53,25 @@ must not silently rewrite these.
 `tools/tokenize-notation.py` segments a word into syllables; `--eval` scores its syllable *count*
 against the no-repeat ground truth (1,722 songs). Findings, from most to least certain:
 
-**Proven — the syllable-nucleus set.** A nucleus is a full vowel (`A F E I O U "`), a chatef/reduced
-vowel (`:`+vowel), a **shureq** (`W.`, vav+dagesh = /u/), or a **vocal shewa**. Counting just the first
-three (vowels + chatef + shureq, no shewa) **never exceeds** the true syllable count — 0 overcounts
-over all 1,722 songs — so every one of those is a genuine nucleus. This resolves the earlier
-undercount: the misses were almost all shureqs (e.g. `HAL:LW.` = ha-le-**lu**, `(FL"Y/NW.` = a-lei-**nu**,
+**Strong evidence — the syllable-nucleus set.** A nucleus is a full vowel (`A F E I O U "`), a
+chatef/reduced vowel (`:`+vowel), a **shureq** (`W.`, vav+dagesh = /u/), or a **vocal shewa**. Counting
+just the first three (vowels + chatef + shureq, no shewa) **never exceeds** the true syllable count — 0
+aggregate overcounts over all 1,722 songs. This is strong support for the set, though **not proof of
+each nucleus individually**: a missed nucleus could be masked by a wrongly-counted one (compensating
+errors), so per-position agreement with the code is still needed. It does resolve the earlier
+undercount — the misses were almost all shureqs (e.g. `HAL:LW.` = ha-le-**lu**, `(FL"Y/NW.` = a-lei-**nu**,
 `$AB.:XW./HW.` = sha-be-**chu**-**hu**).
 
-**Proven — shewa is the dominant free variable.** The true count lies between "count no shewas" and
-"count all bare shewas" in **86.8%** of songs, and ~**71%** of bare shewas are vocal. So the model is
-structurally right and the open question is *which* shewas are vocal.
+**Shewa is the dominant free variable.** The true count lies between "count no shewas" and "count all
+bare shewas" in **86.8%** of songs, and ~**71%** of bare shewas are vocal — so the main open question is
+*which* shewas are vocal.
+
+The executable's own syllabifier is being traced to settle these (`codex-tropetrainer-revival`): named
+routines `Syllabicate2` (`01e57944`), `Syllabicate` (`01e9d6c3`), `ScanHebChars`, `IsVowel`
+(`01e2962f`), `GetVowelSound`, `ProcVowel`, `GetConsonantSound`, and `IsNameOfHashem` (`01e56a17`) —
+the last confirming the divine-name/defective-matres special case (`Y:HWFH`). The tool below will be
+reconciled against those; until then its nucleus set is *supported, not proven*, and its shewa/matres
+rules are explicitly heuristic.
 
 **Heuristic — the vocal/silent rule.** The tool marks a bare shewa **silent** only when it closes a
 syllable (preceded by a vowelled consonant, not doubled, and the next consonant starts a fresh vowel),
