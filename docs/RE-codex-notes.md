@@ -398,3 +398,57 @@ notes body in this path.
 
 These are static findings, sent to Claude for live verification and integration
 in the server. Annotated listing: `/tmp/codex-trope-analysis/updates.txt`.
+
+## V6 trope colors and encrypted preferences
+
+### Runtime flags and persisted keys
+
+All addresses refer to the saved v6 process layout; verify the same layout
+before using them in another process. Each flag occupies **one byte**.
+
+| Option | Byte global | Preferences.FieldName | FieldValue |
+| --- | --- | --- | --- |
+| Pausal-power trope colors | `0247d35b` | `Show_Trope_Colors` | `TRUE` / `FALSE` |
+| Trope-text group highlighting | `0247d37b` | `Show_Trope_Group_Colors` | `TRUE` / `FALSE` |
+| STaM-text group highlighting | `0247d3bb` | `Show_STaM_Trope_Group_Colors` | `TRUE` / `FALSE` |
+
+Registration at `0206f263..0206f279` maps `cmdShowTropeColors_Action` to
+`0208c8fe`. The action copies the control's Boolean into `0247d35b` at
+`0208c9ad..0208c9b2`. The preference-save function `01b8e6b2` reads these
+three flags at `01b9300d`, `01b9327b`, and `01b934e9`, and writes the
+uppercase string values under the keys shown above.
+
+Renderer functions `018ab721` and `01a24ca3` read the pausal-color byte at
+`018ac767` and `01a25cf2`. In the latter, category zero or a false color flag
+selects the default foreground color; otherwise category 3 selects packed
+color `00ee0b16`, category 2 selects `00ff9932`, and the remaining enabled
+category selects `00339966`. Category 4 selects gray `00858585` in an earlier
+branch. The color setter is `0168da04 -> graphicsForeColorSetter`.
+This establishes a renderer dependency, not just a checkbox-state flag.
+A live byte change may need a full reading redraw/reopen to replace cached
+rendering. Claude owns that live test; this analysis did not modify the process.
+
+### KinnorP encryption-key construction
+
+The database-open path references `KinnorP` at `01b03dcb` and constructs:
+
+`"DaLifneiMi" + UCase("a") + "tt"` = **`DaLifneiMiAtt`**
+
+The literal/concatenation instructions are at `01b03ec0..01b03ef7`; the
+result is passed to `016c8ea4` at `01b03f15`. That wrapper dispatches through
+`023ac6ee`, plugin slot `+1d8`. Registration at `023ae16e..023ae181` resolves
+that exact slot as `RealSQLDatabase.EncryptionKey.Set`, confirming both the
+purpose and the case-sensitive key. No MD5 derivation occurs in this path.
+
+The creation path uses
+`CREATE TABLE Preferences (FieldName Text Primary Key, FieldValue Text)`
+at `01b0466a`. No explicit page-size configuration was identified in this
+application trace. **The actual database page size remains unverified**;
+query `PRAGMA page_size` through a successfully opened compatible connection.
+The 16 KB encrypted file length is not evidence of a particular page size,
+and the key alone does not establish compatibility with a different SQLite
+encryption implementation.
+
+Independent annotated scratch listings: `coloraction.txt`, `colorsavewide.txt`,
+`colorread.txt`, `colorread2.txt`, `dbopen.txt`, and `encreg.txt` under
+`/tmp/codex-trope-analysis/`.
