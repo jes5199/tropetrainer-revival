@@ -1,0 +1,507 @@
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+01a509ad <.data+0x4709ad>:
+ 1a509ad:	55                   	push   ebp
+ 1a509ae:	8b ec                	mov    ebp,esp
+ 1a509b0:	81 ec b0 00 00 00    	sub    esp,0xb0
+ 1a509b6:	53                   	push   ebx
+ 1a509b7:	56                   	push   esi
+ 1a509b8:	89 a5 54 ff ff ff    	mov    DWORD PTR [ebp-0xac],esp
+ 1a509be:	8b c5                	mov    eax,ebp
+ 1a509c0:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 1a509c3:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 1a509c6:	8b c5                	mov    eax,ebp
+ 1a509c8:	8b 40 0c             	mov    eax,DWORD PTR [eax+0xc]
+ 1a509cb:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 1a509ce:	33 c0                	xor    eax,eax
+ 1a509d0:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 1a509d3:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 1a509d6:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 1a509d9:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1a509dc:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 1a509df:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 1a509e2:	89 45 b8             	mov    DWORD PTR [ebp-0x48],eax
+ 1a509e5:	89 45 b0             	mov    DWORD PTR [ebp-0x50],eax
+ 1a509e8:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a509eb:	89 45 a0             	mov    DWORD PTR [ebp-0x60],eax
+ 1a509ee:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a509f1:	89 45 90             	mov    DWORD PTR [ebp-0x70],eax
+ 1a509f4:	88 45 8e             	mov    BYTE PTR [ebp-0x72],al
+ 1a509f7:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a509fa:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50a00:	88 85 7a ff ff ff    	mov    BYTE PTR [ebp-0x86],al
+ 1a50a06:	89 85 70 ff ff ff    	mov    DWORD PTR [ebp-0x90],eax
+ 1a50a0c:	89 85 68 ff ff ff    	mov    DWORD PTR [ebp-0x98],eax
+ 1a50a12:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 1a50a18:	50                   	push   eax
+ 1a50a19:	50                   	push   eax
+ 1a50a1a:	50                   	push   eax
+ 1a50a1b:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 1a50a1e:	e8 3d 50 26 74       	call   0x75cb5a60 <RuntimeLockString>
+ 1a50a23:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a29:	e8 b2 10 36 74       	call   0x75db1ae0 <RuntimeStackCheck>
+ 1a50a2e:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a34:	50                   	push   eax
+ 1a50a35:	50                   	push   eax
+ 1a50a36:	50                   	push   eax
+ 1a50a37:	ff 75 c0             	push   DWORD PTR [ebp-0x40]
+ 1a50a3a:	e8 41 50 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50a3f:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a45:	33 c0                	xor    eax,eax
+ 1a50a47:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 1a50a4a:	50                   	push   eax
+ 1a50a4b:	50                   	push   eax
+ 1a50a4c:	50                   	push   eax
+ 1a50a4d:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 1a50a50:	e8 83 38 c7 ff       	call   0x16c42d8
+ 1a50a55:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a5b:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 1a50a5e:	50                   	push   eax
+ 1a50a5f:	50                   	push   eax
+ 1a50a60:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 1a50a63:	50                   	push   eax
+ 1a50a64:	e8 b7 f7 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50a69:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a6f:	33 c0                	xor    eax,eax
+ 1a50a71:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 1a50a74:	8b 4d c0             	mov    ecx,DWORD PTR [ebp-0x40]
+ 1a50a77:	89 4d c8             	mov    DWORD PTR [ebp-0x38],ecx
+ 1a50a7a:	50                   	push   eax
+ 1a50a7b:	50                   	push   eax
+ 1a50a7c:	50                   	push   eax
+ 1a50a7d:	51                   	push   ecx
+ 1a50a7e:	e8 fd 4f 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50a83:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50a89:	33 c0                	xor    eax,eax
+ 1a50a8b:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 1a50a8e:	50                   	push   eax
+ 1a50a8f:	50                   	push   eax
+ 1a50a90:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 1a50a93:	68 00 00 00 00       	push   0x0
+ 1a50a98:	e8 83 f7 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50a9d:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50aa3:	33 c0                	xor    eax,eax
+ 1a50aa5:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 1a50aa8:	b9 00 00 00 00       	mov    ecx,0x0
+ 1a50aad:	89 4d d8             	mov    DWORD PTR [ebp-0x28],ecx
+ 1a50ab0:	33 c0                	xor    eax,eax
+ 1a50ab2:	89 45 b8             	mov    DWORD PTR [ebp-0x48],eax
+ 1a50ab5:	89 45 b0             	mov    DWORD PTR [ebp-0x50],eax
+ 1a50ab8:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50abb:	89 45 a0             	mov    DWORD PTR [ebp-0x60],eax
+ 1a50abe:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50ac1:	89 45 90             	mov    DWORD PTR [ebp-0x70],eax
+ 1a50ac4:	88 45 8e             	mov    BYTE PTR [ebp-0x72],al
+ 1a50ac7:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50aca:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50ad0:	88 85 7a ff ff ff    	mov    BYTE PTR [ebp-0x86],al
+ 1a50ad6:	89 85 70 ff ff ff    	mov    DWORD PTR [ebp-0x90],eax
+ 1a50adc:	ba 01 00 00 00       	mov    edx,0x1
+ 1a50ae1:	89 55 e0             	mov    DWORD PTR [ebp-0x20],edx
+ 1a50ae4:	8b 45 f0             	mov    eax,DWORD PTR [ebp-0x10]
+ 1a50ae7:	b9 02 00 00 00       	mov    ecx,0x2
+ 1a50aec:	81 f9 00 00 00 00    	cmp    ecx,0x0
+ 1a50af2:	0f 84 08 00 00 00    	je     0x1a50b00
+ 1a50af8:	99                   	cdq
+ 1a50af9:	f7 f9                	idiv   ecx
+ 1a50afb:	e9 05 00 00 00       	jmp    0x1a50b05
+ 1a50b00:	b8 00 00 00 00       	mov    eax,0x0
+ 1a50b05:	89 45 b8             	mov    DWORD PTR [ebp-0x48],eax
+ 1a50b08:	b9 01 00 00 00       	mov    ecx,0x1
+ 1a50b0d:	03 c1                	add    eax,ecx
+ 1a50b0f:	89 45 b0             	mov    DWORD PTR [ebp-0x50],eax
+ 1a50b12:	8b 55 e0             	mov    edx,DWORD PTR [ebp-0x20]
+ 1a50b15:	3b c2                	cmp    eax,edx
+ 1a50b17:	0f 9c c3             	setl   bl
+ 1a50b1a:	83 e3 01             	and    ebx,0x1
+ 1a50b1d:	88 9d 7a ff ff ff    	mov    BYTE PTR [ebp-0x86],bl
+ 1a50b23:	33 d2                	xor    edx,edx
+ 1a50b25:	3b da                	cmp    ebx,edx
+ 1a50b27:	0f 85 44 02 00 00    	jne    0x1a50d71
+ 1a50b2d:	33 f6                	xor    esi,esi
+ 1a50b2f:	89 75 a8             	mov    DWORD PTR [ebp-0x58],esi
+ 1a50b32:	89 75 a0             	mov    DWORD PTR [ebp-0x60],esi
+ 1a50b35:	89 75 98             	mov    DWORD PTR [ebp-0x68],esi
+ 1a50b38:	89 75 90             	mov    DWORD PTR [ebp-0x70],esi
+ 1a50b3b:	8b d6                	mov    edx,esi
+ 1a50b3d:	88 55 8e             	mov    BYTE PTR [ebp-0x72],dl
+ 1a50b40:	89 75 84             	mov    DWORD PTR [ebp-0x7c],esi
+ 1a50b43:	89 b5 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],esi
+ 1a50b49:	50                   	push   eax
+ 1a50b4a:	50                   	push   eax
+ 1a50b4b:	50                   	push   eax
+ 1a50b4c:	ff 75 98             	push   DWORD PTR [ebp-0x68]
+ 1a50b4f:	e8 2c 4f 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50b54:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50b5a:	33 c0                	xor    eax,eax
+ 1a50b5c:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50b5f:	50                   	push   eax
+ 1a50b60:	50                   	push   eax
+ 1a50b61:	50                   	push   eax
+ 1a50b62:	ff 75 a8             	push   DWORD PTR [ebp-0x58]
+ 1a50b65:	e8 16 4f 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50b6a:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50b70:	33 c0                	xor    eax,eax
+ 1a50b72:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50b75:	50                   	push   eax
+ 1a50b76:	68 01 00 00 00       	push   0x1
+ 1a50b7b:	ff 75 e0             	push   DWORD PTR [ebp-0x20]
+ 1a50b7e:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 1a50b81:	e8 df 82 cc ff       	call   0x1718e65
+ 1a50b86:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50b8c:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50b8f:	50                   	push   eax
+ 1a50b90:	50                   	push   eax
+ 1a50b91:	50                   	push   eax
+ 1a50b92:	50                   	push   eax
+ 1a50b93:	e8 42 5b cc ff       	call   0x17166da
+ 1a50b98:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50b9e:	89 45 a0             	mov    DWORD PTR [ebp-0x60],eax
+ 1a50ba1:	50                   	push   eax
+ 1a50ba2:	50                   	push   eax
+ 1a50ba3:	50                   	push   eax
+ 1a50ba4:	50                   	push   eax
+ 1a50ba5:	e8 d3 72 cc ff       	call   0x1717e7d
+ 1a50baa:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50bb0:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50bb3:	50                   	push   eax
+ 1a50bb4:	50                   	push   eax
+ 1a50bb5:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50bb8:	50                   	push   eax
+ 1a50bb9:	e8 62 f6 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50bbe:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50bc4:	33 c0                	xor    eax,eax
+ 1a50bc6:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1a50bc9:	8b 4d 98             	mov    ecx,DWORD PTR [ebp-0x68]
+ 1a50bcc:	89 4d d0             	mov    DWORD PTR [ebp-0x30],ecx
+ 1a50bcf:	50                   	push   eax
+ 1a50bd0:	50                   	push   eax
+ 1a50bd1:	50                   	push   eax
+ 1a50bd2:	51                   	push   ecx
+ 1a50bd3:	e8 a8 4e 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50bd8:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50bde:	33 c0                	xor    eax,eax
+ 1a50be0:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50be3:	50                   	push   eax
+ 1a50be4:	50                   	push   eax
+ 1a50be5:	50                   	push   eax
+ 1a50be6:	ff 75 a8             	push   DWORD PTR [ebp-0x58]
+ 1a50be9:	e8 92 4e 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50bee:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50bf4:	33 c0                	xor    eax,eax
+ 1a50bf6:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50bf9:	50                   	push   eax
+ 1a50bfa:	50                   	push   eax
+ 1a50bfb:	50                   	push   eax
+ 1a50bfc:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50bff:	e8 96 7c cc ff       	call   0x171889a
+ 1a50c04:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c0a:	89 45 90             	mov    DWORD PTR [ebp-0x70],eax
+ 1a50c0d:	b9 01 00 00 00       	mov    ecx,0x1
+ 1a50c12:	3b c1                	cmp    eax,ecx
+ 1a50c14:	0f 94 c2             	sete   dl
+ 1a50c17:	83 e2 01             	and    edx,0x1
+ 1a50c1a:	88 55 8e             	mov    BYTE PTR [ebp-0x72],dl
+ 1a50c1d:	33 db                	xor    ebx,ebx
+ 1a50c1f:	3b d3                	cmp    edx,ebx
+ 1a50c21:	0f 84 5e 00 00 00    	je     0x1a50c85
+ 1a50c27:	50                   	push   eax
+ 1a50c28:	50                   	push   eax
+ 1a50c29:	50                   	push   eax
+ 1a50c2a:	ff 75 84             	push   DWORD PTR [ebp-0x7c]
+ 1a50c2d:	e8 4e 4e 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50c32:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c38:	33 c0                	xor    eax,eax
+ 1a50c3a:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50c3d:	50                   	push   eax
+ 1a50c3e:	50                   	push   eax
+ 1a50c3f:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50c42:	68 b4 95 3c 02       	push   0x23c95b4
+ 1a50c47:	e8 14 f6 35 74       	call   0x75db0260 <RuntimeAddString>
+ 1a50c4c:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c52:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50c55:	50                   	push   eax
+ 1a50c56:	50                   	push   eax
+ 1a50c57:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50c5a:	50                   	push   eax
+ 1a50c5b:	e8 c0 f5 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50c60:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c66:	33 c0                	xor    eax,eax
+ 1a50c68:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1a50c6b:	8b 4d 84             	mov    ecx,DWORD PTR [ebp-0x7c]
+ 1a50c6e:	89 4d d0             	mov    DWORD PTR [ebp-0x30],ecx
+ 1a50c71:	50                   	push   eax
+ 1a50c72:	50                   	push   eax
+ 1a50c73:	50                   	push   eax
+ 1a50c74:	51                   	push   ecx
+ 1a50c75:	e8 06 4e 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50c7a:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c80:	33 c0                	xor    eax,eax
+ 1a50c82:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50c85:	50                   	push   eax
+ 1a50c86:	50                   	push   eax
+ 1a50c87:	50                   	push   eax
+ 1a50c88:	ff b5 7c ff ff ff    	push   DWORD PTR [ebp-0x84]
+ 1a50c8e:	e8 ed 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50c93:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50c99:	33 c0                	xor    eax,eax
+ 1a50c9b:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50ca1:	50                   	push   eax
+ 1a50ca2:	50                   	push   eax
+ 1a50ca3:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50ca6:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 1a50ca9:	e8 b2 f5 35 74       	call   0x75db0260 <RuntimeAddString>
+ 1a50cae:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50cb4:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50cba:	50                   	push   eax
+ 1a50cbb:	50                   	push   eax
+ 1a50cbc:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 1a50cbf:	50                   	push   eax
+ 1a50cc0:	e8 5b f5 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50cc5:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50ccb:	33 c0                	xor    eax,eax
+ 1a50ccd:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 1a50cd0:	8b 8d 7c ff ff ff    	mov    ecx,DWORD PTR [ebp-0x84]
+ 1a50cd6:	89 4d d8             	mov    DWORD PTR [ebp-0x28],ecx
+ 1a50cd9:	50                   	push   eax
+ 1a50cda:	50                   	push   eax
+ 1a50cdb:	50                   	push   eax
+ 1a50cdc:	51                   	push   ecx
+ 1a50cdd:	e8 9e 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50ce2:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50ce8:	33 c0                	xor    eax,eax
+ 1a50cea:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50cf0:	50                   	push   eax
+ 1a50cf1:	50                   	push   eax
+ 1a50cf2:	50                   	push   eax
+ 1a50cf3:	ff 75 a8             	push   DWORD PTR [ebp-0x58]
+ 1a50cf6:	e8 85 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50cfb:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d01:	33 c0                	xor    eax,eax
+ 1a50d03:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50d06:	50                   	push   eax
+ 1a50d07:	50                   	push   eax
+ 1a50d08:	50                   	push   eax
+ 1a50d09:	ff 75 98             	push   DWORD PTR [ebp-0x68]
+ 1a50d0c:	e8 6f 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50d11:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d17:	33 c0                	xor    eax,eax
+ 1a50d19:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50d1c:	50                   	push   eax
+ 1a50d1d:	50                   	push   eax
+ 1a50d1e:	50                   	push   eax
+ 1a50d1f:	ff 75 84             	push   DWORD PTR [ebp-0x7c]
+ 1a50d22:	e8 59 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50d27:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d2d:	33 c0                	xor    eax,eax
+ 1a50d2f:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50d32:	50                   	push   eax
+ 1a50d33:	50                   	push   eax
+ 1a50d34:	50                   	push   eax
+ 1a50d35:	ff b5 7c ff ff ff    	push   DWORD PTR [ebp-0x84]
+ 1a50d3b:	e8 40 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50d40:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d46:	33 c0                	xor    eax,eax
+ 1a50d48:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50d4e:	e8 6d 89 29 74       	call   0x75ce96c0 <RuntimeBackgroundTask>
+ 1a50d53:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d59:	8b 45 e0             	mov    eax,DWORD PTR [ebp-0x20]
+ 1a50d5c:	b9 01 00 00 00       	mov    ecx,0x1
+ 1a50d61:	03 c1                	add    eax,ecx
+ 1a50d63:	89 85 70 ff ff ff    	mov    DWORD PTR [ebp-0x90],eax
+ 1a50d69:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 1a50d6c:	e9 73 fd ff ff       	jmp    0x1a50ae4
+ 1a50d71:	50                   	push   eax
+ 1a50d72:	50                   	push   eax
+ 1a50d73:	50                   	push   eax
+ 1a50d74:	ff 75 a8             	push   DWORD PTR [ebp-0x58]
+ 1a50d77:	e8 04 4d 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50d7c:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d82:	33 c0                	xor    eax,eax
+ 1a50d84:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50d87:	50                   	push   eax
+ 1a50d88:	50                   	push   eax
+ 1a50d89:	50                   	push   eax
+ 1a50d8a:	ff 75 98             	push   DWORD PTR [ebp-0x68]
+ 1a50d8d:	e8 ee 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50d92:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50d98:	33 c0                	xor    eax,eax
+ 1a50d9a:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50d9d:	50                   	push   eax
+ 1a50d9e:	50                   	push   eax
+ 1a50d9f:	50                   	push   eax
+ 1a50da0:	ff 75 84             	push   DWORD PTR [ebp-0x7c]
+ 1a50da3:	e8 d8 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50da8:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50dae:	33 c0                	xor    eax,eax
+ 1a50db0:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50db3:	50                   	push   eax
+ 1a50db4:	50                   	push   eax
+ 1a50db5:	50                   	push   eax
+ 1a50db6:	ff b5 7c ff ff ff    	push   DWORD PTR [ebp-0x84]
+ 1a50dbc:	e8 bf 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50dc1:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50dc7:	33 c0                	xor    eax,eax
+ 1a50dc9:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50dcf:	50                   	push   eax
+ 1a50dd0:	50                   	push   eax
+ 1a50dd1:	50                   	push   eax
+ 1a50dd2:	ff b5 60 ff ff ff    	push   DWORD PTR [ebp-0xa0]
+ 1a50dd8:	e8 a3 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50ddd:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50de3:	33 c0                	xor    eax,eax
+ 1a50de5:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 1a50deb:	50                   	push   eax
+ 1a50dec:	50                   	push   eax
+ 1a50ded:	50                   	push   eax
+ 1a50dee:	ff b5 68 ff ff ff    	push   DWORD PTR [ebp-0x98]
+ 1a50df4:	e8 87 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50df9:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50dff:	33 c0                	xor    eax,eax
+ 1a50e01:	89 85 68 ff ff ff    	mov    DWORD PTR [ebp-0x98],eax
+ 1a50e07:	50                   	push   eax
+ 1a50e08:	50                   	push   eax
+ 1a50e09:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1a50e0c:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 1a50e0f:	e8 a4 77 cc ff       	call   0x17185b8
+ 1a50e14:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50e1a:	89 85 68 ff ff ff    	mov    DWORD PTR [ebp-0x98],eax
+ 1a50e20:	50                   	push   eax
+ 1a50e21:	50                   	push   eax
+ 1a50e22:	50                   	push   eax
+ 1a50e23:	50                   	push   eax
+ 1a50e24:	e8 81 a2 cc ff       	call   0x171b0aa
+ 1a50e29:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50e2f:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 1a50e35:	50                   	push   eax
+ 1a50e36:	50                   	push   eax
+ 1a50e37:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 1a50e3a:	50                   	push   eax
+ 1a50e3b:	e8 e0 f3 35 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1a50e40:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50e46:	33 c0                	xor    eax,eax
+ 1a50e48:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 1a50e4b:	8b 8d 60 ff ff ff    	mov    ecx,DWORD PTR [ebp-0xa0]
+ 1a50e51:	89 4d e8             	mov    DWORD PTR [ebp-0x18],ecx
+ 1a50e54:	e9 00 00 00 00       	jmp    0x1a50e59
+ 1a50e59:	33 c0                	xor    eax,eax
+ 1a50e5b:	89 85 58 ff ff ff    	mov    DWORD PTR [ebp-0xa8],eax
+ 1a50e61:	e9 0e 00 00 00       	jmp    0x1a50e74
+ 1a50e66:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 1a50e69:	00 58 ff             	add    BYTE PTR [eax-0x1],bl
+ 1a50e6c:	ff                   	(bad)
+ 1a50e6d:	ff 8b a5 54 ff ff    	dec    DWORD PTR [ebx-0xab5b]
+ 1a50e73:	ff 50 50             	call   DWORD PTR [eax+0x50]
+ 1a50e76:	50                   	push   eax
+ 1a50e77:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 1a50e7a:	e8 01 4c 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50e7f:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50e85:	33 c0                	xor    eax,eax
+ 1a50e87:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 1a50e8a:	50                   	push   eax
+ 1a50e8b:	50                   	push   eax
+ 1a50e8c:	50                   	push   eax
+ 1a50e8d:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 1a50e90:	e8 eb 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50e95:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50e9b:	33 c0                	xor    eax,eax
+ 1a50e9d:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 1a50ea0:	50                   	push   eax
+ 1a50ea1:	50                   	push   eax
+ 1a50ea2:	50                   	push   eax
+ 1a50ea3:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1a50ea6:	e8 d5 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50eab:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50eb1:	33 c0                	xor    eax,eax
+ 1a50eb3:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1a50eb6:	50                   	push   eax
+ 1a50eb7:	50                   	push   eax
+ 1a50eb8:	50                   	push   eax
+ 1a50eb9:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 1a50ebc:	e8 bf 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50ec1:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50ec7:	33 c0                	xor    eax,eax
+ 1a50ec9:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 1a50ecc:	50                   	push   eax
+ 1a50ecd:	50                   	push   eax
+ 1a50ece:	50                   	push   eax
+ 1a50ecf:	ff 75 c0             	push   DWORD PTR [ebp-0x40]
+ 1a50ed2:	e8 a9 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50ed7:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50edd:	33 c0                	xor    eax,eax
+ 1a50edf:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 1a50ee2:	50                   	push   eax
+ 1a50ee3:	50                   	push   eax
+ 1a50ee4:	50                   	push   eax
+ 1a50ee5:	ff 75 a8             	push   DWORD PTR [ebp-0x58]
+ 1a50ee8:	e8 93 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50eed:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50ef3:	33 c0                	xor    eax,eax
+ 1a50ef5:	89 45 a8             	mov    DWORD PTR [ebp-0x58],eax
+ 1a50ef8:	50                   	push   eax
+ 1a50ef9:	50                   	push   eax
+ 1a50efa:	50                   	push   eax
+ 1a50efb:	ff 75 98             	push   DWORD PTR [ebp-0x68]
+ 1a50efe:	e8 7d 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50f03:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f09:	33 c0                	xor    eax,eax
+ 1a50f0b:	89 45 98             	mov    DWORD PTR [ebp-0x68],eax
+ 1a50f0e:	50                   	push   eax
+ 1a50f0f:	50                   	push   eax
+ 1a50f10:	50                   	push   eax
+ 1a50f11:	ff 75 84             	push   DWORD PTR [ebp-0x7c]
+ 1a50f14:	e8 67 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50f19:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f1f:	33 c0                	xor    eax,eax
+ 1a50f21:	89 45 84             	mov    DWORD PTR [ebp-0x7c],eax
+ 1a50f24:	50                   	push   eax
+ 1a50f25:	50                   	push   eax
+ 1a50f26:	50                   	push   eax
+ 1a50f27:	ff b5 7c ff ff ff    	push   DWORD PTR [ebp-0x84]
+ 1a50f2d:	e8 4e 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50f32:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f38:	33 c0                	xor    eax,eax
+ 1a50f3a:	89 85 7c ff ff ff    	mov    DWORD PTR [ebp-0x84],eax
+ 1a50f40:	50                   	push   eax
+ 1a50f41:	50                   	push   eax
+ 1a50f42:	50                   	push   eax
+ 1a50f43:	ff b5 68 ff ff ff    	push   DWORD PTR [ebp-0x98]
+ 1a50f49:	e8 32 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50f4e:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f54:	33 c0                	xor    eax,eax
+ 1a50f56:	89 85 68 ff ff ff    	mov    DWORD PTR [ebp-0x98],eax
+ 1a50f5c:	50                   	push   eax
+ 1a50f5d:	50                   	push   eax
+ 1a50f5e:	50                   	push   eax
+ 1a50f5f:	ff b5 60 ff ff ff    	push   DWORD PTR [ebp-0xa0]
+ 1a50f65:	e8 16 4b 26 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1a50f6a:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f70:	33 c0                	xor    eax,eax
+ 1a50f72:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 1a50f78:	8b 8d 58 ff ff ff    	mov    ecx,DWORD PTR [ebp-0xa8]
+ 1a50f7e:	3b c8                	cmp    ecx,eax
+ 1a50f80:	0f 84 2b 00 00 00    	je     0x1a50fb1
+ 1a50f86:	50                   	push   eax
+ 1a50f87:	50                   	push   eax
+ 1a50f88:	50                   	push   eax
+ 1a50f89:	51                   	push   ecx
+ 1a50f8a:	e8 81 9c 43 74       	call   0x75e8ac10 <RuntimeReraiseException>
+ 1a50f8f:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50f95:	50                   	push   eax
+ 1a50f96:	50                   	push   eax
+ 1a50f97:	50                   	push   eax
+ 1a50f98:	ff b5 58 ff ff ff    	push   DWORD PTR [ebp-0xa8]
+ 1a50f9e:	e8 8d 4a 26 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 1a50fa3:	8b a5 54 ff ff ff    	mov    esp,DWORD PTR [ebp-0xac]
+ 1a50fa9:	33 c0                	xor    eax,eax
+ 1a50fab:	89 85 58 ff ff ff    	mov    DWORD PTR [ebp-0xa8],eax
+ 1a50fb1:	8b 45 e8             	mov    eax,DWORD PTR [ebp-0x18]
+ 1a50fb4:	5e                   	pop    esi
+ 1a50fb5:	5b                   	pop    ebx
+ 1a50fb6:	81 c4 b0 00 00 00    	add    esp,0xb0
+ 1a50fbc:	5d                   	pop    ebp
+ 1a50fbd:	c3                   	ret

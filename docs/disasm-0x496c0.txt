@@ -1,0 +1,106 @@
+
+/tmp/claude-1000/-home-jes-tropetrainer-revival/b8223333-50de-403b-9c92-7dc803473bcc/scratchpad/wineprefix/prefix/drive_c/Program Files/Kinnor Software/TropeTrainer6/TropeTrainer6 Libs/XojoGUIFramework32.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+100496c0 <.text+0x486c0>:
+100496c0:	51                   	push   ecx
+100496c1:	ff 15 ac a2 37 10    	call   DWORD PTR ds:0x1037a2ac
+100496c7:	66 0f 6e c0          	movd   xmm0,eax
+100496cb:	f3 0f e6 c0          	cvtdq2pd xmm0,xmm0
+100496cf:	c1 e8 1f             	shr    eax,0x1f
+100496d2:	f2 0f 58 04 c5 70 33 	addsd  xmm0,QWORD PTR [eax*8+0x11be3370]
+100496d9:	be 11 
+100496db:	f2 0f 59 05 20 30 be 	mulsd  xmm0,QWORD PTR ds:0x11be3020
+100496e2:	11 
+100496e3:	f2 0f 2c c0          	cvttsd2si eax,xmm0
+100496e7:	39 05 c8 ae c4 11    	cmp    DWORD PTR ds:0x11c4aec8,eax
+100496ed:	0f 84 a0 00 00 00    	je     0x10049793
+100496f3:	83 3d 20 a4 c4 11 00 	cmp    DWORD PTR ds:0x11c4a420,0x0
+100496fa:	a3 c8 ae c4 11       	mov    ds:0x11c4aec8,eax
+100496ff:	75 21                	jne    0x10049722
+10049701:	68 fc 50 bd 11       	push   0x11bd50fc
+10049706:	68 fc 50 bd 11       	push   0x11bd50fc
+1004970b:	68 8c 52 bd 11       	push   0x11bd528c
+10049710:	68 b9 05 00 00       	push   0x5b9
+10049715:	68 0c 52 bd 11       	push   0x11bd520c
+1004971a:	e8 b1 5d 0b 00       	call   0x100ff4d0
+1004971f:	83 c4 14             	add    esp,0x14
+10049722:	32 c9                	xor    cl,cl
+10049724:	e8 c7 88 0c 00       	call   0x10111ff0
+10049729:	80 3d 90 9b c4 11 00 	cmp    BYTE PTR ds:0x11c49b90,0x0
+10049730:	74 36                	je     0x10049768
+10049732:	80 3d 93 9b c4 11 00 	cmp    BYTE PTR ds:0x11c49b93,0x0
+10049739:	74 07                	je     0x10049742
+1004973b:	e8 e0 c3 01 00       	call   0x10065b20
+10049740:	eb 0f                	jmp    0x10049751
+10049742:	8b 0d 84 9b c4 11    	mov    ecx,DWORD PTR ds:0x11c49b84
+10049748:	85 c9                	test   ecx,ecx
+1004974a:	74 05                	je     0x10049751
+1004974c:	8b 01                	mov    eax,DWORD PTR [ecx]
+1004974e:	ff 50 14             	call   DWORD PTR [eax+0x14]
+10049751:	6a 03                	push   0x3
+10049753:	ff 15 a8 a7 37 10    	call   DWORD PTR ds:0x1037a7a8
+10049759:	b9 00 80 ff ff       	mov    ecx,0xffff8000
+1004975e:	66 85 c1             	test   cx,ax
+10049761:	74 05                	je     0x10049768
+10049763:	e8 c8 70 01 00       	call   0x10060830
+10049768:	ff 15 ac a2 37 10    	call   DWORD PTR ds:0x1037a2ac
+1004976e:	66 0f 6e c0          	movd   xmm0,eax
+10049772:	f3 0f e6 c0          	cvtdq2pd xmm0,xmm0
+10049776:	c1 e8 1f             	shr    eax,0x1f
+10049779:	f2 0f 58 04 c5 70 33 	addsd  xmm0,QWORD PTR [eax*8+0x11be3370]
+10049780:	be 11 
+10049782:	f2 0f 59 05 20 30 be 	mulsd  xmm0,QWORD PTR ds:0x11be3020
+10049789:	11 
+1004978a:	f2 0f 2c c0          	cvttsd2si eax,xmm0
+1004978e:	a3 c8 ae c4 11       	mov    ds:0x11c4aec8,eax
+10049793:	59                   	pop    ecx
+10049794:	c3                   	ret
+10049795:	cc                   	int3
+10049796:	cc                   	int3
+10049797:	cc                   	int3
+10049798:	cc                   	int3
+10049799:	cc                   	int3
+1004979a:	cc                   	int3
+1004979b:	cc                   	int3
+1004979c:	cc                   	int3
+1004979d:	cc                   	int3
+1004979e:	cc                   	int3
+1004979f:	cc                   	int3
+100497a0:	55                   	push   ebp
+100497a1:	8b ec                	mov    ebp,esp
+100497a3:	83 ec 1c             	sub    esp,0x1c
+100497a6:	53                   	push   ebx
+100497a7:	6a 1b                	push   0x1b
+100497a9:	ff 15 a8 a7 37 10    	call   DWORD PTR ds:0x1037a7a8
+100497af:	0f b7 d8             	movzx  ebx,ax
+100497b2:	c1 eb 0f             	shr    ebx,0xf
+100497b5:	80 e3 01             	and    bl,0x1
+100497b8:	74 2b                	je     0x100497e5
+100497ba:	6a 01                	push   0x1
+100497bc:	68 09 01 00 00       	push   0x109
+100497c1:	68 00 01 00 00       	push   0x100
+100497c6:	0f 57 c0             	xorps  xmm0,xmm0
+100497c9:	c7 45 e4 00 00 00 00 	mov    DWORD PTR [ebp-0x1c],0x0
+100497d0:	6a 00                	push   0x0
+100497d2:	8d 45 e4             	lea    eax,[ebp-0x1c]
+100497d5:	66 0f d6 45 f8       	movq   QWORD PTR [ebp-0x8],xmm0
+100497da:	50                   	push   eax
+100497db:	0f 11 45 e8          	movups XMMWORD PTR [ebp-0x18],xmm0
+100497df:	ff 15 ac a7 37 10    	call   DWORD PTR ds:0x1037a7ac
+100497e5:	8a c3                	mov    al,bl
+100497e7:	5b                   	pop    ebx
+100497e8:	8b e5                	mov    esp,ebp
+100497ea:	5d                   	pop    ebp
+100497eb:	c3                   	ret
+100497ec:	cc                   	int3
+100497ed:	cc                   	int3
+100497ee:	cc                   	int3
+100497ef:	cc                   	int3
+100497f0:	6a 06                	push   0x6
+100497f2:	ff 15 78 a7 37 10    	call   DWORD PTR ds:0x1037a778
+100497f8:	66 8b c8             	mov    cx,ax
+100497fb:	8b d0                	mov    edx,eax
+100497fd:	0f b6 c0             	movzx  eax,al

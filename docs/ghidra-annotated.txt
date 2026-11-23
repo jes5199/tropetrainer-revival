@@ -1,0 +1,291 @@
+Picked up _JAVA_OPTIONS: -Xmx2200m
+Picked up _JAVA_OPTIONS: -Xmx2200m
+Picked up _JAVA_OPTIONS: -Xmx2200m
+Picked up _JAVA_OPTIONS: -Xmx2200m
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (build 25.0.5.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 25.0.5.1+2-1-24.04.1-Ubuntu, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1922 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 120 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 120 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 120 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/root-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (6221 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 96 extension points (47 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /wine/gh_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /wine/ghproj/trope (HeadlessAnalyzer)  
+INFO  Creating project: /wine/ghproj/trope (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /wine/ghproj/trope (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///wine/dump_overlay_a.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x15e0000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib/x86_64-linux-gnu/jni, /usr/lib/x86_64-linux-gnu, /usr/lib/jni] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///wine/dump_overlay_a.bin (HeadlessAnalyzer)  
+ERROR VarnodeContext: out of address spaces at @0236525c for: ECX-0236525c (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @0190512a for: ESP-0190512a (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @022d1465 for: ECX-022d1465 (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @02148e42 for: EAX-02148e42 (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @021a91b7 for: EDX-021a91b7 (VarnodeContext)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+ERROR VarnodeContext: out of address spaces at @0236525c for: ECX-0236525c (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @0190512a for: ESP-0190512a (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @022d1465 for: ECX-022d1465 (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @02148e42 for: EAX-02148e42 (VarnodeContext)  
+ERROR VarnodeContext: out of address spaces at @021a91b7 for: EDX-021a91b7 (VarnodeContext)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              1.303 secs
+    Apply Data Archives                        0.434 secs
+    Call-Fixup Installer                       0.168 secs
+    Create Address Tables                      5.949 secs
+    Create Function                           15.455 secs
+    Decompiler Switch Analysis                 7.455 secs
+    Disassemble                               74.780 secs
+    Disassemble Entry Points                   0.001 secs
+    Embedded Media                             0.140 secs
+    External Entry References                  0.000 secs
+    Function ID                               22.315 secs
+    Function Start Pre Search                  0.241 secs
+    Function Start Search                      1.435 secs
+    Function Start Search After Code           0.942 secs
+    Non-Returning Functions - Discovered      17.412 secs
+    Reference                                  4.094 secs
+    Scalar Operand References                 32.956 secs
+    Shared Return Calls                        3.890 secs
+    Source Language Support                    0.004 secs
+    Stack                                    145.436 secs
+    Subroutine References                      5.290 secs
+    X86 Function Callee Purge                 15.790 secs
+    x86 Constant Reference Analyzer           67.725 secs
+-----------------------------------------------------
+     Total Time   423 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///wine/dump_overlay_a.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompList.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /wine/gh_scripts/DecompList.java (HeadlessAnalyzer)  
+INFO  DecompList.java> ==== FUNC 021d5091 FUN_021d5091 ==== (GhidraScript)  
+INFO  DecompList.java> 
+/* WARNING: Unable to track spacebase fully for stack */
+/* WARNING: Removing unreachable block (ram,0x021d5c27) */
+
+void FUN_021d5091(int *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  
+  RuntimeLockArray__RuntimeLockObject(param_1,0,0,0);
+  RuntimeStackCheck();
+  RuntimeUnlockObject();
+  iVar2 = (**(code **)(*param_1 + 0x170))();
+  if (iVar2 == 0) {
+    RaiseNilObjectException();
+  }
+  FUN_016808cc();
+  iVar2 = RuntimeStringCompare();
+  if (iVar2 == 0) {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x174))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d52a3;
+    bVar1 = false;
+  }
+  else {
+LAB_021d52a3:
+    bVar1 = true;
+  }
+  if (bVar1) {
+LAB_021d5350:
+    bVar1 = true;
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x178))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d5350;
+    bVar1 = false;
+  }
+  if (bVar1) {
+LAB_021d5400:
+    bVar1 = true;
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x17c))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d5400;
+    bVar1 = false;
+  }
+  if (bVar1) {
+LAB_021d54cb:
+    bVar1 = true;
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x180))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d54cb;
+    bVar1 = false;
+  }
+  if (bVar1) {
+LAB_021d5596:
+    bVar1 = true;
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x184))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d5596;
+    bVar1 = false;
+  }
+  if (bVar1) {
+LAB_021d5661:
+    bVar1 = true;
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x188))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 != 0) goto LAB_021d5661;
+    bVar1 = false;
+  }
+  if (!bVar1) {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x18c))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_016808cc();
+    iVar2 = RuntimeStringCompare();
+    if (iVar2 == 0) {
+      bVar1 = false;
+      goto LAB_021d5737;
+    }
+  }
+  bVar1 = true;
+LAB_021d5737:
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  if (bVar1) {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x1e0))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_01659736();
+    RuntimeUnlockObject();
+    RuntimeUnlockObject();
+  }
+  else {
+    RuntimeUnlockObject();
+    iVar2 = (**(code **)(*param_1 + 0x1e0))();
+    if (iVar2 == 0) {
+      RaiseNilObjectException();
+    }
+    FUN_01659736();
+    RuntimeUnlockObject();
+    RuntimeUnlockObject();
+  }
+  RuntimeUnlockObject();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockString();
+  RuntimeUnlockObject();
+  RuntimeUnlockObject();
+  return;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///wine/dump_overlay_a.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///wine/dump_overlay_a.bin (HeadlessAnalyzer)  
+INFO  /dump_overlay_a.bin: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /dump_overlay_a.bin (trope:/dump_overlay_a.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+=====GHIDRA_DONE=====

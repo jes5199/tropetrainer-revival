@@ -1,0 +1,54 @@
+
+/tmp/claude-1000/-home-jes-tropetrainer-revival/b8223333-50de-403b-9c92-7dc803473bcc/scratchpad/wineprefix/prefix/drive_c/Program Files/Kinnor Software/TropeTrainer6/TropeTrainer6 Libs/XojoGUIFramework32.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10049f20 <.text+0x48f20>:
+10049f20:	55                   	push   ebp
+10049f21:	8b ec                	mov    ebp,esp
+10049f23:	6a ff                	push   0xffffffff
+10049f25:	68 47 ef 34 10       	push   0x1034ef47
+10049f2a:	64 a1 00 00 00 00    	mov    eax,fs:0x0
+10049f30:	50                   	push   eax
+10049f31:	56                   	push   esi
+10049f32:	a1 4c 73 c3 11       	mov    eax,ds:0x11c3734c
+10049f37:	33 c5                	xor    eax,ebp
+10049f39:	50                   	push   eax
+10049f3a:	8d 45 f4             	lea    eax,[ebp-0xc]
+10049f3d:	64 a3 00 00 00 00    	mov    fs:0x0,eax
+10049f43:	80 7d 0c 00          	cmp    BYTE PTR [ebp+0xc],0x0
+10049f47:	51                   	push   ecx
+10049f48:	8b 4d 08             	mov    ecx,DWORD PTR [ebp+0x8]
+10049f4b:	8b c4                	mov    eax,esp
+10049f4d:	0f 95 c2             	setne  dl
+10049f50:	89 08                	mov    DWORD PTR [eax],ecx
+10049f52:	85 c9                	test   ecx,ecx
+10049f54:	74 02                	je     0x10049f58
+10049f56:	ff 01                	inc    DWORD PTR [ecx]
+10049f58:	8d 4d 0c             	lea    ecx,[ebp+0xc]
+10049f5b:	e8 a0 31 0e 00       	call   0x1012d100
+10049f60:	8b f0                	mov    esi,eax
+10049f62:	83 c4 04             	add    esp,0x4
+10049f65:	83 3e 00             	cmp    DWORD PTR [esi],0x0
+10049f68:	74 0e                	je     0x10049f78
+10049f6a:	e8 c1 d2 0d 00       	call   0x10127230
+10049f6f:	ff 36                	push   DWORD PTR [esi]
+10049f71:	8b c8                	mov    ecx,eax
+10049f73:	8b 10                	mov    edx,DWORD PTR [eax]
+10049f75:	ff 52 08             	call   DWORD PTR [edx+0x8]
+10049f78:	8b 36                	mov    esi,DWORD PTR [esi]
+10049f7a:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [ebp-0x4],0x0
+10049f81:	8b 4d 0c             	mov    ecx,DWORD PTR [ebp+0xc]
+10049f84:	85 c9                	test   ecx,ecx
+10049f86:	74 05                	je     0x10049f8d
+10049f88:	e8 c3 96 06 00       	call   0x100b3650
+10049f8d:	8b c6                	mov    eax,esi
+10049f8f:	8b 4d f4             	mov    ecx,DWORD PTR [ebp-0xc]
+10049f92:	64 89 0d 00 00 00 00 	mov    DWORD PTR fs:0x0,ecx
+10049f99:	59                   	pop    ecx
+10049f9a:	5e                   	pop    esi
+10049f9b:	8b e5                	mov    esp,ebp
+10049f9d:	5d                   	pop    ebp
+10049f9e:	c3                   	ret
+10049f9f:	cc                   	int3

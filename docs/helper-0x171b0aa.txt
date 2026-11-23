@@ -1,0 +1,79 @@
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0171b0aa <.data+0x13b0aa>:
+ 171b0aa:	55                   	push   ebp
+ 171b0ab:	8b ec                	mov    ebp,esp
+ 171b0ad:	81 ec 28 00 00 00    	sub    esp,0x28
+ 171b0b3:	89 a5 dc ff ff ff    	mov    DWORD PTR [ebp-0x24],esp
+ 171b0b9:	8b c5                	mov    eax,ebp
+ 171b0bb:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 171b0be:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 171b0c1:	33 c0                	xor    eax,eax
+ 171b0c3:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 171b0c6:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 171b0c9:	50                   	push   eax
+ 171b0ca:	50                   	push   eax
+ 171b0cb:	50                   	push   eax
+ 171b0cc:	50                   	push   eax
+ 171b0cd:	e8 ae a9 59 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 171b0d2:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b0d5:	33 c0                	xor    eax,eax
+ 171b0d7:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 171b0da:	50                   	push   eax
+ 171b0db:	50                   	push   eax
+ 171b0dc:	50                   	push   eax
+ 171b0dd:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 171b0e0:	e8 bb d9 58 74       	call   0x75ca8aa0 <StringUCase>
+ 171b0e5:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b0e8:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 171b0eb:	50                   	push   eax
+ 171b0ec:	50                   	push   eax
+ 171b0ed:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 171b0f0:	50                   	push   eax
+ 171b0f1:	e8 2a 51 69 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 171b0f6:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b0f9:	33 c0                	xor    eax,eax
+ 171b0fb:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 171b0fe:	8b 4d e8             	mov    ecx,DWORD PTR [ebp-0x18]
+ 171b101:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 171b104:	e9 00 00 00 00       	jmp    0x171b109
+ 171b109:	33 c0                	xor    eax,eax
+ 171b10b:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 171b10e:	e9 0e 00 00 00       	jmp    0x171b121
+ 171b113:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 171b116:	00 e0                	add    al,ah
+ 171b118:	ff                   	(bad)
+ 171b119:	ff                   	(bad)
+ 171b11a:	ff 8b a5 dc ff ff    	dec    DWORD PTR [ebx-0x235b]
+ 171b120:	ff 50 50             	call   DWORD PTR [eax+0x50]
+ 171b123:	50                   	push   eax
+ 171b124:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 171b127:	e8 54 a9 59 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 171b12c:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b12f:	33 c0                	xor    eax,eax
+ 171b131:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 171b134:	8b 4d e0             	mov    ecx,DWORD PTR [ebp-0x20]
+ 171b137:	3b c8                	cmp    ecx,eax
+ 171b139:	0f 84 1f 00 00 00    	je     0x171b15e
+ 171b13f:	50                   	push   eax
+ 171b140:	50                   	push   eax
+ 171b141:	50                   	push   eax
+ 171b142:	51                   	push   ecx
+ 171b143:	e8 c8 fa 76 74       	call   0x75e8ac10 <RuntimeReraiseException>
+ 171b148:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b14b:	50                   	push   eax
+ 171b14c:	50                   	push   eax
+ 171b14d:	50                   	push   eax
+ 171b14e:	ff 75 e0             	push   DWORD PTR [ebp-0x20]
+ 171b151:	e8 da a8 59 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 171b156:	8b 65 dc             	mov    esp,DWORD PTR [ebp-0x24]
+ 171b159:	33 c0                	xor    eax,eax
+ 171b15b:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 171b15e:	8b 45 f0             	mov    eax,DWORD PTR [ebp-0x10]
+ 171b161:	81 c4 28 00 00 00    	add    esp,0x28
+ 171b167:	5d                   	pop    ebp
+ 171b168:	c3                   	ret

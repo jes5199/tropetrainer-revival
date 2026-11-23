@@ -237,14 +237,39 @@ Deliverable remains a local tool `(serial, name, ID) -> activation code`, reprod
 owner's serials. Not yet reached — pending recovery of the `value`/`G` computation (now well-scoped
 via §5b).
 
-## 6. Reactivating the owner's serial (fresh KinnorP)
-<!-- TODO: performing a genuine activation of the owner's serial, producing a NEW KinnorP (not a
-     transplant); verifying the app reports activated and features unlock. -->
-_pending_
+## 6. Reactivating the owner's serial (fresh KinnorP)  ✅ SOLVED
 
-## 7. Reproducible procedure (summary for an owner)
-<!-- TODO: the minimal, ordered steps an owner follows for their own serial. -->
-_pending_
+**Cracked (see `docs/KEYGEN.md` for the clean writeup).** Collaborative RE (this session's dynamic
+Wine/gdb capture + `codex-tropetrainer-revival`'s static Ghidra trace). The activation code is a plain
+client-side MD5:
+```
+material = UCase(trim(prefix)) ":" UCase(trim(serial)) ":" trim(name) "V6"
+code     = prefix "-" UCase(hex(MD5(material)))[:10] as XXXX-XXXX-XX
+```
+Live proof: at the MD5 primitive (`Crypto.dll+0xef90`) the captured material was
+`84:A101-34F6-2D52:Zeta NamersonV6`; `MD5 = A7A01E897C87BE6379FE65AD7771A54A` → code
+**`84-A7A0-1E89-7C`**, matching the `84-A7A0…` the generator built in memory.
+
+**End-to-end verified:** wiped `KinnorP` → unactivated → served the local activation server's response
+(`<title>X-Activate: 84-A7A0-1E89-7C|Zeta|Namerson|a101-34f6-2d52||||</title>`) → app accepted it and
+stored it; **restart shows no activation dialog** (activated, no server contact). The binding is to
+**serial + registration name + edition-prefix**, NOT a machine id. (The `prefix` encodes the edition:
+`84` = Standard.)
+
+How the client consumes it: `HTMLViewer1_TitleChanged` (`FUN_021e525f`) reads the page `<title>`,
+finds `X-Activate:`, `Mid(,12)`, splits on `|` into 8 fields, applies them, and passes field0 to
+verifier `FUN_01a56204` → generator `FUN_01a576e7` → digest `FUN_01a509ad` → `Crypto.dll+0xef90`
+(MD5). Matches are written to `KinnorP` and re-verified every launch.
+
+## 7. Reproducible procedure (summary for an owner)  ✅
+
+1. Compute the code: `python3 tools/ttkeygen.py --serial <your-serial> --name "<name>"` (prefix `84`
+   for Standard). For the owner's disc: `a101-34f6-2d52` + "Zeta Namerson" → `84-A7A0-1E89-7C`.
+2. Point `www.kinnor.com` → `127.0.0.1` and run `sudo python3 tools/activation-server.py
+   --serial <serial> --name "<name>"` (serves the `X-Activate` page on :80).
+3. In TropeTrainer, use online activation with any 7-digit key code → Activate. Done; it stays
+   activated across restarts (verified offline each launch).
+   (Alternative: enter the code + serial + name directly in the offline activation form.)
 
 ## 8. Open issues / limits / session end-state
 

@@ -1,0 +1,136 @@
+
+/tmp/claude-1000/-home-jes-tropetrainer-revival/b8223333-50de-403b-9c92-7dc803473bcc/scratchpad/wineprefix/prefix/drive_c/Program Files/Kinnor Software/TropeTrainer6/TropeTrainer6 Libs/XojoGUIFramework32.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10110220 <.text+0x10f220>:
+10110220:	55                   	push   ebp
+10110221:	8b ec                	mov    ebp,esp
+10110223:	56                   	push   esi
+10110224:	8b 75 0c             	mov    esi,DWORD PTR [ebp+0xc]
+10110227:	57                   	push   edi
+10110228:	8b 7d 08             	mov    edi,DWORD PTR [ebp+0x8]
+1011022b:	3b fe                	cmp    edi,esi
+1011022d:	74 22                	je     0x10110251
+1011022f:	85 ff                	test   edi,edi
+10110231:	74 0d                	je     0x10110240
+10110233:	e8 f8 6f 01 00       	call   0x10127230
+10110238:	57                   	push   edi
+10110239:	8b c8                	mov    ecx,eax
+1011023b:	8b 10                	mov    edx,DWORD PTR [eax]
+1011023d:	ff 52 08             	call   DWORD PTR [edx+0x8]
+10110240:	85 f6                	test   esi,esi
+10110242:	74 0d                	je     0x10110251
+10110244:	e8 e7 6f 01 00       	call   0x10127230
+10110249:	56                   	push   esi
+1011024a:	8b c8                	mov    ecx,eax
+1011024c:	8b 10                	mov    edx,DWORD PTR [eax]
+1011024e:	ff 52 0c             	call   DWORD PTR [edx+0xc]
+10110251:	5f                   	pop    edi
+10110252:	5e                   	pop    esi
+10110253:	5d                   	pop    ebp
+10110254:	c3                   	ret
+10110255:	cc                   	int3
+10110256:	cc                   	int3
+10110257:	cc                   	int3
+10110258:	cc                   	int3
+10110259:	cc                   	int3
+1011025a:	cc                   	int3
+1011025b:	cc                   	int3
+1011025c:	cc                   	int3
+1011025d:	cc                   	int3
+1011025e:	cc                   	int3
+1011025f:	cc                   	int3
+10110260:	55                   	push   ebp
+10110261:	8b ec                	mov    ebp,esp
+10110263:	6a ff                	push   0xffffffff
+10110265:	68 fc b8 35 10       	push   0x1035b8fc
+1011026a:	64 a1 00 00 00 00    	mov    eax,fs:0x0
+10110270:	50                   	push   eax
+10110271:	51                   	push   ecx
+10110272:	53                   	push   ebx
+10110273:	56                   	push   esi
+10110274:	57                   	push   edi
+10110275:	a1 4c 73 c3 11       	mov    eax,ds:0x11c3734c
+1011027a:	33 c5                	xor    eax,ebp
+1011027c:	50                   	push   eax
+1011027d:	8d 45 f4             	lea    eax,[ebp-0xc]
+10110280:	64 a3 00 00 00 00    	mov    fs:0x0,eax
+10110286:	8b 7d 08             	mov    edi,DWORD PTR [ebp+0x8]
+10110289:	89 7d f0             	mov    DWORD PTR [ebp-0x10],edi
+1011028c:	85 ff                	test   edi,edi
+1011028e:	74 02                	je     0x10110292
+10110290:	ff 07                	inc    DWORD PTR [edi]
+10110292:	8b 5d 0c             	mov    ebx,DWORD PTR [ebp+0xc]
+10110295:	89 5d 08             	mov    DWORD PTR [ebp+0x8],ebx
+10110298:	85 db                	test   ebx,ebx
+1011029a:	74 02                	je     0x1011029e
+1011029c:	ff 03                	inc    DWORD PTR [ebx]
+1011029e:	8d 45 08             	lea    eax,[ebp+0x8]
+101102a1:	50                   	push   eax
+101102a2:	8d 55 f0             	lea    edx,[ebp-0x10]
+101102a5:	8d 4d 0c             	lea    ecx,[ebp+0xc]
+101102a8:	e8 a3 40 fa ff       	call   0x100b4350
+101102ad:	83 c4 04             	add    esp,0x4
+101102b0:	8b 30                	mov    esi,DWORD PTR [eax]
+101102b2:	c7 00 00 00 00 00    	mov    DWORD PTR [eax],0x0
+101102b8:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [ebp-0x4],0x0
+101102bf:	8b 4d 0c             	mov    ecx,DWORD PTR [ebp+0xc]
+101102c2:	85 c9                	test   ecx,ecx
+101102c4:	74 05                	je     0x101102cb
+101102c6:	e8 85 33 fa ff       	call   0x100b3650
+101102cb:	c7 45 fc ff ff ff ff 	mov    DWORD PTR [ebp-0x4],0xffffffff
+101102d2:	85 f6                	test   esi,esi
+101102d4:	74 0d                	je     0x101102e3
+101102d6:	e8 55 6f 01 00       	call   0x10127230
+101102db:	56                   	push   esi
+101102dc:	8b c8                	mov    ecx,eax
+101102de:	8b 10                	mov    edx,DWORD PTR [eax]
+101102e0:	ff 52 08             	call   DWORD PTR [edx+0x8]
+101102e3:	c7 45 fc 01 00 00 00 	mov    DWORD PTR [ebp-0x4],0x1
+101102ea:	85 f6                	test   esi,esi
+101102ec:	74 07                	je     0x101102f5
+101102ee:	8b ce                	mov    ecx,esi
+101102f0:	e8 5b 33 fa ff       	call   0x100b3650
+101102f5:	c7 45 fc 02 00 00 00 	mov    DWORD PTR [ebp-0x4],0x2
+101102fc:	85 db                	test   ebx,ebx
+101102fe:	74 07                	je     0x10110307
+10110300:	8b cb                	mov    ecx,ebx
+10110302:	e8 49 33 fa ff       	call   0x100b3650
+10110307:	c7 45 fc 03 00 00 00 	mov    DWORD PTR [ebp-0x4],0x3
+1011030e:	85 ff                	test   edi,edi
+10110310:	74 07                	je     0x10110319
+10110312:	8b cf                	mov    ecx,edi
+10110314:	e8 37 33 fa ff       	call   0x100b3650
+10110319:	8b c6                	mov    eax,esi
+1011031b:	8b 4d f4             	mov    ecx,DWORD PTR [ebp-0xc]
+1011031e:	64 89 0d 00 00 00 00 	mov    DWORD PTR fs:0x0,ecx
+10110325:	59                   	pop    ecx
+10110326:	5f                   	pop    edi
+10110327:	5e                   	pop    esi
+10110328:	5b                   	pop    ebx
+10110329:	8b e5                	mov    esp,ebp
+1011032b:	5d                   	pop    ebp
+1011032c:	c3                   	ret
+1011032d:	cc                   	int3
+1011032e:	cc                   	int3
+1011032f:	cc                   	int3
+10110330:	55                   	push   ebp
+10110331:	8b ec                	mov    ebp,esp
+10110333:	6a ff                	push   0xffffffff
+10110335:	68 57 fa 34 10       	push   0x1034fa57
+1011033a:	64 a1 00 00 00 00    	mov    eax,fs:0x0
+10110340:	50                   	push   eax
+10110341:	53                   	push   ebx
+10110342:	56                   	push   esi
+10110343:	57                   	push   edi
+10110344:	a1 4c 73 c3 11       	mov    eax,ds:0x11c3734c
+10110349:	33 c5                	xor    eax,ebp
+1011034b:	50                   	push   eax
+1011034c:	8d 45 f4             	lea    eax,[ebp-0xc]
+1011034f:	64 a3 00 00 00 00    	mov    fs:0x0,eax
+10110355:	8b 75 10             	mov    esi,DWORD PTR [ebp+0x10]
+10110358:	8b 7d 0c             	mov    edi,DWORD PTR [ebp+0xc]
+1011035b:	8b 5d 08             	mov    ebx,DWORD PTR [ebp+0x8]
+1011035e:	85 f6                	test   esi,esi

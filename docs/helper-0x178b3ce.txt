@@ -1,0 +1,270 @@
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0178b3ce <.data+0x1ab3ce>:
+ 178b3ce:	55                   	push   ebp
+ 178b3cf:	8b ec                	mov    ebp,esp
+ 178b3d1:	81 ec 58 00 00 00    	sub    esp,0x58
+ 178b3d7:	89 a5 b4 ff ff ff    	mov    DWORD PTR [ebp-0x4c],esp
+ 178b3dd:	8b c5                	mov    eax,ebp
+ 178b3df:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 178b3e2:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 178b3e5:	33 c0                	xor    eax,eax
+ 178b3e7:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 178b3ea:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 178b3ed:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 178b3f0:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 178b3f3:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 178b3f6:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 178b3f9:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 178b3fc:	50                   	push   eax
+ 178b3fd:	50                   	push   eax
+ 178b3fe:	50                   	push   eax
+ 178b3ff:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 178b402:	e8 59 a6 52 74       	call   0x75cb5a60 <RuntimeLockString>
+ 178b407:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b40a:	e8 d1 66 62 74       	call   0x75db1ae0 <RuntimeStackCheck>
+ 178b40f:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b412:	50                   	push   eax
+ 178b413:	50                   	push   eax
+ 178b414:	50                   	push   eax
+ 178b415:	ff 75 e0             	push   DWORD PTR [ebp-0x20]
+ 178b418:	e8 63 a6 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b41d:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b420:	33 c0                	xor    eax,eax
+ 178b422:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 178b425:	50                   	push   eax
+ 178b426:	50                   	push   eax
+ 178b427:	50                   	push   eax
+ 178b428:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 178b42b:	e8 bb fb f8 ff       	call   0x171afeb
+ 178b430:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b433:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 178b436:	50                   	push   eax
+ 178b437:	50                   	push   eax
+ 178b438:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b43b:	50                   	push   eax
+ 178b43c:	e8 df 4d 62 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 178b441:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b444:	33 c0                	xor    eax,eax
+ 178b446:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 178b449:	8b 4d e0             	mov    ecx,DWORD PTR [ebp-0x20]
+ 178b44c:	89 4d e8             	mov    DWORD PTR [ebp-0x18],ecx
+ 178b44f:	50                   	push   eax
+ 178b450:	50                   	push   eax
+ 178b451:	50                   	push   eax
+ 178b452:	51                   	push   ecx
+ 178b453:	e8 28 a6 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b458:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b45b:	33 c0                	xor    eax,eax
+ 178b45d:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 178b460:	50                   	push   eax
+ 178b461:	50                   	push   eax
+ 178b462:	50                   	push   eax
+ 178b463:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 178b466:	e8 15 a6 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b46b:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b46e:	33 c0                	xor    eax,eax
+ 178b470:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 178b473:	50                   	push   eax
+ 178b474:	50                   	push   eax
+ 178b475:	50                   	push   eax
+ 178b476:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 178b479:	e8 02 a6 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b47e:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b481:	33 c0                	xor    eax,eax
+ 178b483:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 178b486:	50                   	push   eax
+ 178b487:	50                   	push   eax
+ 178b488:	50                   	push   eax
+ 178b489:	68 0d 00 00 00       	push   0xd
+ 178b48e:	e8 2b b8 f8 ff       	call   0x1716cbe
+ 178b493:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b496:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 178b499:	50                   	push   eax
+ 178b49a:	68 00 00 00 00       	push   0x0
+ 178b49f:	50                   	push   eax
+ 178b4a0:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b4a3:	e8 08 e6 f8 ff       	call   0x1719ab0
+ 178b4a8:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b4ab:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 178b4ae:	50                   	push   eax
+ 178b4af:	50                   	push   eax
+ 178b4b0:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b4b3:	50                   	push   eax
+ 178b4b4:	e8 67 4d 62 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 178b4b9:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b4bc:	33 c0                	xor    eax,eax
+ 178b4be:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 178b4c1:	8b 4d d0             	mov    ecx,DWORD PTR [ebp-0x30]
+ 178b4c4:	89 4d e8             	mov    DWORD PTR [ebp-0x18],ecx
+ 178b4c7:	50                   	push   eax
+ 178b4c8:	50                   	push   eax
+ 178b4c9:	50                   	push   eax
+ 178b4ca:	51                   	push   ecx
+ 178b4cb:	e8 b0 a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b4d0:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b4d3:	33 c0                	xor    eax,eax
+ 178b4d5:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 178b4d8:	50                   	push   eax
+ 178b4d9:	50                   	push   eax
+ 178b4da:	50                   	push   eax
+ 178b4db:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 178b4de:	e8 9d a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b4e3:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b4e6:	33 c0                	xor    eax,eax
+ 178b4e8:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 178b4eb:	50                   	push   eax
+ 178b4ec:	50                   	push   eax
+ 178b4ed:	50                   	push   eax
+ 178b4ee:	ff 75 c0             	push   DWORD PTR [ebp-0x40]
+ 178b4f1:	e8 8a a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b4f6:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b4f9:	33 c0                	xor    eax,eax
+ 178b4fb:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 178b4fe:	50                   	push   eax
+ 178b4ff:	50                   	push   eax
+ 178b500:	50                   	push   eax
+ 178b501:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 178b504:	e8 77 a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b509:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b50c:	33 c0                	xor    eax,eax
+ 178b50e:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 178b511:	50                   	push   eax
+ 178b512:	50                   	push   eax
+ 178b513:	50                   	push   eax
+ 178b514:	68 0a 00 00 00       	push   0xa
+ 178b519:	e8 a0 b7 f8 ff       	call   0x1716cbe
+ 178b51e:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b521:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 178b524:	50                   	push   eax
+ 178b525:	68 00 00 00 00       	push   0x0
+ 178b52a:	50                   	push   eax
+ 178b52b:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b52e:	e8 7d e5 f8 ff       	call   0x1719ab0
+ 178b533:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b536:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 178b539:	50                   	push   eax
+ 178b53a:	50                   	push   eax
+ 178b53b:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b53e:	50                   	push   eax
+ 178b53f:	e8 dc 4c 62 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 178b544:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b547:	33 c0                	xor    eax,eax
+ 178b549:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 178b54c:	8b 4d c0             	mov    ecx,DWORD PTR [ebp-0x40]
+ 178b54f:	89 4d e8             	mov    DWORD PTR [ebp-0x18],ecx
+ 178b552:	50                   	push   eax
+ 178b553:	50                   	push   eax
+ 178b554:	50                   	push   eax
+ 178b555:	51                   	push   ecx
+ 178b556:	e8 25 a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b55b:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b55e:	33 c0                	xor    eax,eax
+ 178b560:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 178b563:	50                   	push   eax
+ 178b564:	50                   	push   eax
+ 178b565:	50                   	push   eax
+ 178b566:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 178b569:	e8 12 a5 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b56e:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b571:	33 c0                	xor    eax,eax
+ 178b573:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 178b576:	50                   	push   eax
+ 178b577:	50                   	push   eax
+ 178b578:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 178b57b:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b57e:	e8 9d 4c 62 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 178b583:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b586:	33 c0                	xor    eax,eax
+ 178b588:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 178b58b:	8b 4d e8             	mov    ecx,DWORD PTR [ebp-0x18]
+ 178b58e:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 178b591:	e9 00 00 00 00       	jmp    0x178b596
+ 178b596:	33 c0                	xor    eax,eax
+ 178b598:	89 45 b8             	mov    DWORD PTR [ebp-0x48],eax
+ 178b59b:	e9 0e 00 00 00       	jmp    0x178b5ae
+ 178b5a0:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 178b5a3:	00 b8 ff ff ff 8b    	add    BYTE PTR [eax-0x74000001],bh
+ 178b5a9:	a5                   	movs   DWORD PTR es:[edi],DWORD PTR ds:[esi]
+ 178b5aa:	b4 ff                	mov    ah,0xff
+ 178b5ac:	ff                   	(bad)
+ 178b5ad:	ff 50 50             	call   DWORD PTR [eax+0x50]
+ 178b5b0:	50                   	push   eax
+ 178b5b1:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 178b5b4:	e8 c7 a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b5b9:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b5bc:	33 c0                	xor    eax,eax
+ 178b5be:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 178b5c1:	50                   	push   eax
+ 178b5c2:	50                   	push   eax
+ 178b5c3:	50                   	push   eax
+ 178b5c4:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 178b5c7:	e8 b4 a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b5cc:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b5cf:	33 c0                	xor    eax,eax
+ 178b5d1:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 178b5d4:	50                   	push   eax
+ 178b5d5:	50                   	push   eax
+ 178b5d6:	50                   	push   eax
+ 178b5d7:	ff 75 e0             	push   DWORD PTR [ebp-0x20]
+ 178b5da:	e8 a1 a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b5df:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b5e2:	33 c0                	xor    eax,eax
+ 178b5e4:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 178b5e7:	50                   	push   eax
+ 178b5e8:	50                   	push   eax
+ 178b5e9:	50                   	push   eax
+ 178b5ea:	ff 75 d8             	push   DWORD PTR [ebp-0x28]
+ 178b5ed:	e8 8e a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b5f2:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b5f5:	33 c0                	xor    eax,eax
+ 178b5f7:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 178b5fa:	50                   	push   eax
+ 178b5fb:	50                   	push   eax
+ 178b5fc:	50                   	push   eax
+ 178b5fd:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 178b600:	e8 7b a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b605:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b608:	33 c0                	xor    eax,eax
+ 178b60a:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 178b60d:	50                   	push   eax
+ 178b60e:	50                   	push   eax
+ 178b60f:	50                   	push   eax
+ 178b610:	ff 75 c8             	push   DWORD PTR [ebp-0x38]
+ 178b613:	e8 68 a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b618:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b61b:	33 c0                	xor    eax,eax
+ 178b61d:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 178b620:	50                   	push   eax
+ 178b621:	50                   	push   eax
+ 178b622:	50                   	push   eax
+ 178b623:	ff 75 c0             	push   DWORD PTR [ebp-0x40]
+ 178b626:	e8 55 a4 52 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 178b62b:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b62e:	33 c0                	xor    eax,eax
+ 178b630:	89 45 c0             	mov    DWORD PTR [ebp-0x40],eax
+ 178b633:	8b 4d b8             	mov    ecx,DWORD PTR [ebp-0x48]
+ 178b636:	3b c8                	cmp    ecx,eax
+ 178b638:	0f 84 1f 00 00 00    	je     0x178b65d
+ 178b63e:	50                   	push   eax
+ 178b63f:	50                   	push   eax
+ 178b640:	50                   	push   eax
+ 178b641:	51                   	push   ecx
+ 178b642:	e8 c9 f5 6f 74       	call   0x75e8ac10 <RuntimeReraiseException>
+ 178b647:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b64a:	50                   	push   eax
+ 178b64b:	50                   	push   eax
+ 178b64c:	50                   	push   eax
+ 178b64d:	ff 75 b8             	push   DWORD PTR [ebp-0x48]
+ 178b650:	e8 db a3 52 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 178b655:	8b 65 b4             	mov    esp,DWORD PTR [ebp-0x4c]
+ 178b658:	33 c0                	xor    eax,eax
+ 178b65a:	89 45 b8             	mov    DWORD PTR [ebp-0x48],eax
+ 178b65d:	8b 45 f0             	mov    eax,DWORD PTR [ebp-0x10]
+ 178b660:	81 c4 58 00 00 00    	add    esp,0x58
+ 178b666:	5d                   	pop    ebp
+ 178b667:	c3                   	ret

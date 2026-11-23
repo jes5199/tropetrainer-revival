@@ -1,0 +1,56 @@
+
+/tmp/claude-1000/-home-jes-tropetrainer-revival/b8223333-50de-403b-9c92-7dc803473bcc/scratchpad/wineprefix/prefix/drive_c/Program Files/Kinnor Software/TropeTrainer6/TropeTrainer6 Libs/XojoGUIFramework32.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+1014ade0 <.text+0x149de0>:
+1014ade0:	55                   	push   ebp
+1014ade1:	8b ec                	mov    ebp,esp
+1014ade3:	56                   	push   esi
+1014ade4:	8b 75 08             	mov    esi,DWORD PTR [ebp+0x8]
+1014ade7:	85 f6                	test   esi,esi
+1014ade9:	75 65                	jne    0x1014ae50
+1014adeb:	8b 0d 58 b6 c4 11    	mov    ecx,DWORD PTR ds:0x11c4b658
+1014adf1:	85 c9                	test   ecx,ecx
+1014adf3:	75 4b                	jne    0x1014ae40
+1014adf5:	e8 06 ff ff ff       	call   0x1014ad00
+1014adfa:	8b f0                	mov    esi,eax
+1014adfc:	85 f6                	test   esi,esi
+1014adfe:	75 21                	jne    0x1014ae21
+1014ae00:	68 fc 50 bd 11       	push   0x11bd50fc
+1014ae05:	68 fc 50 bd 11       	push   0x11bd50fc
+1014ae0a:	68 84 cb bc 11       	push   0x11bccb84
+1014ae0f:	68 01 01 00 00       	push   0x101
+1014ae14:	68 98 cb bc 11       	push   0x11bccb98
+1014ae19:	e8 b2 46 fb ff       	call   0x100ff4d0
+1014ae1e:	83 c4 14             	add    esp,0x14
+1014ae21:	8b ce                	mov    ecx,esi
+1014ae23:	e8 d8 ae f5 ff       	call   0x100a5d00
+1014ae28:	50                   	push   eax
+1014ae29:	e8 c2 01 fc ff       	call   0x1010aff0
+1014ae2e:	8b c8                	mov    ecx,eax
+1014ae30:	83 c4 04             	add    esp,0x4
+1014ae33:	89 0d 58 b6 c4 11    	mov    DWORD PTR ds:0x11c4b658,ecx
+1014ae39:	c7 41 18 00 00 00 00 	mov    DWORD PTR [ecx+0x18],0x0
+1014ae40:	8b 41 0c             	mov    eax,DWORD PTR [ecx+0xc]
+1014ae43:	85 c0                	test   eax,eax
+1014ae45:	74 04                	je     0x1014ae4b
+1014ae47:	40                   	inc    eax
+1014ae48:	89 41 0c             	mov    DWORD PTR [ecx+0xc],eax
+1014ae4b:	8b c1                	mov    eax,ecx
+1014ae4d:	5e                   	pop    esi
+1014ae4e:	5d                   	pop    ebp
+1014ae4f:	c3                   	ret
+1014ae50:	83 fe 01             	cmp    esi,0x1
+1014ae53:	75 23                	jne    0x1014ae78
+1014ae55:	8b 0d 18 b6 c4 11    	mov    ecx,DWORD PTR ds:0x11c4b618
+1014ae5b:	85 c9                	test   ecx,ecx
+1014ae5d:	75 e1                	jne    0x1014ae40
+1014ae5f:	e8 9c fe ff ff       	call   0x1014ad00
+1014ae64:	8b c8                	mov    ecx,eax
+1014ae66:	e8 55 ae f5 ff       	call   0x100a5cc0
+1014ae6b:	8b c8                	mov    ecx,eax
+1014ae6d:	89                   	.byte 0x89
+1014ae6e:	0d                   	.byte 0xd
+1014ae6f:	18                   	.byte 0x18

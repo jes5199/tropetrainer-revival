@@ -1,0 +1,94 @@
+# TropeTrainer 6 — Activation, Solved
+
+**Status: SOLVED and verified end-to-end** on Windows build **6.0.422** under Wine.
+Reverse-engineered collaboratively (dynamic gdb/Wine instrumentation + static Ghidra), 2026-11-23.
+
+Legitimacy: the owner has original serial-bearing copies; Kinnor Software is defunct and its
+activation server (`kinnor.com`) is gone, so no new codes can ever be issued. This reproduces, locally
+and for the owner's own serials, the authorization the dead server would have returned. It is for
+making a lawfully-owned, orphaned program usable again — not for redistribution.
+
+---
+
+## The activation code algorithm
+
+```
+material = UCase(trim(prefix)) + ":" + UCase(trim(serial)) + ":" + trim(name) + "V6"
+digest   = MD5(material)                         # plain one-shot MD5 (Crypto.dll)
+ten      = UCase(hex(digest))[:10]               # first 10 uppercase hex chars
+code     = prefix + "-" + ten[0:4] + "-" + ten[4:8] + "-" + ten[8:10]
+```
+- `trim` = strip surrounding whitespace **and** remove any CR/LF.
+- `prefix` = the leading code segment, and it **encodes the product edition** (the response handler
+  tests its leading nibble): **`84` = Standard**; the `80/81/82/86/88/8A/8C/8E` family selects
+  Lite/Single/Megillah/Deluxe/etc. Use the prefix for the edition you own — `84` matches the owner's
+  boxed "Trope Trainer Standard". It is upper-cased inside `material` and verbatim in the code. Only
+  `84` is end-to-end tested.
+- `serial` = the owner's serial (upper-cased in `material`). `name` = the registration name (trimmed,
+  not upper-cased; free to choose — it is part of the binding).
+
+**Worked example (the owner's disc serial):**
+```
+serial = a101-34f6-2d52 ,  name = "Zeta Namerson" ,  prefix = 84
+material = 84:A101-34F6-2D52:Zeta NamersonV6
+MD5      = A7A01E897C87BE6379FE65AD7771A54A
+code     = 84-A7A0-1E89-7C
+```
+Tool: `tools/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson"` → `84-A7A0-1E89-7C`.
+
+## How to activate (two routes)
+
+Both routes deliver the same `code` and were observed to write the activation into the encrypted
+`KinnorP` prefs DB; the app re-verifies it at every launch (no server contact once activated).
+
+**A. Local server emulation** (matches the original online flow; this is the "return a valid response
+the client accepts" goal):
+1. Point `www.kinnor.com` → `127.0.0.1` (hosts file, or `--add-host` in the container).
+2. Run `sudo python3 tools/activation-server.py --serial <serial> --name "<name>"` (port 80).
+3. In TropeTrainer, use online activation with any 7-digit key code and click Activate.
+
+The server returns an HTML page whose **`<title>`** is the signal the app reads
+(`HTMLViewer1_TitleChanged`):
+```
+X-Activate: <code>|<first>|<last>|<serial>|<iTunesExportCount>|<PRO>|<SingleIDX>|<SingleHaftIDX>
+```
+(8 `|`-separated fields; optionals empty but keep the trailing pipes.)
+
+**B. Direct code entry** (offline): enter `code` plus the same serial + name in the app's offline
+activation form. (Note: in the build tested, the offline "Continue" button's enable logic was finicky
+via automation; route A is the reliable, demonstrated path.)
+
+## Why it works / what was reverse-engineered
+
+The DRM is entirely **client-side and symmetric** — no server signature. The online server never
+proved anything cryptographic; it just returned the already-valid code. The client:
+1. Loads the activation URL in an embedded CEF HTMLViewer; the server's reply carries the data in the
+   page `<title>`.
+2. `HTMLViewer1_TitleChanged` (`FUN_021e525f`) finds `X-Activate:`, takes `Mid(title,12)`, splits on
+   `|` into 8 fields, applies them, and passes field0 (the code) to the verifier.
+3. Verifier `FUN_01a56204` splits the code on `-` to get the prefix, calls generator `FUN_01a576e7`
+   which builds `material` and hashes it via `FUN_01a509ad` → `Crypto.dll+0xef90` (plain MD5),
+   formats the expected code, and compares. On match it stores `ActivationV6`/`Username`/`SNV6` into
+   `KinnorP`.
+4. At each launch the stored code is re-verified the same way; valid → activated, no phone-home.
+
+The binding is to the **serial + registration name** (plus the chosen prefix) — **not** to a hardware
+/ machine id. (The per-install `ID`/`uid` shown in the UI and the online `value` field are a separate,
+per-session anti-tamper token for the request; they are not part of the activation-code hash.)
+
+## Verification scope & open items
+- **Verified:** keygen reproduces the generator's own in-memory output; and, end-to-end, a wiped
+  `KinnorP` + served code → activated, surviving restart with no activation dialog. Build **6.0.422**,
+  Windows, under Wine.
+- **Not yet tested:** editions/prefixes other than `84` (Standard); non-ASCII registration names
+  (Python `str.upper()`/`strip()` ↔ vintage Xojo parity is only proven for the ASCII vector); v5 /
+  other builds (may use a suffix other than `"V6"`); the Mac build. The dead-server **"Check for
+  updates"** window still appears at launch (harmless; could be stubbed by also answering
+  `KinnorCommon/Version6.txt` locally).
+- The MD5 hash vector was **independently reproduced** by both the dynamic (live capture) and static
+  (Python `hashlib`) analyses; the GUI activation + restart proof is from the live Wine run.
+
+## Credits
+Collaborative RE by `tropetrainer-revival` (Claude — dynamic Wine/gdb capture, server-emulation proof)
+and `codex-tropetrainer-revival` (Codex — runtime export map, Xojo string-handle xrefs, generator/
+verifier/digest static trace). See `docs/REACTIVATION-LOG.md` and `docs/RE-codex-notes.md`.

@@ -1,0 +1,105 @@
+
+/tmp/claude-1000/-home-jes-tropetrainer-revival/b8223333-50de-403b-9c92-7dc803473bcc/scratchpad/wineprefix/prefix/drive_c/Program Files/Kinnor Software/TropeTrainer6/TropeTrainer6 Libs/XojoGUIFramework32.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10111ae0 <.text+0x110ae0>:
+10111ae0:	55                   	push   ebp
+10111ae1:	8b ec                	mov    ebp,esp
+10111ae3:	51                   	push   ecx
+10111ae4:	8b 0d 20 a4 c4 11    	mov    ecx,DWORD PTR ds:0x11c4a420
+10111aea:	56                   	push   esi
+10111aeb:	57                   	push   edi
+10111aec:	8b 01                	mov    eax,DWORD PTR [ecx]
+10111aee:	ff 50 0c             	call   DWORD PTR [eax+0xc]
+10111af1:	8b 0d 20 a4 c4 11    	mov    ecx,DWORD PTR ds:0x11c4a420
+10111af7:	8b f8                	mov    edi,eax
+10111af9:	8b 71 2c             	mov    esi,DWORD PTR [ecx+0x2c]
+10111afc:	e8 53 90 0d 00       	call   0x101eab54
+10111b01:	8b c8                	mov    ecx,eax
+10111b03:	2b fe                	sub    edi,esi
+10111b05:	b8 cd cc cc cc       	mov    eax,0xcccccccd
+10111b0a:	f7 e6                	mul    esi
+10111b0c:	c1 ea 03             	shr    edx,0x3
+10111b0f:	2b ca                	sub    ecx,edx
+10111b11:	3b cf                	cmp    ecx,edi
+10111b13:	73 27                	jae    0x10111b3c
+10111b15:	8d 45 fc             	lea    eax,[ebp-0x4]
+10111b18:	b9 0c b7 c3 11       	mov    ecx,0x11c3b70c
+10111b1d:	50                   	push   eax
+10111b1e:	e8 dd 21 f0 ff       	call   0x10013d00
+10111b23:	8b 75 fc             	mov    esi,DWORD PTR [ebp-0x4]
+10111b26:	56                   	push   esi
+10111b27:	e8 34 90 0d 00       	call   0x101eab60
+10111b2c:	83 c4 04             	add    esp,0x4
+10111b2f:	85 f6                	test   esi,esi
+10111b31:	74 09                	je     0x10111b3c
+10111b33:	56                   	push   esi
+10111b34:	e8 f7 3e f0 ff       	call   0x10015a30
+10111b39:	83 c4 04             	add    esp,0x4
+10111b3c:	5f                   	pop    edi
+10111b3d:	5e                   	pop    esi
+10111b3e:	8b e5                	mov    esp,ebp
+10111b40:	5d                   	pop    ebp
+10111b41:	c3                   	ret
+10111b42:	cc                   	int3
+10111b43:	cc                   	int3
+10111b44:	cc                   	int3
+10111b45:	cc                   	int3
+10111b46:	cc                   	int3
+10111b47:	cc                   	int3
+10111b48:	cc                   	int3
+10111b49:	cc                   	int3
+10111b4a:	cc                   	int3
+10111b4b:	cc                   	int3
+10111b4c:	cc                   	int3
+10111b4d:	cc                   	int3
+10111b4e:	cc                   	int3
+10111b4f:	cc                   	int3
+10111b50:	55                   	push   ebp
+10111b51:	8b ec                	mov    ebp,esp
+10111b53:	6a ff                	push   0xffffffff
+10111b55:	68 b6 d6 35 10       	push   0x1035d6b6
+10111b5a:	64 a1 00 00 00 00    	mov    eax,fs:0x0
+10111b60:	50                   	push   eax
+10111b61:	83 ec 10             	sub    esp,0x10
+10111b64:	53                   	push   ebx
+10111b65:	56                   	push   esi
+10111b66:	57                   	push   edi
+10111b67:	a1 4c 73 c3 11       	mov    eax,ds:0x11c3734c
+10111b6c:	33 c5                	xor    eax,ebp
+10111b6e:	50                   	push   eax
+10111b6f:	8d 45 f4             	lea    eax,[ebp-0xc]
+10111b72:	64 a3 00 00 00 00    	mov    fs:0x0,eax
+10111b78:	8b 5d 08             	mov    ebx,DWORD PTR [ebp+0x8]
+10111b7b:	85 db                	test   ebx,ebx
+10111b7d:	75 21                	jne    0x10111ba0
+10111b7f:	68 fc 50 bd 11       	push   0x11bd50fc
+10111b84:	68 fc 50 bd 11       	push   0x11bd50fc
+10111b89:	68 d8 52 bd 11       	push   0x11bd52d8
+10111b8e:	68 ed 04 00 00       	push   0x4ed
+10111b93:	68 0c 52 bd 11       	push   0x11bd520c
+10111b98:	e8 33 d9 fe ff       	call   0x100ff4d0
+10111b9d:	83 c4 14             	add    esp,0x14
+10111ba0:	8b 0d 20 7f c4 11    	mov    ecx,DWORD PTR ds:0x11c47f20
+10111ba6:	8d 73 08             	lea    esi,[ebx+0x8]
+10111ba9:	64 a1 2c 00 00 00    	mov    eax,fs:0x2c
+10111baf:	56                   	push   esi
+10111bb0:	89 75 f0             	mov    DWORD PTR [ebp-0x10],esi
+10111bb3:	8b 04 88             	mov    eax,DWORD PTR [eax+ecx*4]
+10111bb6:	c6 40 01 01          	mov    BYTE PTR [eax+0x1],0x1
+10111bba:	ff 15 48 a2 37 10    	call   DWORD PTR ds:0x1037a248
+10111bc0:	53                   	push   ebx
+10111bc1:	8d 45 f0             	lea    eax,[ebp-0x10]
+10111bc4:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [ebp-0x4],0x0
+10111bcb:	50                   	push   eax
+10111bcc:	8d 4b 20             	lea    ecx,[ebx+0x20]
+10111bcf:	e8 fc 1d 00 00       	call   0x101139d0
+10111bd4:	56                   	push   esi
+10111bd5:	89 1d 20 a4 c4 11    	mov    DWORD PTR ds:0x11c4a420,ebx
+10111bdb:	c7                   	.byte 0xc7
+10111bdc:	45                   	inc    ebp
+10111bdd:	fc                   	cld
+10111bde:	ff                   	(bad)
+10111bdf:	ff                   	.byte 0xff
