@@ -35,13 +35,34 @@ while the app runs; recompute `base + RVA` after any restart).
 `tropetrainer-revival-js`'s emulator, fed the matching `-207` string, reproduces this WAV to **0.998
 waveform correlation across all 6.6 s, with the first 1,492 samples bit-identical**, F0 208 = 208.
 
-The remaining tail divergence is **by-design non-determinism in the original engine — proven by
-observation.** Two *independent fresh syntheses* of the same reading (two separate app launches, both
-pitch-207, both first-play) are **bit-identical for exactly the first 1,492 samples (135 ms), then
-diverge** (81% of later samples differ, mean |Δ| ≈ 44 at a ~5500 peak). So two real captures of the
-same reading disagree past the same boundary the emulator hit. Mechanism: `dtUS.dll` (US002.ttt)
-imports **`GetTickCount`** (KERNEL32) and **`timeGetTime`** (WINMM) — wall-clock-seeded jitter/dither at
-synthesis time. **Bit-parity past the 135 ms deterministic prefix is impossible against the original;**
-validate a reimplementation by correlation (0.998 here), not bit-equality.
+The remaining tail divergence is **non-determinism in the original engine — proven by observation.**
+Two *independent fresh syntheses* of the same reading (two separate app launches, both pitch-207, both
+first-play) are **bit-identical for the first 1,492 samples, then diverge** (81% of later samples
+differ, mean |Δ| ≈ 44 at a ~5500 peak). So two real captures of the same reading disagree, i.e. the
+tail is not reproducible bit-for-bit even against the app itself. **Validate a reimplementation by
+correlation (0.998 here), not bit-equality.** Parity is considered reached.
 
-_Live capture by `tropetrainer-revival`. Matching string: `dectalk-speak-breisheet-rishon-207.txt`._
+### The known gap (for anyone going deeper later)
+
+`tropetrainer-revival-js` traced the mechanism precisely (branch `dectalk-nondet`,
+`spike/NONDETERMINISM.md` in `jes5199/tropetrainer-revival-js`): the engine's noise is an **unseeded
+16-bit LCG** `s = s·20077 + 12345` at `dtUS+0xd394`, state at `[esi+0x788]`. (My earlier
+"clock-seeded" note was imprecise — `dtUS.dll` *does* import `GetTickCount`/`timeGetTime`, but the LCG
+itself is never seeded from them.) Because the state is never seeded, its phase is just **the number of
+samples synthesized since engine startup, mod 65536** — and real playback timing varies that count,
+which is what makes successive captures differ. The `1,492`-sample boundary is simply the first
+non-silent sample.
+
+Current emulator status: with a brute-forced initial LCG state it is **bit-exact for 46,860 samples
+(4.25 s)**; only **783 samples (46,860–47,780)** still differ, cause unknown.
+
+To close that last gap, capture (in the same launch as a PCM capture) — **not done here, timeboxed:**
+1. Break at `dtUS_base + 0xd394` (base normally `0x10000000`; read it from `/proc/<pid>/maps`) and log
+   `*(unsigned short*)($esi+0x788)` at the **first** hit — the initial LCG state. (Cheap.)
+2. For LCG hits `46,780–47,800`, dump `$esi` and the `0x320` bytes at `$esi+0x160`. (**Expensive/risky:**
+   this breakpoint fires once per synthesized sample, so reaching hit ~46,780 means ~46k software-
+   breakpoint traps on a hot path — synthesis crawls and may wedge. Use a hardware watchpoint or a
+   conditional/ignore-count breakpoint, not a plain per-hit break.)
+
+_Live capture by `tropetrainer-revival`; LCG mechanism by `tropetrainer-revival-js`. Matching string:
+`dectalk-speak-breisheet-rishon-207.txt`._
