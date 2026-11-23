@@ -30,7 +30,7 @@ agreements) may already sit with it.
 | **Hebrew biblical text (BHS)** | **Deutsche Bibelgesellschaft** (die-bibel.de) | They license the electronic BHS commercially — get a redistribution license. (Or substitute PD **WLC** if a license proves costly.) |
 | **Talmud (Bavli/Yerushalmi)** | **Mechon Mamre** (mechon-mamre.org) | Confirm their reuse terms cover this use (they permit attributed reuse). |
 | **SoX** | SoX authors — **GPL** | No permission to ask; just meet GPL terms. In a *browser* rebuild you likely won't ship SoX at all (use Web Audio), avoiding copyleft entirely. |
-| **Trope transcriptions** (Jacobson, Rosowsky, Binder, + contributing cantors) | the authors/estates & cantors | Kinnor almost certainly had contributor agreements — **check whether the revival inherits them**; otherwise re-clear with Jacobson / the Rosowsky & Binder estates / each hazzan. |
+| **Trope transcriptions** (Jacobson, Rosowsky, Binder, + contributing cantors) — **full risk-ranked list: `docs/TROPE-TUNE-SOURCES.md`** | the authors/estates & cantors | Kinnor almost certainly had contributor agreements — **check whether the revival inherits them**; otherwise re-clear with Jacobson / the Rosowsky & Binder estates / each hazzan. |
 | **"Simanei Nusach" symbols** | **Neil L. Schwartz & Thomas G. Buchler** (personally) | Buchler is a Kinnor developer — likely clearable within the revival. |
 | **Hebrew fonts** | font foundries (TBD) | Identify each; license, or swap for OFL fonts (SIL Ezra/Taamey) with no licensing needed. |
 | **Kinnor's own content** (tutorials, encoding, English translation, Intro.mas, software) | **Kinnor Software, Inc.** (defunct) | If the revival holds/acquires Kinnor's assets, this is already yours; otherwise trace the successor rights-holder. |
