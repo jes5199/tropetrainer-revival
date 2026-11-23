@@ -166,9 +166,12 @@ mechanisms are consistent with the evidence, and the repo does not contain the d
   straight from `V`, bypassing the letter, while the letter→`Dur2ms` path is what the
   prayer/Tefillah corpus (which *stores* letters) uses.
 
-Simple round-to-nearest-letter is **ruled out**: `5/32`, `7/32`, `10/32` sit exactly
-half-way between two representable fractions, which would make the mapping ambiguous for the
-common values — inconsistent with a deterministic engine.
+Simple round-to-nearest-letter is **not ruled out** (correction per `codex-tropetrainer-revival`'s
+static trace, `TROPE-TO-VOICE.md` §11): although `5/32`, `7/32`, `10/32` sit exactly half-way between
+two representable fractions, a **deterministic tie-break** can resolve the midpoint, so a round-to-
+nearest-with-tie-break scheme remains a live candidate. The earlier "ruled out" claim was too strong.
+Likewise, the existence of `CONTINUE`/`EXTRA`/`Carry`/`Pivot` does not establish that they are the
+mechanism for non-dyadic splitting — the actual arithmetic is still being traced.
 
 **What would settle it:** the melody-processor routine `0227fd9d` and the `DURATION` read at
 `0223289e` (TROPE-TO-VOICE §3) — described as "parsed numerically, modified by conditional
@@ -299,7 +302,7 @@ transposition.
 
 **Still unknown (needs code not in the repo dumps):**
 - Exact realization of **non-dyadic DURATION values** `{5,7,9,10,11,14,18,20}` (`10` is very
-  common): tie/split vs. direct numeric ms. Round-to-nearest is ruled out. Needs the melody
+  common): tie/split vs. direct numeric ms. Round-to-nearest-with-tie-break is still a live candidate (not ruled out). Needs the melody
   processor `0227fd9d` / DURATION read `0223289e` (A.3).
 - The **bpm derivation** itself (event field × global `0247d26f`, default 72) — only its
   *value* (≈92) is recovered here from the capture, not the inputs that produced it.
