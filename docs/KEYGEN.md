@@ -38,8 +38,10 @@ Tool: `tools/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson"` → `84
 
 ## How to activate (two routes)
 
-Both routes deliver the same `code` and were observed to write the activation into the encrypted
-`KinnorP` prefs DB; the app re-verifies it at every launch (no server contact once activated).
+Route A (server emulation) is the **tested** path and is recommended; route B is plausible but was
+not reliably exercised via automation. The accepted `code` is written into the encrypted `KinnorP`
+prefs DB and re-verified at every launch — no activation service is needed again (the dead-server
+"Check for updates" fetch still fires at launch, harmlessly).
 
 **A. Local server emulation** (matches the original online flow; this is the "return a valid response
 the client accepts" goal):
@@ -72,9 +74,10 @@ proved anything cryptographic; it just returned the already-valid code. The clie
    `KinnorP`.
 4. At each launch the stored code is re-verified the same way; valid → activated, no phone-home.
 
-The binding is to the **serial + registration name** (plus the chosen prefix) — **not** to a hardware
-/ machine id. (The per-install `ID`/`uid` shown in the UI and the online `value` field are a separate,
-per-session anti-tamper token for the request; they are not part of the activation-code hash.)
+The binding is to the **serial + registration name** (plus the edition prefix) — **not** to a hardware
+/ machine id. (The per-install `ID`/`uid` shown in the UI and the online `value` field are a separate
+per-session request token — observed to vary across sessions; its exact server-side purpose is not
+confirmed — and are **not** part of the activation-code hash.)
 
 ## Verification scope & open items
 - **Verified:** keygen reproduces the generator's own in-memory output; and, end-to-end, a wiped

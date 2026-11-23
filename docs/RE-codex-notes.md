@@ -199,3 +199,59 @@ eight split elements must exist. The verifier derives the generator prefix from
 the submitted code: one leading hyphen-separated segment for a four-part code,
 or two leading segments for a five-part code. A code without the expected grouping
 can return before reaching the digest call.
+
+## Edition and optional feature semantics (static evidence)
+
+In `FUN_021e525f`, the successful verifier result selects the following
+`TTProduct` strings. These are static branch mappings, not a claim that every
+edition has been exercised live.
+
+| Prefix | TTProduct | Case literal address |
+| --- | --- | --- |
+| 80 | Lite | 021e7bd2 |
+| 81 | Single | 021e7d44 |
+| 82 | Megillah | 021e7ef7 |
+| 84 | Standard | 021e806e |
+| 86 | Deluxe | 021e81e5 |
+| 88 | Tehillim | 021e835c |
+| 8A | MegillotAndTehillim | 021e84d3 |
+| 8C | StandardAndTehillim | 021e864a |
+| 8E | DeluxeAndTehillim | 021e87c1 |
+
+Field numbers below are zero-based, with the activation code at field 0.
+
+- **Field 4, iTunesExportCount:** after a nonempty check, `Val` is compared
+  with 3 and 100. Only those two values have update branches, setting global
+  `0247d45b` and the stored `iTunesExportCount`. Other values leave it unchanged.
+  Downstream, `01de857a` checks for 100 and skips decrementing; the finite-count
+  path decrements at `01de869f..01de86b7` and persists the result. Thus 100 is
+  an unlimited sentinel for this counter, rather than a 100-export allowance.
+- **Field 5, PRO:** `UCase(Left(field5, 2)) == "PR"` at
+  `021e6b10..021e6bb4` writes `ProVersion="TRUE"` and sets byte global
+  `0247d459`. Associated UI text describes CD recording and student-use rights.
+  This is separate from the iTunes counter; these traces do not establish that
+  PRO alone makes iTunes exports unlimited. Nonmatching input skips the update.
+- **Fields 6/7, SingleIDX/SingleHaftarahIDX:** nonempty numeric values differing
+  from the saved settings are converted to integers, stored under those names,
+  and assigned to globals `0247d45f`/`0247d463`. Reading-selection code in
+  `FUN_01d65916` checks `TTProduct == "Single"` and uses these indices against
+  the same name array, global `0247d263` (lookups near `01d66d91` and `01d67367`).
+  Combined-portion names are subsequently split on `+`.
+
+The shared index array is initialized in `FUN_0178cec9`: 82 entries, indexed
+0 through 81. The complete extracted mapping is
+[single-reading-index.tsv](evidence/single-reading-index.tsv). Examples are
+0 = B'reisheet, 53 = V'zot Hab'rachah, 54 = Vayakhel+P'kudei,
+61 = Rosh Chodesh, and 77 = Megillat Esther. Catalog membership alone does not
+prove that every edition accepts every index. Bounds and unusual input have
+not been tested live. These literals use UTF-16 Text objects, whose data begins
+at handle+20, unlike the String handles described above.
+
+The handler's preference updates include `Username`, `SNV6`, `TTProduct`,
+`ActivationV6`, `Interval`, and the conditional feature keys above.
+At `021e8987`, the value converted for `ActivationV6` comes from the verifier
+result (local `-144`), not directly from the full submitted code (local `-6c`).
+Do not describe this assignment as saving the raw code. `Interval` uses a
+derived value from `01a50fbe(serial)` at `021e8aec..021e8afd`; its full semantics
+are not established here. Empty optional response fields skip updates, so
+tests of feature removal require attention to pre-existing preferences.

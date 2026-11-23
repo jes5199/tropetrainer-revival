@@ -36,8 +36,25 @@ def _clean(s: str) -> str:
     return s.strip().replace("\r", "").replace("\n", "")
 
 
+def split_name(name: str):
+    """Split a full name the way the activation server must transmit it (field1|field2):
+    first token, then the rest joined by single spaces. Whitespace runs are collapsed."""
+    toks = _clean(name).split()
+    first = toks[0] if toks else ""
+    last = " ".join(toks[1:])
+    return first, last
+
+
+def canonical_name(name: str) -> str:
+    """The exact name string the client hashes: Trim(field1) + ' ' + Trim(field2), trimmed.
+    Equivalent to collapsing whitespace to single spaces. The keygen and the server MUST agree
+    on this, or the verifier recomputes a different code."""
+    first, last = split_name(name)
+    return (first + " " + last).strip()
+
+
 def activation_code(serial: str, name: str, prefix: str = "84") -> str:
-    material = _clean(prefix).upper() + ":" + _clean(serial).upper() + ":" + _clean(name) + "V6"
+    material = _clean(prefix).upper() + ":" + _clean(serial).upper() + ":" + canonical_name(name) + "V6"
     ten = hashlib.md5(material.encode("utf-8")).hexdigest().upper()[:10]
     return f"{prefix}-{ten[0:4]}-{ten[4:8]}-{ten[8:10]}"
 
@@ -46,7 +63,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Generate a TropeTrainer 6 activation code for your own serial.")
     ap.add_argument("--serial", required=True, help="your serial, e.g. a101-34f6-2d52")
     ap.add_argument("--name", required=True, help="registration name, e.g. 'Jane Doe'")
-    ap.add_argument("--prefix", default="84", help="code prefix (free; default 84)")
+    ap.add_argument("--prefix", default="84",
+                    help="edition prefix (84=Standard; 80=Lite 81=Single 82=Megillah 86=Deluxe "
+                         "88=Tehillim 8A/8C/8E=combos). See docs/RESPONSE-FIELDS.md.")
     ap.add_argument("--show-material", action="store_true", help="also print the hashed material")
     args = ap.parse_args()
     code = activation_code(args.serial, args.name, args.prefix)
