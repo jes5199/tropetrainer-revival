@@ -67,6 +67,26 @@ P = trunc_toward_zero( Round(13.75 · 2^((N + T − 9) / 12)) \ 2 )   ; \ = inte
 
 ## A. DURATION: XML number → letter → fraction → ms
 
+> **⚠ CORRECTION (supersedes §A.2/§A.3 below).** The original §A.2/§A.3 were *inferred from
+> frequencies* and are **wrong in direction and mechanism**; `codex-tropetrainer-revival` traced the
+> actual converter and `tropetrainer-revival-js` checked it against the golden Rishon string. The real
+> story:
+> - The number is a **note denominator**, resolved by an **explicit integer converter** at `02268066`
+>   (not `V/32`, not round-to-nearest-ruled-out). Codex's partial table: `1→w, 2→h, 3→q., 4/5→q,
+>   6/7→e., 8→e`; continuing (per the golden string) `12→s.`, `16→s`, `32→t`. So `4`=quarter, `8`=eighth,
+>   `16`=sixteenth, `32`=thirty-second; `3/6/12/24` are the **dotted** values; **non-dyadic inputs
+>   quantize** to a neighbor (`5→q` like `4`, `7→e.` like `6`) — so **no tie/split is needed** and §A.3's
+>   "splitting" question is moot.
+> - Tempo is **46 bpm**, not 92: the golden string gives code `4→652 ms`, `8→326`, `16→163`, `32→82`,
+>   all exact `Dur2ms(letter)` at **bpm 46, multiplier 2** (only code `8` happened to agree at 92, which
+>   is how the original inference went wrong).
+> - DURATION read at `0223289e` → `Val/FPToInt` (local `-174`, `022328f7`) → conditional scaling →
+>   converter `02268066` (allocator `02228e47`). Open: the exact scaling vs. nominal mapping (capturable
+>   live at those addresses) and the full converter table (Codex finishing).
+>
+> The frequency-based material below is kept for its data (value/letter counts) but its **conclusions
+> are retracted** per this banner.
+
 ### A.1 The numeric `DURATION` alphabet
 
 `tropedef.xml` `<NOTE DURATION>` is a small integer, never a letter. Value frequency
@@ -82,7 +102,7 @@ P = trunc_toward_zero( Round(13.75 · 2^((N + T − 9) / 12)) \ 2 )   ; \ = inte
    49  ""
 ```
 
-### A.2 Established mapping: the number is **32nd-note units** (quarter = 8)
+### A.2 (RETRACTED — see correction banner above) Original inference: "32nd-note units, quarter=8"
 
 The number `V` is the note's metric length in **thirty-second-note units**, i.e. the note
 occupies `V/32` of a whole note. Equivalently `quarter = 8`. Three independent lines of
@@ -141,7 +161,7 @@ Round((60/92)·0.25·2·1000)` ⇒ the note is a **quarter** (`q`, `V=8`). The p
 `AX<122,207>` carries `122 = Round((60/92)·0.09375·2·1000)` ⇒ a **dotted sixteenth**
 (`s.`, `V=3`).
 
-### A.3 Not yet resolved: the non-dyadic values (incl. the very common `10`)
+### A.3 (RETRACTED — non-dyadic values quantize via the 02268066 converter; no split needed)
 
 The remaining values `{5, 7, 9, 10, 11, 14, 18, 20}` are **not** a single Dur2Frac letter —
 `V/32` lands between the representable fractions. `10` is the *second most common* value
