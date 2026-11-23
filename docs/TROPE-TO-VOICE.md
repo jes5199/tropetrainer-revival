@@ -327,9 +327,11 @@ Helpers `017197d1` and `0171a0c9` call RuntimePow and RuntimeRound.
 The rest branch detects a zero parsed note and sets zero pitch.
 
 This is an exponential semitone-to-frequency-shaped conversion. The observed
-integer is definitively the DECtalk token argument. Whether the particular
-native engine interprets it directly in Hz still needs native documentation
-or an audio-frequency measurement; a captured integer alone cannot prove it.
+integer is definitively the DECtalk token argument, and the unit is now
+confirmed to be **Hz**: `tropetrainer-revival-js` rendered the full captured
+command string through a DECtalk-compatible engine and measured pitch args
+`100/147/200` → `100.2/148.0/200.5` Hz (engine output 11,025 Hz, 16-bit mono).
+So the formula yields the fundamental frequency in Hz directly.
 
 ## 5. Duration decoding and tempo
 
@@ -457,8 +459,11 @@ The remaining compatibility requirements are concrete:
    allocation/truncation, continuation/tie behavior, and stress adjustments.
 4. Full phoneme production and vowel-duration allocation for each pronunciation
    setting, including behavior of the zero-duration consonant branches.
-5. An untruncated known-word fixture with runtime intermediate values and a
-   standalone replay test; frequency measurement to settle native pitch units.
+5. ~~An untruncated fixture + replay test; frequency measurement for pitch units.~~
+   **Done:** full Rishon command string captured
+   (`docs/evidence/dectalk-speak-breisheet-rishon.txt`); rendered by an emulator,
+   pitch unit measured = Hz. Per-morpheme syllable boundaries + VowelSound also
+   captured (`docs/NOTATION-GRAMMAR.md` "Dynamic capture").
 
 This document and the exhaustive inventory are the current evidence base for
 those steps. The numerical pitch and duration helpers are traced; the full

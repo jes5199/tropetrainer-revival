@@ -54,25 +54,26 @@ The chant chain (main-form vtable slots): `Calc_DT_String` (0x0181a9c4, slot 124
 - **Pitch value** (passed into the `<…,pitch>` token): `GetElementDTString` computes
   **`Round(13.75 · 2^((N + T − 9) / 12)) \ 2`** — note the final step is **integer division by 2**
   (`\`), not real division (RuntimePow `0x017197d1`, RuntimeRound `0x0171a0c9`). Check: `N=69, T=0 →
-  13.75·2^5 = 440 → 440\2 = 220`. The value tracks MIDI-note frequency, but the **native unit is not
-  yet proven to be Hz** — the captured token `B <0,147>` is consistent with ~147 but neither the unit
-  nor the per-syllable mapping is confirmed. (Codex is establishing units + parity in
-  `docs/TROPE-TO-VOICE.md`.)
+  13.75·2^5 = 440 → 440\2 = 220`. **The native unit is Hz — confirmed.** `tropetrainer-revival-js`
+  rendered the full captured command string through a DECtalk-compatible engine and measured the
+  output: pitch args `100/147/200` produce `100.2/148.0/200.5` Hz. So the `<dur,pitch>` pitch field is
+  the fundamental frequency in Hz, and the formula above yields Hz directly. (Engine output format:
+  **11,025 Hz, 16-bit mono**.)
 - **Duration in ms**: `Dur2ms` converts the trope's note duration (×tempo) to the `<duration,…>` field.
 
 ## Reproducing it out of band
 
-The pipeline is **largely characterized** (parity not yet proven): **reading → per-word trope
-(US004.ttt) → trope's note+duration (tropedef.xml) → pitch value via the formula above + duration_ms →
-assemble `[:phon arpa on][:lang he]… PHONEME<dur,pitch>…` → DECtalk.** For a webapp we could either
-(a) drive a DECtalk-compatible engine with the same command string, or (b) synthesize the
-`(phoneme, duration, pitch)` sequence with another synth — but only after the full algorithm (units,
-multi-note tropes, assimilation, phoneme mapping) is confirmed in `docs/TROPE-TO-VOICE.md`. The live
-capture here proves the command *shape*; it does not by itself prove byte-for-byte reproduction.
+The pipeline is **largely characterized**: **reading → per-word trope (US004.ttt) → trope's
+note+duration (tropedef.xml) → pitch value via the formula above (in Hz) + duration_ms → assemble
+`[:phon arpa on][:lang he]… PHONEME<dur,pitch>…` → DECtalk.** A **full untruncated command string** for
+B'reisheet Rishon (Gen 1:1–2:3; 304,931 bytes, 7,832 index marks) is captured at
+`docs/evidence/dectalk-speak-breisheet-rishon.txt`, and `tropetrainer-revival-js`'s emulator renders
+all 7,832 marks from it — so driving a DECtalk-compatible engine with the app's own command string
+reproduces the chant. Still open for a *from-scratch* generator (not replay): exact per-trope note
+extraction, multi-note/assimilation contour rules, and the Hebrew→phoneme mapping.
 
 ## Open items
-- Full untruncated command string for a known word (replay fixture) — capture is finicky (speak() runs
-  once per freshly-loaded reading, then the wave is cached).
+- ~~Full untruncated command string~~ — **done** (`docs/evidence/dectalk-speak-breisheet-rishon.txt`).
 - Exact per-trope `NOTE`→`N` extraction from `tropedef.xml` for every trope, and the full XML→contour
   rules (multi-note tropes, upbeats, assimilation).
 - Hebrew letter → ARPABET phoneme mapping (`dtalk_hb.dic` + `[:lang he]`).
