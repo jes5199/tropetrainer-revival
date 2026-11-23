@@ -205,6 +205,33 @@ trace through Xojo's getter/string-object indirection is slow; **recommend loadi
 into Ghidra** (decompiler) for the final extraction now that the entry points and anchoring method are
 known.
 
+### 5c. Ghidra decompilation (overlay)
+
+Tooling: Ghidra 12.2 (needs **JDK 25**) headless, in the container; import `dump_overlay_a.bin`
+(overlay code, base `0x015e0000`) as raw `x86:LE:32`, auto-analyze (~6.5 min, capped 2 CPU / 2.2 GB),
+then a reusable `DecompList.java` post-script decompiles the function *containing* each address in
+`/wine/decomp_addrs.txt` (re-run fast with `-process … -noanalysis`). Project at `/wine/ghproj`.
+
+Findings so far:
+- **`FUN_021dc17d`** (contains the confirmed return site `0x21dc72c`) is the **activation request
+  builder/sender**: it assembles the query by concatenating literals + fields and calls the HTMLViewer
+  to load it. Request fields are held in **overlay globals** (`_DAT_0247d2ef`, `_DAT_0247d2f3`,
+  `_DAT_0247d283` = the HTMLViewer object, flags `_DAT_0247d45f/_463` for the singleid/singlehaftid
+  `== -1` cases). String ops: concat `0x75db0260`, assign `0x75db0220`, free `0x75cb5a80/0x75cb5a30`.
+- **`FUN_021d5091`** gathers 8 fields via vtable getters (`*obj+0x170…+0x18c`, `+0x1e0`) and
+  empty-checks each (`0x75ca8b20`) — a field-completeness/validation routine.
+- **`FUN_0232e554`** is a `for` loop (`1..count`) concatenating items — i.e. it builds the
+  **singleid list** (selected readings), **not** the 16-byte digest.
+- **Obstacles:** the decompiler reports "Unable to track spacebase fully for stack" on these large
+  Xojo methods (Xojo's custom calling convention pushes args via a `local_30` stack thunk, e.g.
+  `*(puVar1-0x14)=<retaddr>` then `call 0x75ca8890`), and field data flows through generic runtime
+  wrappers + globals. So the digest/`G` computation is reachable but needs careful per-helper tracing;
+  the `value` digest function is not yet pinned.
+
+Next: find the digest by its hex-encode step (the `value` ends in 32 hex chars) or by a write-watchpoint
+on the forming `value`, then recover the embedded secret; then locate the offline verifier `G` the same
+way.
+
 ### 5a. Generalization across serials/versions
 Deliverable remains a local tool `(serial, name, ID) -> activation code`, reproducible for any of the
 owner's serials. Not yet reached — pending recovery of the `value`/`G` computation (now well-scoped
