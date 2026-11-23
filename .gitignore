@@ -7,3 +7,5 @@
 *.db
 *.zip
 re-workspace/
+__pycache__/
+*.pyc

@@ -53,8 +53,13 @@ def canonical_name(name: str) -> str:
     return (first + " " + last).strip()
 
 
-def activation_code(serial: str, name: str, prefix: str = "84") -> str:
-    material = _clean(prefix).upper() + ":" + _clean(serial).upper() + ":" + canonical_name(name) + "V6"
+# Version suffix appended to the hashed material. v6 appends the literal "V6"; v5 appends nothing
+# (confirmed by static RE of TropeTrainer5.exe — same MD5 shape, no suffix). v5 is NOT yet live-tested.
+SUFFIX = {"v6": "V6", "v5": ""}
+
+
+def activation_code(serial: str, name: str, prefix: str = "84", version: str = "v6") -> str:
+    material = _clean(prefix).upper() + ":" + _clean(serial).upper() + ":" + canonical_name(name) + SUFFIX[version]
     ten = hashlib.md5(material.encode("utf-8")).hexdigest().upper()[:10]
     return f"{prefix}-{ten[0:4]}-{ten[4:8]}-{ten[8:10]}"
 
@@ -66,11 +71,15 @@ def main() -> None:
     ap.add_argument("--prefix", default="84",
                     help="edition prefix (84=Standard; 80=Lite 81=Single 82=Megillah 86=Deluxe "
                          "88=Tehillim 8A/8C/8E=combos). See docs/RESPONSE-FIELDS.md.")
+    ap.add_argument("--version", choices=["v6", "v5"], default="v6",
+                    help="v6 (default) appends 'V6' to the hash; v5 appends nothing (static-derived, "
+                         "NOT yet live-tested; v5 editions are 80-86, no Tehillim).")
     ap.add_argument("--show-material", action="store_true", help="also print the hashed material")
     args = ap.parse_args()
-    code = activation_code(args.serial, args.name, args.prefix)
+    code = activation_code(args.serial, args.name, args.prefix, args.version)
     if args.show_material:
-        material = _clean(args.prefix).upper() + ":" + _clean(args.serial).upper() + ":" + _clean(args.name) + "V6"
+        material = (_clean(args.prefix).upper() + ":" + _clean(args.serial).upper() + ":"
+                    + canonical_name(args.name) + SUFFIX[args.version])
         print("material:", material)
         print("md5     :", hashlib.md5(material.encode()).hexdigest().upper())
     print("code    :", code)

@@ -70,9 +70,14 @@ def make_handler(args):
 
         def _handle(self):
             path = self.path
-            # Answer the dead update check so the client's launch "Check for updates" doesn't error.
+            # Answer the dead update check so the client's launch "Check for updates" doesn't error,
+            # and optionally serve our own release-notes / news in place of Kinnor's.
             if args.version_check and "Version6.txt" in path:
-                self._send(b"6.0.428\n", "text/plain")
+                # Report the installed version so the client sees itself as up to date (no update prompt).
+                self._send(args.report_version.encode() + b"\n", "text/plain")
+                return
+            if args.version_check and "RelNotes" in path:
+                self._send(args.news.encode(), "text/plain")
                 return
             name = args.name
             serial = args.serial
@@ -103,7 +108,20 @@ def main() -> None:
     ap.add_argument("--name", default=DEFAULT_NAME, help="registration name to mint (default: Kinnor Revival)")
     ap.add_argument("--serial", default=DEFAULT_SERIAL, help="serial to mint (synthetic ok; default 1234-5678-9abc)")
     ap.add_argument("--echo-name", action="store_true", help="name each install after its computer name")
-    ap.add_argument("--version-check", action="store_true", help="also answer /KinnorCommon/Version6.txt")
+    ap.add_argument("--version-check", action="store_true",
+                    help="also answer the dead update check (Version6.txt + TT6RelNotes.txt) so it "
+                         "doesn't error, and serve our own news")
+    # Version6.txt is COMMA-split by the client (not dotted): it Val()'s field0 (major) and field2
+    # (build), and field3 is the installer download URL. A dotted "6.0.428" makes a malformed array
+    # and the window renders blank. Default to the installed build so the client sees itself as up to
+    # date (no update prompt). To instead DISPLAY our news in the window, pass a *higher* build with a
+    # non-installing URL, e.g. --report-version "6,0,999,http://127.0.0.1/none" and set --news; the
+    # notes text shows on the newer-build branch, then the user declines the download.
+    ap.add_argument("--report-version", default="6,0,428,",
+                    help='comma form "major,minor,build,url" (default "6,0,428," = up to date, no prompt)')
+    ap.add_argument("--news", default="TropeTrainer 6 - Community Revival. Kinnor is gone, but your "
+                                      "software lives on. All editions unlocked; no server needed.",
+                    help="release-notes/news text served to TT6RelNotes.txt (shown on the newer-build branch)")
     ap.add_argument("--port", type=int, default=80)
     ap.add_argument("--bind", default="0.0.0.0", help="interface (default all; the client hits 127.0.0.1)")
     args = ap.parse_args()
