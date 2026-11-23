@@ -33,24 +33,33 @@ correlation). The gaps below are about **generating** it, and about whole featur
 
 ## 🟡 Partial — the core gap: from-scratch chant generation
 
-To synthesize any reading/tradition without a captured string, these must be reduced to rules. Mostly
-`codex`'s static-trace territory; the `<Elem>`/`VowelSound` captures (`docs/NOTATION-GRAMMAR.md`,
-`docs/evidence/`) are the oracle to validate against.
+To synthesize any reading/tradition without a captured string, these must be reduced to rules. Three
+2026-11-23 data analyses advanced items 1/3/4 substantially (`docs/TROPEDEF-TABLE.md`,
+`docs/PHONEME-MAP.md`, `docs/DURATION-PITCH-PIPELINE.md`, + `data/tropedef-table.json`,
+`data/phoneme-map.json`); what's left is mostly `codex`'s static-trace territory.
 
 1. **Trope → melody selection** — the `tropedef.xml` CONTEXT engine (which notes a trope gets given its
-   neighbors). Predicates `AFTER/BEFORE/AFTER_AFTER/BEFORE_BEFORE/TROPE_GROUP/boundary/…`; matching
-   precedence, conjunction and fallback **not established**. Lead: melody processor `0227fd9d` (takes
-   the selected XML object + PITCHBEND + assimilation flags); `docs/TROPE-TO-VOICE.md` §3.
+   neighbors). **Now:** lossless structured table (`data/tropedef-table.json`: 67 styles / 2,301 tropes
+   / 4,674 contexts / 16,602 notes). Selection rules partly established (`docs/TROPEDEF-TABLE.md`):
+   `DEFAULT` is a guaranteed fallback, `BEFORE=` dominates `AFTER=` (the classical rule), predicates
+   conjoin. **Key negative result:** the prayer `<Elem>` corpus is **not** an oracle for melody
+   selection (a positive control separates at 1.000 vs ~0.29 for prayers) — the prayers are a nusach
+   performance, not a tropedef rendering. **Still open → needs the binary:** match **precedence** when
+   several contexts apply, nested-vs-sibling order, and syllable allocation — trace `ProcTrope`
+   (`01e995b0`) / melody processor `0227fd9d`.
 2. **Assimilation & contour** — exact rules for `ASSIMILATE_PITCH` (`0225a99f`), `ASSIMILATE_RHYTHM`
    (`0225aa8b`), `UPBEAT` (`0224c6ca`), `TRUNCATE_EXTRA_UPBEATS`, `ADJUST_HIGH_MILEIL_LAST_NOTE`,
    pivot/tie/continuation. All "pending" in `docs/TROPE-TO-VOICE.md` §3 and the TROPEDEF table.
-3. **`GetPhonemes` internals** (`01e378c5`) — the exact `VowelSound` assignment (vocal/silent shewa,
-   defective matres, `IsNameOfHashem` `01e56a17`) and the full letter→ARPABET map. We captured the
-   *output*; the *rules* are open. Helpers: `GetVowelSound 01e6bbb4`, `ProcVowel 01e98662`,
-   `GetConsonantSound 01e75544`, `ParseSound 01e6b829`.
-4. **`KEY` / `PITCHBEND` / `AUDIOPITCHBEND`** normalization → final pitch (`KEY` effect "not yet
-   traced"; AUDIOPITCHBEND stored at `0247d32f`), and **XML `DURATION` → internal duration code** (the
-   number→`Dur2Frac` step, `docs/TROPE-TO-VOICE.md` §5 "explicit gap").
+3. **`GetPhonemes` internals** (`01e378c5`) — **letter→ARPABET map now built** (`docs/PHONEME-MAP.md`,
+   `data/phoneme-map.json`: 22/23 consonants evidenced, vowel stage is an identity map, begadkefat +
+   gemination + context-sensitive gutturals). **Still open:** the `VowelSound` *assignment* rules
+   (vocal/silent shewa, defective matres, `IsNameOfHashem` `01e56a17`) and samekh/`O1` coverage.
+   Helpers: `GetVowelSound 01e6bbb4`, `ProcVowel 01e98662`, `GetConsonantSound 01e75544`.
+4. **`KEY` / `PITCHBEND` / `AUDIOPITCHBEND` + `DURATION`** — **largely established**
+   (`docs/DURATION-PITCH-PIPELINE.md`): XML `DURATION` is 32nd-note units (quarter=8, dyadic→Dur2Frac
+   letters, confirmed on the live capture); `KEY` is a spelling label (not in the pitch formula);
+   `AUDIOPITCHBEND` is a semitone addend to `T`; `PITCHBEND` is register compensation. **Still open:**
+   non-dyadic durations (esp. `10`, note+tie vs direct-ms), `PITCHBEND`'s exact arithmetic, bpm inputs.
 5. **Notation grammar / tokenizer** — full consonant/vowel/stress table and the tokenization that
    yields the `Lyr_Idx` syllable stream. `tools/tokenize-notation.py` is a best-effort start (~11%
    exact); the faithful version needs the post-`GetPhonemes` record. `docs/NOTATION-GRAMMAR.md`.
