@@ -631,3 +631,39 @@ Requested one Genesis L4 C-string capture for standalone replay; actual US004
 schema, blob decoding, native startup/wave signatures, pitch units, and the
 complete trope-to-contour mapping remain open. No live container changes were
 made in this static pass.
+
+### Further pitch conversion trace
+
+`GetPitchNumber` returns a fixed-point note number: at `01845c89..01845c9f`
+it multiplies the base note by 256 and adds a fractional modifier. For example,
+the B branch assigns 83 at `01844cff`. The caller at `0183f908` stores this
+result, then divides by 256 at `0183fd81` to obtain N.
+
+The non-rest path computes the numeric argument ultimately sent to DECtalk as:
+
+```text
+P = integer_divide(Round(13.75 * 2 ** ((N + T - 9) / 12)), 2)
+```
+
+The exponent calculation is at `0183fdf0..0183fe7b`, multiplication at
+`0183fe8c..0183fea5`, rounding at `0183fedc`, and integer division at
+`0183ff21`. Wrapper `017197d1` calls RuntimePow; `0171a0c9` calls RuntimeRound.
+Single-precision intermediate stores occur, so this mathematical expression
+does not promise identical rounding for every fractional input. N=69, T=0
+gives 220. This establishes the emitted number, without independently proving
+the native synthesizer's interpretation of its units.
+
+T sums a selection-dependent adjustment (indices 0/1: +6, 2/3: 0, 4: -6,
+5: -12), a parsed UI text value obtained through getter slot d8, and global
+`0247d32f` (`0183fc39..0183fc5b`). The selection comes from getter slot d0;
+its association with a particular named voice still needs confirmation.
+
+The installed `Encodings/tropedef.xml` directly supplies contextual sequences
+of NOTE elements with PITCH and DURATION attributes. For example, the first
+`Ashkenazic - Common Melody` / Torah definition has PITCHBEND=0,
+AUDIOPITCHBEND=1, KEY="F MAJOR". Its PASHTA default context has notes
+`g / 8 / UPBEAT=TRUE`, `C / 6`, `a / 8`; the AFTER="DOUBLE_PASHTA" context
+has only `a / 8`. These are source melody tokens, not an observed B'reisheet
+command string, nor durations already converted to milliseconds. The remaining
+trace must connect context selection, XML transposition, syllable allocation,
+and phoneme timing to a captured utterance.
