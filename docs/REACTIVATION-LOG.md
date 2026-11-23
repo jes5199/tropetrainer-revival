@@ -58,6 +58,14 @@ the analysis this builds on.
 _Method guards: start with a **dummy serial** to learn the protocol with known-fake input; only after
 the local responder is built do we enter the owner's real serial (and only against localhost)._
 
+**Test data & provenance.** The owner's disc serial is **`a101-34f6-2d52`** (used as the valid-serial
+test input; it is an input to the activation algorithm). Provenance: the boxed "Trope Trainer Standard
+– User Instructions" slip, `docs/evidence/ownership-slip.jpg`, which shows this serial and the
+original activation process ("email Kinnor your Serial Number to ACTIVATE … You'll receive an
+activation code", `sales@kinnor.com`). The same serial is in the owner's public Internet Archive
+upload. Recording it here is authorized by the owner; this is reactivation of a legitimately-owned
+copy, not redistribution. The slip does **not** disclose the activation-code format.
+
 ## 2. Clean install under Wine  ✅
 
 - Installer `TropeTrainerWinSetup.422.exe` (owner's CD) runs under Wine 9.0 (win32 prefix) with no
