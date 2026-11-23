@@ -122,6 +122,51 @@ treated as private and not reproduced.
 
 ---
 
-*OSINT pass (Wayback Machine snapshots of Kinnor's activation pages; community reports of reactivating
-after the shutdown) was running in parallel and will be appended here when complete — it may confirm
-the machine-binding question or a documented offline method without further reverse engineering.*
+## OSINT appendix (2026-11-23)
+
+Parallel OSINT (Wayback CDX + archived page bodies; community forums; the live parked domain was not
+touched). Sources listed at the end.
+
+- **Binding is to the Windows computer name, not a deep hardware fingerprint.** Kinnor's own v6
+  changelog (archived `download-tt6beta.html`, 2018-05-19): *"6.0.413: Activation of Mac computers
+  with spaces in Computer name now works."* The community XP-VM install guide instructs setting the
+  computer name to `TROPETRAINER`. This resolves the pass-1 "machine binding at rest" worry in the
+  easy direction: the binding input is attacker-controllable, so a derived code/LicenseKey can target
+  whatever computer name we choose.
+- **Original activation was online + human-mediated.** Archived `buy-trope-trainer6.html` (2016):
+  "After we manually process your order, you will receive an email … with download and activation
+  information." `download-tt6beta.html`: "you may be asked to enter your serial number and activation
+  code." The activation CGI endpoints themselves are **not** in Wayback (confirmed absence with a
+  positive control: `cgi-bin/` was crawled and returned `formmail.pl`/`info.pl`, but no
+  `activatewe6.cgi`/`kcm.cgi`; `/apps/` and `/KinnorCommon/` returned empty). POST/CGI endpoints and a
+  server-side `Version6.txt` aren't crawlable, so their absence says nothing about how they worked.
+- **A second dead-server dependency exists: the update checker.** Community review (`katamari1999`,
+  2026-06-04) of the preserved copy: the launch "update checker … doesn't work due to the servers
+  being down. If you click 'close' the program throws an exception and fails. You have to move the
+  update window out of the way and ignore it." This is the `KinnorCommon/Version6.txt` fetch, separate
+  from activation; the `www.kinnor.com → 127.0.0.1` redirect returning a benign version file should
+  neutralize it.
+- **Lineage: offline static codes before v6.** v3.2 (2005) used a static `XXXX-XXXX-XXXX` code with no
+  server (a working one is posted publicly in that item's reviews; not reproduced here). v6 added the
+  server + computer-name binding. No official "activation-removed" final build was ever released; the
+  de-facto offline path is the community's pre-activated copy.
+- **Rights / provenance (for the legitimacy record).** Author **Thomas Buchler** (confirms the
+  `C:\buchler\hebrewcode` path) died 2019-07-16; "Kinnor has been closed" (former consultant Cantor
+  Neil Schwartz, Dec 2020). Buchler's IP passed to his husband Zakai ben-Chaim; no third-party rights
+  sale on record. A separate web app reuses the *TropeTrainer* name (Hazzan Solutions LLC, TM filed
+  2021) but is independent code and does not honor desktop serials.
+- **DECtalk is not abandonware.** IP: DEC → Fonix (2001) → SpeechFX; current holder unclear in public
+  sources; never released as open source. Reinforces Q3: treat the DECtalk DLLs as use-in-place only.
+
+**This changes nothing in the bottom line and strengthens it:** reactivation is feasible, the binding
+input (computer name) is controllable, and there is a second (benign) dead-server call to stub. Note
+that the project's owner has publicly stated the v6 scheme has not been bypassed by anyone to date, so
+the concrete derivation is novel work, pursued here only for the owner's own serial and not for
+release.
+
+Sources: archive.org items `trope-trainer-6`, `tropetrainer-6.0-standard-r423-cdr`,
+`Trope_Trainer_Kinnor_Software_Inc._Version_3.2_2005`, `trope-trainer-installation-guide-english`;
+Wayback CDX `web.archive.org/cdx/search/cdx?url=kinnor.com*`; archived `download-tt6beta.html`,
+`buy-trope-trainer6.html`; `news.ycombinator.com/item?id=35401895`;
+`groups.google.com/g/leining/c/xjW1BebOB28`; `inverse.com/input/features/tropetrainer-thomas-buchler-torah-software`;
+`trademarks.justia.com/907/57/troptrainer-90757971.html`.
