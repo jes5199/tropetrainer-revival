@@ -158,11 +158,12 @@ was not identified in this dispatch and remains unresolved; neither absence
 here nor its frequency proves it is a vowel or stress marker.
 
 The app has methods named `GetPhonemes` (`01e378c5`) and `ProcTrope`
-(`01e995b0`), plus fields named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
+(`01e995b0`), plus members across several classes named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
 `iTropeGroup`, `sLeftTropeName`, `iLeftTropeSyllable`, `sRightTropeName`,
 `iRightTropeSyllable`, and extra-trope equivalents. This establishes a richer
 internal word/syllable model than one trope ID per word; the names alone do
-not define its serialization.
+not define its serialization. See §11 for the distinction between HebWord,
+Lyric, and Lyrics; the group IDs are not stored on HebWord.
 
 ### Melody and naming XML
 
@@ -671,3 +672,104 @@ Follow-up remains: recover VowelSound assignment, all boundary-branch
 priorities and state transitions, and validate individual character boundary
 flags on fixtures. No heuristic replacement is justified by this partial
 branch reconstruction alone.
+
+## 11. Trope groups and context-selection precedence
+
+### 11.1 Group capture belongs to Lyric, not HebWord
+
+The registration metadata distinguishes these classes. All offsets below are
+signed bytes relative to the Xojo object pointer; integers are 32-bit and
+strings are handles, not inline text.
+
+| HebWord member | Offset |
+| --- | ---: |
+| Chars | -4 |
+| iWord / iVerse | -20 / -24 |
+| iSylCount | -28 |
+| LyrIdx | -148 |
+| sLeftTropeName / iLeftTropeSyllable | -188 / -192 |
+| iRightTropeSyllable | -196 |
+| sExtraTropeName / iExtraTropeSyllable | -200 / -204 |
+| sRightTropeName | -208 |
+
+The left/right/extra members are registered at `01e24edf`–`01e251d4`.
+HebWord has no iTropeGroup field; its offset -60 is OptionIDX.
+
+| Lyric member | Offset |
+| --- | ---: |
+| sLyr_HText | -8 |
+| iLyr_IDX | -12 |
+| sLyr_Phon | -20 |
+| iLyr_Syllable_In_Word | -32 |
+| iLyr_Verse_Idx / iLyr_Word | -36 / -40 |
+| sLyr_XLIT / sLyr_HDispText | -44 / -48 |
+| sLyr_Book | -56 |
+| iLyr_TropeGroup | -60 |
+| bLyr_End_Of_TropeGroup (byte) | -61 |
+
+Lyric.iLyr_TropeGroup is registered at `01e19345`–`01e19360`.
+Lyrics.iTropeGroup is an indexed accessor over its Lyric objects:
+**setter `01e1de65(self,index,value)`, getter `01e1e012(self,index)`**.
+The setter checks the index against Count and writes the selected Lyric's
+-60 field at `01e1df8a`. This assignment is a useful capture point:
+
+```text
+Breakpoint 01e1df8a (before the write):
+  EAX = address of group field
+  EDX = new group value
+  Lyric object pointer = EAX + 60
+  [EBP-0x10] = index into Lyrics
+  [EBP-0x08] = Lyrics object
+  [EBP+0x04] = return address identifying the assigning caller
+```
+
+Record the join fields above with each assignment. This captures group writes,
+not a guarantee that a whole reading is finished; retain repeated assignments
+and use the caller to establish pass completion. A post-grouping HebWord
+breakpoint has not yet been established.
+
+### 11.2 First matching non-default context wins
+
+The context selector is `022218fb`. It obtains the named trope node through
+`021ee677` at `0222264a`, then scans its children in increasing index order.
+The loop index starts at zero (`02222fd0`), is compared with child count minus
+one (`02222fd6` onward), and increments at `022264db`–`022264ee`.
+
+For a non-default candidate, match starts true at `02224c99`. Supported
+predicates are checked in sequence; a failure clears match and exits that
+predicate sequence. For example, nonempty BEFORE differing from its supplied
+neighbor clears match at `02224d3b` and jumps to `02225e6d`. On success,
+`022261d1` stores the current index as the winner and `022261d7` exits the
+child loop. **There is no specificity ranking or last-match replacement in
+this loop.** Preserve XML child order.
+
+A DEFAULT value comparing equal to TRUE stores the current index as fallback
+at `0222495d`, then skips the non-default predicate sequence. If no non-default
+context matches, the fallback child is retrieved at `02226bd4`–`02226be2`.
+Consequently, when there is no match, repeated defaults resolve to the last
+encountered default. No-default malformed input has not been characterized.
+
+At the winning-index breakpoint `022261d1`, EDX is the child index,
+`[EBP-0x78]` is the current context object, and `[EBP-0x80]` is its parent.
+At `02227011`, the selector calls `0221dd51(selectedContext,"NOTES")`.
+This helper scans **direct children**, compares XmlNode.Name with the requested
+name, and returns the first match (`0221de70`, `0221de95`, `0221dea6`,
+match exit `0221df4d`). Neither this helper nor this selector recursively
+evaluates nested CONTEXT predicates. Flattening nested contexts into competing
+siblings would therefore change this path's behavior.
+
+The selector reads explicit attribute names including DEFAULT, BEFORE,
+BEFORE_BEFORE, AFTER, AFTER_AFTER, ON_ONE_WORD, SONG_OF_MOSES, END_OF_ALIYAH,
+TROPE_GROUP, TROPE_GROUP_POSITION, END_OF_CHAPTER, END_OF_BOOK, IN_CREATION_DAY,
+IN_JOURNEY, START_OF_VERSE, MILEIL, ATTRIB, and MONOSYLLABIC. Treating arbitrary
+XML attributes or spelling variants as equivalent predicates is not justified
+by this trace. Exact operand meanings and all special-case tests still need
+transcription.
+
+Calls into this selector occur at `0229957c`, `02299aa8`, `02299bc1`,
+`02299e8c`, `0229a002`, `0229a140`, `0229a2b2`, `0229a435`, `0229acf2`,
+`0229b4df`, `0229b620`, `022a2eac`, `022a2fec`, `022a4490`, and `022a45d0`.
+These provide capture points for the selected NOTES object in the surrounding
+melody-processing paths. Syllable allocation, including redistribution of
+upbeats and multi-note runs, is still a separate unresolved step; context
+precedence alone does not establish it.
