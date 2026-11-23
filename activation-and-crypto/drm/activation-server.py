@@ -11,7 +11,7 @@ The client accepts the activation data as the page TITLE, in the form:
 
     X-Activate: <code>|<first>|<last>|<serial>|<iTunesExportCount>|<PRO>|<SingleIDX>|<SingleHaftIDX>
 
-- <code> is the activation code from tools/ttkeygen.py (computed from your serial+name+prefix).
+- <code> is the activation code from ttkeygen.py (computed from your serial+name+prefix).
 - fields 1,2 join to the registration name; field 3 is the serial (SNV6).
 - fields 4..7 are optional (leave empty, but keep the trailing pipes so all 8 fields exist).
 

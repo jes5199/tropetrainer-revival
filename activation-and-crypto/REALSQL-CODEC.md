@@ -6,11 +6,11 @@ SQLCipher salt, or CBC in the traced codec path. A reconstructed decryptor
 successfully opened both US004.ttt and KinnorP; SQLite `PRAGMA integrity_check`
 returned `ok` for each.
 
-Use [tools/decrypt-realsql.py](../tools/decrypt-realsql.py) with Python's
+Use [decrypt-realsql.py](decrypt-realsql.py) (in this directory) with Python's
 `cryptography` package installed:
 
 ```sh
-python3 tools/decrypt-realsql.py /path/to/US004.ttt /tmp/US004.sqlite
+python3 activation-and-crypto/decrypt-realsql.py /path/to/US004.ttt /tmp/US004.sqlite
 ```
 
 It reads the source, creates a separate output exclusively (never overwriting
@@ -134,5 +134,5 @@ B.:]5/R")$I73YT B.FRF74) ):ELOHI92YM )"71T HA/$.FMA73YIM W:/)"71T HF/)F75REC00?
 ```
 
 The source also has one trailing space, omitted in this display. The first word's actual source token is now
-available for [the trope-to-voice trace](TROPE-TO-VOICE.md), but this alone does
+available for [the trope-to-voice trace](../docs/TROPE-TO-VOICE.md), but this alone does
 not prove how every marker becomes a syllable or DECtalk phoneme.

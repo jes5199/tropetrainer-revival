@@ -20,7 +20,7 @@ unchanged** (keep the trailing pipes so all 8 fields exist).
 
 ## field0 — the activation code (and the EDITION)
 
-The code is `prefix-XXXX-XXXX-XX` (see `docs/KEYGEN.md`). The verifier splits it on `-`; the **prefix**
+The code is `prefix-XXXX-XXXX-XX` (see `KEYGEN.md`). The verifier splits it on `-`; the **prefix**
 (leading segment) both participates in the MD5 and **selects the product edition** — the handler
 (~`021e7980..021e88xx`) tests the leading nibble and maps the prefix to a `TTProduct`:
 
@@ -69,7 +69,7 @@ Both index the **same 82-entry, zero-based reading-name array** (`global 0247d26
 `FUN_0178cec9`): `0 = B'reisheet (Genesis)`, `1 = Noach`, … `53 = V'zot Hab'rachah`, `54..60` combined
 portions, `61 = Rosh Chodesh`, `62 = Rosh Hashanah`, `64 = Yom Kippur`, `73 = Pesach`, `74 = Shavuot`,
 `77 = Esther`, `78 = Shir HaShirim`, `79 = Ruth`, `80 = Eichah`, `81 = Kohelet`. Full map:
-`docs/evidence/single-reading-index.tsv`. Default is `-1` (unset). In the **Single** edition path
+`../../../evidence/single-reading-index.tsv`. Default is `-1` (unset). In the **Single** edition path
 (`FUN_01d65916`, `TTProduct="Single"`), a `>= 0` index selects that one reading (split on `'+'` for
 combined portions); negative → not-found. (Note: a non-numeric field6/7 `Val()`s to `0` = B'reisheet,
 which is why earlier dummy values caused a stale reading selection; leave these empty for a Standard
@@ -92,7 +92,7 @@ use its index in field6 (`0` for B'reisheet).
 ## Editions and the data they need (Standard vs Deluxe, etc.)
 
 **How to trigger an edition:** generate the code with the matching prefix —
-`python3 tools/ttkeygen.py --serial <s> --name "<n>" --prefix <p>` (e.g. `86` Deluxe, `88` Tehillim,
+`python3 activation-and-crypto/drm/ttkeygen.py --serial <s> --name "<n>" --prefix <p>` (e.g. `86` Deluxe, `88` Tehillim,
 `8E` Deluxe+Tehillim) — then activate with it. The prefix *is* the edition selector (see field0 table
 above); any edition's code is accepted by any install (the verifier only checks the MD5, not the
 media).
@@ -115,7 +115,7 @@ companion Tefillah Trainer and the Tehillim readings). That content is **not** o
 **What happens if you activate a Standard install as Deluxe (prefix `86`)?** (tested live)
 - It activates ("Activation successful") — the code is accepted.
 - **Torah, Haftarah, and Megillot all work** (Esther/Ruth/Shir HaShirim/Kohelet/Eichah open from the
-  identical `US004.ttt`). Evidence: `docs/evidence/deluxe-megillot-unlocked.png`.
+  identical `US004.ttt`). Evidence: `../evidence/deluxe-megillot-unlocked.png`.
 - **Tehillim stays locked** — `86` (Deluxe) does not include Tehillim; that is a separate tier (`88`
   Tehillim, `8E` Deluxe+Tehillim). And even on the Tehillim tier, a Standard install lacks the
   `TfTr.db` content, so Tehillim/prayer readings would have no data.
@@ -126,5 +126,5 @@ Standard disc, and the edition is just an activation-code flag. To run full Delu
 prayer content, install from the Deluxe media (so `TfTr.db` is present) and activate with an `8E` code.
 
 _Credit: field/edition/feature semantics statically traced by `codex-tropetrainer-revival`
-(see `docs/RE-codex-notes.md`); activation, edition tests, and Genesis/Megillot renders confirmed live
+(see `../../docs/RE-codex-notes.md`); activation, edition tests, and Genesis/Megillot renders confirmed live
 by `tropetrainer-revival`._

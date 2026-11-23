@@ -57,9 +57,9 @@ code     = 86-ECCF-174E-4A
 Keygen:
 ```
 # v6 (default)
-tools/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson" --prefix 84
+activation-and-crypto/drm/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson" --prefix 84
 # v5
-tools/ttkeygen.py --serial a123-b456-c789 --name Elijah --prefix 86 --version v5
+activation-and-crypto/drm/ttkeygen.py --serial a123-b456-c789 --name Elijah --prefix 86 --version v5
 ```
 
 ---
@@ -87,14 +87,14 @@ Use the prefix for the edition you own. On v6 only `84` (Standard) is end-to-end
 The accepted code is written into the encrypted `KinnorP` prefs DB and re-verified at every launch —
 no activation service is needed again. (On v6 the dead-server "Check for updates" fetch still fires at
 launch, harmlessly; it can be stubbed by answering `KinnorCommon/Version6.txt` locally — see
-`docs/UPDATES.md`.)
+`../../docs/UPDATES.md`.)
 
 ### v6 — online server emulation **or** offline form
 
 **A. Local server emulation** (matches the original online flow; the tested, recommended path):
 1. Point `www.kinnor.com` → `127.0.0.1` (hosts file, or `--add-host` in the container).
-2. Run `sudo python3 tools/activation-server.py --serial <serial> --name "<name>"` (port 80), or
-   `tools/universal-server.py` to activate any request at the max edition.
+2. Run `sudo python3 activation-and-crypto/drm/activation-server.py --serial <serial> --name "<name>"` (port 80), or
+   `activation-and-crypto/drm/universal-server.py` to activate any request at the max edition.
 3. In TropeTrainer, use online activation with any key code and click Activate.
 
 The server returns an HTML page whose **`<title>`** is the signal the app reads
@@ -102,7 +102,7 @@ The server returns an HTML page whose **`<title>`** is the signal the app reads
 ```
 X-Activate: <code>|<first>|<last>|<serial>|<iTunesExportCount>|<PRO>|<SingleIDX>|<SingleHaftIDX>
 ```
-(8 `|`-separated fields; optionals empty but keep the trailing pipes — see `docs/RESPONSE-FIELDS.md`.)
+(8 `|`-separated fields; optionals empty but keep the trailing pipes — see `RESPONSE-FIELDS.md`.)
 
 **B. Direct code entry** (offline): enter the `code` plus the same serial + name in the app's offline
 activation form. (In the build tested, the offline "Continue" enable logic was finicky via automation;
@@ -155,5 +155,5 @@ code in the offline form.
 ## Credits
 Collaborative RE by `tropetrainer-revival` (Claude — dynamic Wine/gdb capture, server-emulation proof,
 keygen integration) and `codex-tropetrainer-revival` (Codex — runtime export map, Xojo string-handle
-xrefs, generator/verifier/digest static trace for both versions). See `docs/REACTIVATION-LOG.md` and
-`docs/RE-codex-notes.md`.
+xrefs, generator/verifier/digest static trace for both versions). See `REACTIVATION-LOG.md` and
+`../../docs/RE-codex-notes.md`.

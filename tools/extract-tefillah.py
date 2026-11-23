@@ -5,7 +5,7 @@ TfTr.db into plain files.
 
 TfTr.db is the Deluxe-only prayer database: an encrypted REALSQLDatabase
 (AES-128 OFB, key DaLifneiMiAtt; same codec as US004.ttt, see
-docs/REALSQL-CODEC.md). Decrypts to ordinary SQLite, then writes:
+activation-and-crypto/REALSQL-CODEC.md). Decrypts to ordinary SQLite, then writes:
 
   <outdir>/prayers/<name>.xml    one <Song> definition per prayer (inflated)
   <outdir>/prayers-index.jsonl   one JSON row per prayer: name + metadata + file
@@ -35,7 +35,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def _load_decrypt():
     spec = importlib.util.spec_from_file_location(
-        "decrypt_realsql", os.path.join(HERE, "decrypt-realsql.py"))
+        "decrypt_realsql",
+        os.path.join(HERE, "..", "activation-and-crypto", "decrypt-realsql.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod.decrypt

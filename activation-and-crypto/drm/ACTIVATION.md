@@ -9,7 +9,7 @@ folder preserved in the IA "Trope Trainer 6 Deluxe" item. No activation bypass, 
 working code is produced or described here; this characterizes the *scheme* and rates feasibility.
 The owner's serial is treated as private and is not reproduced.
 
-> See also `docs/FEASIBILITY.md` (pass 1). This document answers the pass-1 "single biggest unknown."
+> See also `../../docs/FEASIBILITY.md` (pass 1). This document answers the pass-1 "single biggest unknown."
 
 ---
 

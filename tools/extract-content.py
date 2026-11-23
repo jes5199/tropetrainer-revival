@@ -2,7 +2,7 @@
 """
 Extract TropeTrainer 6 content from the encrypted US004.ttt into plain files.
 
-Decrypts the readings database (via tools/decrypt-realsql.py's codec) and writes:
+Decrypts the readings database (via activation-and-crypto/decrypt-realsql.py's codec) and writes:
   <outdir>/readings.jsonl   one JSON object per verse: book, chapter, verse, text, xlat
   <outdir>/tutorials/*.htm  tutorial lesson pages, reassembled from their row fragments
 
@@ -28,7 +28,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def _load_decrypt():
-    spec = importlib.util.spec_from_file_location("decrypt_realsql", os.path.join(HERE, "decrypt-realsql.py"))
+    spec = importlib.util.spec_from_file_location(
+        "decrypt_realsql",
+        os.path.join(HERE, "..", "activation-and-crypto", "decrypt-realsql.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod.decrypt

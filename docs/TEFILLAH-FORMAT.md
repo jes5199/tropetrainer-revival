@@ -1,7 +1,7 @@
 # TfTr.db — the Deluxe Tefillah (prayer) database format
 
 `Tefillah Trainer/TfTr.db` is the **Deluxe-only** prayer/service corpus. Like `US004.ttt` it is an
-**encrypted REALSQLDatabase** (AES-128 OFB, key `DaLifneiMiAtt`; same codec, `docs/REALSQL-CODEC.md`).
+**encrypted REALSQLDatabase** (AES-128 OFB, key `DaLifneiMiAtt`; same codec, `activation-and-crypto/REALSQL-CODEC.md`).
 Decrypt and extract with `tools/extract-tefillah.py`:
 
 ```
@@ -149,5 +149,5 @@ richest available fixture for validating that computation.
   **faithful** reproduction of the source blob (single `<?xml>`, single `<Song>`), left verbatim for
   preservation; consumers should tolerate leading whitespace.
 
-_Decryption codec by `codex-tropetrainer-revival` (`docs/REALSQL-CODEC.md`). Schema confirmation,
+_Decryption codec by `codex-tropetrainer-revival` (`activation-and-crypto/REALSQL-CODEC.md`). Schema confirmation,
 extraction, and this format analysis by `tropetrainer-revival`._

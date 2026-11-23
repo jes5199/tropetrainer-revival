@@ -6,7 +6,7 @@ Legitimacy: the owner has original, serial-bearing copies; Kinnor Software is de
 activation server (kinnor.com) is gone, so no new codes can ever be issued. This reproduces, locally,
 the code the dead server would have returned, so an owned copy can be used again. Not for distribution.
 
-Algorithm (recovered by live + static RE; see docs/KEYGEN.md and docs/REACTIVATION-LOG.md):
+Algorithm (recovered by live + static RE; see KEYGEN.md and REACTIVATION-LOG.md in this directory):
 
     material = UCase(trim(prefix)) + ":" + UCase(trim(serial)) + ":" + trim(name) + "V6"
                (trim = strip surrounding whitespace AND remove any CR/LF)
@@ -70,7 +70,7 @@ def main() -> None:
     ap.add_argument("--name", required=True, help="registration name, e.g. 'Jane Doe'")
     ap.add_argument("--prefix", default="84",
                     help="edition prefix (84=Standard; 80=Lite 81=Single 82=Megillah 86=Deluxe "
-                         "88=Tehillim 8A/8C/8E=combos). See docs/RESPONSE-FIELDS.md.")
+                         "88=Tehillim 8A/8C/8E=combos). See RESPONSE-FIELDS.md.")
     ap.add_argument("--version", choices=["v6", "v5"], default="v6",
                     help="v6 (default) appends 'V6' to the hash; v5 appends nothing (static-derived, "
                          "NOT yet live-tested; v5 editions are 80-86, no Tehillim).")

@@ -23,7 +23,7 @@ the owner's own serials offline.
 **Status:** IN PROGRESS. Sections are filled as each step is executed and verified; every claim is
 backed by captured evidence (logs, screenshots, hashes) stored alongside.
 
-See `docs/FEASIBILITY.md` (formats/scope) and `docs/ACTIVATION.md` (static determination + OSINT) for
+See `../../docs/FEASIBILITY.md` (formats/scope) and `ACTIVATION.md` (static determination + OSINT) for
 the analysis this builds on.
 
 ---
@@ -60,7 +60,7 @@ the local responder is built do we enter the owner's real serial (and only again
 
 **Test data & provenance.** The owner's disc serial is **`a101-34f6-2d52`** (used as the valid-serial
 test input; it is an input to the activation algorithm). Provenance: the boxed "Trope Trainer Standard
-– User Instructions" slip, `docs/evidence/ownership-slip.jpg`, which shows this serial and the
+– User Instructions" slip, `../evidence/ownership-slip.jpg`, which shows this serial and the
 original activation process ("email Kinnor your Serial Number to ACTIVATE … You'll receive an
 activation code", `sales@kinnor.com`). The same serial is in the owner's public Internet Archive
 upload. Recording it here is authorized by the owner; this is reactivation of a legitimately-owned
@@ -70,7 +70,7 @@ copy, not redistribution. The slip does **not** disclose the activation-code for
 
 - Installer `TropeTrainerWinSetup.422.exe` (owner's CD) runs under Wine 9.0 (win32 prefix) with no
   winetricks. Wizard: Read Me → Welcome → License (accept; license explicitly permits install on up to
-  two of the owner's computers) → Install → Finish. Evidence: `docs/evidence/install-complete.png`.
+  two of the owner's computers) → Install → Finish. Evidence: `../evidence/install-complete.png`.
 - Installs to `C:\Program Files\Kinnor Software\TropeTrainer6\` (build 6.0.422), content to
   `C:\ProgramData\Kinnor Software\…` (incl. the plaintext `Encodings\*.xml`), registry key
   `HKLM\Software\Kinnor Software\TropeTrainer6\6.0.422` (empty values).
@@ -94,8 +94,8 @@ copy, not redistribution. The slip does **not** disclose the activation-code for
 
 ## 4. Activation UI & structure  ✅ (protocol capture: in progress)
 
-Two activation paths (evidence: `docs/evidence/activation-quickactivate.png`,
-`docs/evidence/activation-offline-form.png`):
+Two activation paths (evidence: `../evidence/activation-quickactivate.png`,
+`../evidence/activation-offline-form.png`):
 
 **A. Quick activation (online)** — `frmQuickActivate`: "Enter your seven digit Key Code" + **Activate**.
 Labeled *"requires your computer to be connected to the internet"*. **Captured** against the local
@@ -239,7 +239,7 @@ via §5b).
 
 ## 6. Reactivating the owner's serial (fresh KinnorP)  ✅ SOLVED
 
-**Cracked (see `docs/KEYGEN.md` for the clean writeup).** Collaborative RE (this session's dynamic
+**Cracked (see `KEYGEN.md` for the clean writeup).** Collaborative RE (this session's dynamic
 Wine/gdb capture + `codex-tropetrainer-revival`'s static Ghidra trace). The activation code is a plain
 client-side MD5:
 ```
@@ -263,9 +263,9 @@ verifier `FUN_01a56204` → generator `FUN_01a576e7` → digest `FUN_01a509ad` �
 
 ## 7. Reproducible procedure (summary for an owner)  ✅
 
-1. Compute the code: `python3 tools/ttkeygen.py --serial <your-serial> --name "<name>"` (prefix `84`
+1. Compute the code: `python3 activation-and-crypto/drm/ttkeygen.py --serial <your-serial> --name "<name>"` (prefix `84`
    for Standard). For the owner's disc: `a101-34f6-2d52` + "Zeta Namerson" → `84-A7A0-1E89-7C`.
-2. Point `www.kinnor.com` → `127.0.0.1` and run `sudo python3 tools/activation-server.py
+2. Point `www.kinnor.com` → `127.0.0.1` and run `sudo python3 activation-and-crypto/drm/activation-server.py
    --serial <serial> --name "<name>"` (serves the `X-Activate` page on :80).
 3. In TropeTrainer, use online activation with any 7-digit key code → Activate. Done; it stays
    activated across restarts (verified offline each launch).

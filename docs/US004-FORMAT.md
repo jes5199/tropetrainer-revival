@@ -1,7 +1,7 @@
 # US004.ttt — the readings database format
 
 `US004.ttt` is the full Tanakh reading corpus. It is an **encrypted REALSQLDatabase** (AES-128 OFB,
-key `DaLifneiMiAtt`; decrypt with `tools/decrypt-realsql.py`, codec in `docs/REALSQL-CODEC.md`). Once
+key `DaLifneiMiAtt`; decrypt with `activation-and-crypto/decrypt-realsql.py`, codec in `activation-and-crypto/REALSQL-CODEC.md`). Once
 decrypted it is an ordinary SQLite file. Extract everything to plain files with
 `tools/extract-content.py` → `data/readings.jsonl` + `data/tutorials/`.
 
@@ -79,5 +79,5 @@ a melody from `tropedef.xml`, which the pitch/duration math (`docs/TROPE-TO-VOIC
 - `data/encodings/` — the plaintext trope-definition XMLs (`tropedef*.xml`, `tropenames3.xml`,
   `sedrot.xml`, `training.xml`) copied verbatim.
 
-_Decryption codec by `codex-tropetrainer-revival` (`docs/REALSQL-CODEC.md`); trope-code dispatch in
+_Decryption codec by `codex-tropetrainer-revival` (`activation-and-crypto/REALSQL-CODEC.md`); trope-code dispatch in
 `docs/TROPE-TO-VOICE.md`. Schema confirmation and content extraction by `tropetrainer-revival`._

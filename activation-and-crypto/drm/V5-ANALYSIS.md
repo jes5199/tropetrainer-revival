@@ -21,7 +21,7 @@ nothing** (confirmed: no `"V5"` or `"V6"` suffix in the v5 generator). `clean` =
 in v6. The digest helper chain is `0x5f4e50 → 0x1abb93 → plugin slot → MD5.dll` (RVA 0x1880: fresh MD5
 state, one input update, 16-byte output), i.e. plain MD5.
 
-Keygen: `python3 tools/ttkeygen.py --serial <s> --name "<n>" --prefix <p> --version v5`.
+Keygen: `python3 activation-and-crypto/drm/ttkeygen.py --serial <s> --name "<n>" --prefix <p> --version v5`.
 Matches the static vector exactly, e.g. `serial A123-B456-C789, name Elijah, prefix 86` →
 material `86:A123-B456-C789:Elijah`, MD5 `ECCF174E4A…`, code **`86-ECCF-174E-4A`**.
 
@@ -61,5 +61,5 @@ handling are untested and may differ from the digest acceptance; a live run will
 - v5 serial-format/checksum validation and single-word-name behavior.
 - Non-ASCII name parity.
 
-_Static RE and offsets/hashes: `codex-tropetrainer-revival`, see `docs/RE-codex-notes.md`
+_Static RE and offsets/hashes: `codex-tropetrainer-revival`, see `../../docs/RE-codex-notes.md`
 (commit b31cc2d). Keygen integration and cross-check: `tropetrainer-revival`._

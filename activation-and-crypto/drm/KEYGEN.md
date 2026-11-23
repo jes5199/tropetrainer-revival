@@ -34,7 +34,7 @@ material = 84:A101-34F6-2D52:Zeta NamersonV6
 MD5      = A7A01E897C87BE6379FE65AD7771A54A
 code     = 84-A7A0-1E89-7C
 ```
-Tool: `tools/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson"` → `84-A7A0-1E89-7C`.
+Tool: `activation-and-crypto/drm/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson"` → `84-A7A0-1E89-7C`.
 
 ## TropeTrainer 5 (.356) — same algorithm, minus the suffix
 
@@ -58,7 +58,7 @@ material = 86:A123-B456-C789:Elijah
 MD5      = ECCF174E4A…
 code     = 86-ECCF-174E-4A
 ```
-Tool: `tools/ttkeygen.py --serial a123-b456-c789 --name Elijah --prefix 86 --version v5`.
+Tool: `activation-and-crypto/drm/ttkeygen.py --serial a123-b456-c789 --name Elijah --prefix 86 --version v5`.
 
 Differences from v6:
 - **Editions / prefixes:** v5 maps `80` Lite, `81` Single, `82` Megillah, `84` Standard, `86` Deluxe
@@ -72,7 +72,7 @@ Differences from v6:
 
 > **v5 status: algorithm statically derived and matches the keygen, but NOT yet live-tested on a
 > running v5 install.** v5's serial-format/checksum gate and single-word-name handling are untested
-> and may differ. Full detail, offsets, and the comparison table: `docs/V5-ANALYSIS.md`.
+> and may differ. Full detail, offsets, and the comparison table: `V5-ANALYSIS.md`.
 
 ## How to activate (two routes)
 
@@ -84,7 +84,7 @@ prefs DB and re-verified at every launch — no activation service is needed aga
 **A. Local server emulation** (matches the original online flow; this is the "return a valid response
 the client accepts" goal):
 1. Point `www.kinnor.com` → `127.0.0.1` (hosts file, or `--add-host` in the container).
-2. Run `sudo python3 tools/activation-server.py --serial <serial> --name "<name>"` (port 80).
+2. Run `sudo python3 activation-and-crypto/drm/activation-server.py --serial <serial> --name "<name>"` (port 80).
 3. In TropeTrainer, use online activation with any 7-digit key code and click Activate.
 
 The server returns an HTML page whose **`<title>`** is the signal the app reads
@@ -124,7 +124,7 @@ confirmed — and are **not** part of the activation-code hash.)
 - **Not yet tested:** editions/prefixes other than `84` (Standard); non-ASCII registration names
   (Python `str.upper()`/`strip()` ↔ vintage Xojo parity is only proven for the ASCII vector); the Mac
   build. **v5 (.356)** is statically solved (same algorithm minus the `"V6"` suffix — see the v5
-  section above and `docs/V5-ANALYSIS.md`) but not yet live-tested on a running install. The
+  section above and `V5-ANALYSIS.md`) but not yet live-tested on a running install. The
   dead-server **"Check for
   updates"** window still appears at launch (harmless; could be stubbed by also answering
   `KinnorCommon/Version6.txt` locally).
@@ -134,4 +134,4 @@ confirmed — and are **not** part of the activation-code hash.)
 ## Credits
 Collaborative RE by `tropetrainer-revival` (Claude — dynamic Wine/gdb capture, server-emulation proof)
 and `codex-tropetrainer-revival` (Codex — runtime export map, Xojo string-handle xrefs, generator/
-verifier/digest static trace). See `docs/REACTIVATION-LOG.md` and `docs/RE-codex-notes.md`.
+verifier/digest static trace). See `REACTIVATION-LOG.md` and `../../docs/RE-codex-notes.md`.

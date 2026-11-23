@@ -28,15 +28,15 @@ The app is gated by an activation code bound to `serial + name + edition`. The c
 app reads an `X-Activate:` payload from a web page `<title>`) or via the offline form. We reproduce the
 keygen, emulate the dead server, and can activate any edition. v5 uses the same MD5 **minus** the `"V6"`
 suffix and is offline-only.
-→ `docs/KEYGEN.md`, `docs/ACTIVATION.md`, `docs/RESPONSE-FIELDS.md` (the 8-field payload + editions),
-`docs/REACTIVATION-LOG.md`, `docs/V5-ANALYSIS.md`.
+→ `activation-and-crypto/drm/` — `KEYGEN.md`, `ACTIVATION.md`, `RESPONSE-FIELDS.md` (the 8-field
+payload + editions), `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`, and the unified `ACTIVATION-SCHEME.md`.
 
 ### 2. The encrypted data
 All content databases (`US004.ttt` readings, Deluxe `TfTr.db` prayers, `KinnorP` prefs) are
 **encrypted REALSQLDatabase** files: AES-128 **OFB**, key = `(passphrase*16)[:16]` with no KDF, IV =
 little-endian page number + 12 zero bytes, 1024-byte pages, page-1 header bytes `[16:24]` left
 plaintext. The hard-coded passphrase is `DaLifneiMiAtt`. Decrypt any of them to plain SQLite.
-→ `docs/REALSQL-CODEC.md`, `tools/decrypt-realsql.py`.
+→ `activation-and-crypto/REALSQL-CODEC.md`, `activation-and-crypto/decrypt-realsql.py`.
 
 ### 3. The readings format
 `US004.ttt` holds **12,175 verses** across 31 books (full Tanakh incl. Psalms + Megillot). Each row is
@@ -47,6 +47,7 @@ letters/symbols, punctuation for vowels/marks, and **two-digit trope codes** emb
 that carries the same lyric notation *plus* the decoded note-event stream (`<Elem Dur Pitch Lyr_Idx
 Syl_Start Syl_End …>`) — a parallel corpus for the trope→voice algorithm.
 → `docs/US004-FORMAT.md`, `docs/TEFILLAH-FORMAT.md`, `docs/CONTENT-INVENTORY.md`, extracted to `data/`.
+(Databases are decrypted with the codec in `activation-and-crypto/`.)
 
 ### 4. Trope → voice (the chant)
 Each trope code selects a melody from the plaintext `tropedef.xml` (67 styles/traditions: note(s),
@@ -73,12 +74,15 @@ finalized.)
 ---
 
 ## Tools
+Activation/DRM and the encryption codec live together under **`activation-and-crypto/`** (see its own
+README for the legitimacy frame); content/format tools live under `tools/`.
+
 | tool | purpose |
 |---|---|
-| `tools/ttkeygen.py` | generate an activation code for a serial/name/edition (`--version v6`/`v5`) |
-| `tools/activation-server.py` | local stand-in for the dead `activatewe6.cgi` (one serial) |
-| `tools/universal-server.py` | activate any request to the max edition; also answers/repurposes the update check |
-| `tools/decrypt-realsql.py` | decrypt US004.ttt / TfTr.db / KinnorP → plain SQLite |
+| `activation-and-crypto/drm/ttkeygen.py` | generate an activation code for a serial/name/edition (`--version v6`/`v5`) |
+| `activation-and-crypto/drm/activation-server.py` | local stand-in for the dead `activatewe6.cgi` (one serial) |
+| `activation-and-crypto/drm/universal-server.py` | activate any request to the max edition; also answers/repurposes the update check |
+| `activation-and-crypto/decrypt-realsql.py` | decrypt US004.ttt / TfTr.db / KinnorP → plain SQLite |
 | `tools/extract-content.py` | dump readings + tutorials to `data/` from US004.ttt |
 | `tools/extract-tefillah.py` | dump Deluxe prayers + services to `data/` from TfTr.db |
 | `tools/inventory-trope-xml.py` | inventory the trope-definition XML attributes |
@@ -93,18 +97,21 @@ finalized.)
 ## Status
 Done: activation/keygen (v6 + v5), server emulation, edition analysis, DB decryption, full readings
 extraction + formats, **Deluxe prayer/service extraction** (1,940 prayers), trope colors, update/news,
-and the voice pipeline characterized. Evidence in `docs/evidence/`.
+and the voice pipeline characterized. Evidence in `docs/evidence/` (content/voice) and
+`activation-and-crypto/evidence/` (activation/cipher).
 In progress / next: finalize the trope→voice algorithm (units, assimilation, phoneme grammar) — now
 aided by the Deluxe `<Song>` note-event corpus; decode the Hebrew-ASCII notation grammar into
 word/syllable/trope fields (aligning US004 text against the Deluxe `<Elem>` syllable stream); then the
 webapp reimplementation (render chant audio from the trope data out of band).
 
 ## Docs index
-- Activation: `KEYGEN.md`, `ACTIVATION.md`, `RESPONSE-FIELDS.md`, `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`
-- Data & formats: `CONTENT-INVENTORY.md`, `REALSQL-CODEC.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`
-- Voice/algorithm: `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
-- UI & services: `TROPE-COLORS.md`, `UPDATES.md`
-- Reverse-engineering notes & history: `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`
+- Activation / DRM (`activation-and-crypto/drm/`): `ACTIVATION-SCHEME.md` (unified v5+v6), `KEYGEN.md`,
+  `ACTIVATION.md`, `RESPONSE-FIELDS.md`, `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`
+- Encryption codec (`activation-and-crypto/`): `REALSQL-CODEC.md`
+- Data & formats (`docs/`): `CONTENT-INVENTORY.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`
+- Voice/algorithm (`docs/`): `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
+- UI & services (`docs/`): `TROPE-COLORS.md`, `UPDATES.md`
+- Reverse-engineering notes & history (`docs/`): `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`
 
 _Collaboration: dynamic activation/runtime work, content extraction and these overviews by
 `tropetrainer-revival`; static reverse engineering (codec, trope→voice chain, field semantics) by

@@ -30,7 +30,7 @@ screen. Verified live — see `docs/evidence/update-news-displayed.png` (our mes
 
 ## Doing it with the universal server
 
-`tools/universal-server.py --version-check` answers both files.
+`activation-and-crypto/drm/universal-server.py --version-check` answers both files.
 - **Quiet (default)** — `--report-version "6,0,428,"` → client sees itself up to date, no prompt, no
   error. (This is the "return nothing" option.)
 - **Show our news** — `--report-version "6,0,999,http://www.kinnor.com/disabled-update"` plus

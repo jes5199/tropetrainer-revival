@@ -52,8 +52,8 @@ also needs a syllable/phoneme allocation rule before it can be synthesized.
 EncryptionKey `DaLifneiMiAtt`. The filename setter call is `01ba7a69`;
 key construction and setter are `01ba7b1c..01ba7b71`.
 The codec has now been reconstructed and US004 decrypted successfully, with
-SQLite integrity_check returning ok. See [REALSQL-CODEC.md](REALSQL-CODEC.md)
-and [the actual sqlite_master result](evidence/US004-schema.json).
+SQLite integrity_check returning ok. See [REALSQL-CODEC.md](../activation-and-crypto/REALSQL-CODEC.md)
+and [the actual sqlite_master result](../activation-and-crypto/evidence/US004-schema.json).
 
 The executable contains competing CREATE TABLE definitions. One `Readings`
 definition includes `Reading_WordDescs`, `Reading_WordTropes`,
