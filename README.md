@@ -69,6 +69,7 @@ separate, under `activation-and-crypto/` (see that directory's README).
 | `tools/extract-content.py` | dump readings + tutorials to `data/` from US004.ttt |
 | `tools/extract-tefillah.py` | dump Deluxe prayers + services to `data/` from TfTr.db |
 | `tools/inventory-trope-xml.py` | inventory the trope-definition XML attributes |
+| `tools/align-lyrics-notes.py` | align Deluxe prayer lyrics ↔ decoded note events (notation-grammar study) |
 
 ## Extracted content (`data/`)
 - `data/readings.jsonl` — 12,175 verses (text + trope codes + English)
@@ -87,7 +88,7 @@ word/syllable/trope fields (aligning US004 text against the Deluxe `<Elem>` syll
 webapp reimplementation (render chant audio from the trope data out of band).
 
 ## Docs index
-- Data & formats (`docs/`): `CONTENT-INVENTORY.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`
+- Data & formats (`docs/`): `CONTENT-INVENTORY.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`, `NOTATION-GRAMMAR.md`
 - Voice / algorithm (`docs/`): `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
 - UI & services (`docs/`): `TROPE-COLORS.md`, `UPDATES.md`
 - Reverse-engineering notes & history (`docs/`): `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`
