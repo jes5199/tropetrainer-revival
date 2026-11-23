@@ -31,6 +31,7 @@ import xml.etree.ElementTree as ET
 
 CONS = set(")BGDHWZX+YKLMNS(PCQR$&#T")
 VOWELS = set('AFEIOU"')
+CHATEF_VOWELS = set("AFE")   # :A :F :E only, per the app's IsVowel
 SEP = set(" /-]?,^=*@!;_")
 DIGIT = re.compile(r"\d")
 
@@ -60,7 +61,9 @@ def parse_units(word):
                 j += 1
             mark = "none"
             if j < n and word[j] == ":":
-                if j + 1 < n and word[j + 1] in VOWELS:
+                # chatef (reduced) vowels are only :A :F :E (per the app's
+                # IsVowel token set) — NOT colon+any-vowel.
+                if j + 1 < n and word[j + 1] in CHATEF_VOWELS:
                     mark = "chatef"; j += 2
                 else:
                     mark = "shewa"; j += 1
@@ -95,19 +98,24 @@ def mark_nuclei(units):
 
 
 def syllabify(word):
-    """Return a list of syllable strings (raw onset+nucleus+coda) for one word."""
+    """Return a list of syllable strings (raw onset+nucleus+coda) for one word.
+
+    Grouping: a nucleus-bearing unit (its consonant is the onset, its mark the
+    nucleus) starts a new syllable; a vowelless unit (silent shewa or bare
+    consonant) is a CODA and attaches to the current syllable. (Codex caught an
+    earlier version that attached codas forward to the next syllable, giving
+    e.g. MAL:K.FH -> MA|L:K.FH instead of the correct MAL:|K.FH = mal-ka.)"""
     units = mark_nuclei(parse_units(word))
     sylls, cur = [], []
     for u in units:
-        cur.append(u)
         if u.nucleus:
-            sylls.append(cur)
-            cur = []
-    if cur:  # dangling coda consonants -> attach to previous syllable
-        if sylls:
-            sylls[-1].extend(cur)
+            if cur:
+                sylls.append(cur)
+            cur = [u]
         else:
-            sylls.append(cur)
+            cur.append(u)        # coda of the current syllable
+    if cur:
+        sylls.append(cur)
     return ["".join(u.raw for u in s) for s in sylls]
 
 
