@@ -255,3 +255,88 @@ Do not describe this assignment as saving the raw code. `Interval` uses a
 derived value from `01a50fbe(serial)` at `021e8aec..021e8afd`; its full semantics
 are not established here. Empty optional response fields skip updates, so
 tests of feature removal require attention to pre-existing preferences.
+
+## TropeTrainer 5.0.356 — independent static investigation
+
+Source: [archived v5 CD](https://archive.org/details/tropetrainer-5.0.356-cdrom),
+`tropetrainer-5.0-r356.iso` (59,748,352 bytes).
+ISO SHA-256: `b3a9d08423f708a69a43c60cf646a7decf125b7dcb15f4962151bc756add4595`.
+Extracted `DefaultComponent/TropeTrainer5.exe` SHA-256:
+`a5d5710c54631304e8580772296af157bfa97cb1661e7ceb24975c72e6af0d7c`.
+InstallShield cabinets were extracted with unshield 1.5.1 without running the
+installer. Scratch files and annotated listings are in `/tmp/trope-v5/`.
+
+**Address convention:** all v5 application offsets below are relative to the
+overlay code, which begins at EXE file offset `0x26d00a` and has length
+`0xe13cdc`. They are not process virtual addresses. The preceding marker is
+`112358`; the string block begins at file offset `0x1080cea`.
+On disk, string handles are relative to that block, and literal text begins
+at handle+21. Imported-call operands form relocation linked lists; treating
+their raw bytes as final relative displacements gives bogus call targets.
+The named import records allow those chains to be annotated statically.
+
+### Generator and digest
+
+Verifier `0x5fa627` is called by the activation form at `0x84a810`. It calls
+generator `0x5fb813` at `0x5faeae` and `0x5faf4f` (a second name variant).
+The generator's material is:
+
+`UCase(clean(prefix)) + ":" + UCase(clean(serial)) + ":" + clean(name)`
+
+**There is no suffix: neither `V5` nor `V6`.** The final name concatenation is
+at `0x5fba64`, followed by digest helper `0x5f4e50(material, 10)` at `0x5fbb87`.
+`clean`, at `0x3abccb`, calls Trim then removes CR/LF; uppercase wrapper
+`0x23bd1c` resolves to `StringUCase`. Digest helper hex-encodes the bytes,
+left-truncates to ten characters, and uppercases. The generator formats the
+prefix plus digest groups 4-4-2 (Mid requests at positions 1, 5, 9, each length
+4; the final request reaches the end of the ten-character string).
+
+The digest call chain is `0x5f4e50 -> 0x1abb93 -> 0xe04254`, then plugin-table
+slot `+0x148`. Registration at `0xe09bf6..0xe09c09` resolves that slot from
+`MD5(data As String) As String`. The extracted `NewComponent2/MD5.dll` registers
+that signature with its function at RVA `0x1880` (static VA `0x10001880`).
+This function initializes all four standard MD5 state words, updates once
+with the input string, finalizes, and constructs a 16-byte result. It is plain
+MD5, with no key argument. The DLL exports only `REALPluginMain`; `0x1880` is
+the registered implementation, not a named PE export.
+
+### Editions
+
+The activation handler converts the successful verifier result to an integer
+at `0x84b9f8`. These are **decimal** edition values, not hex literals:
+
+| Prefix/result | TTProduct | Comparison offset |
+| --- | --- | --- |
+| 80 | Lite | 0x84d501 (immediate 0x50) |
+| 81 | Single | 0x84d647 (immediate 0x51) |
+| 82 | Megillah | 0x84d78d (immediate 0x52) |
+| 84 | Standard | 0x84d8d3 (immediate 0x54) |
+| 86 | Deluxe | 0x84da19 (immediate 0x56) |
+
+This chain does not contain the v6 Tehillim edition cases. Earlier branches
+also handle TefillahTrainer values; the table above is specifically the
+TropeTrainer edition chain, not an exhaustive catalog of every accepted code.
+
+### Delivery and local-server implications
+
+The CD's `NewComponent1/Activating-TT5.html` describes requesting a code by
+email, then entering full registered name, serial, and code in the application.
+It documents a two-week grace period. The EXE agrees: it contains the activation
+form controls and a `mailto:activation@kinnor.com` request template at file
+offset `0x10efabb`. The form directly calls the verifier identified above.
+Its persisted activation keys include `Activation0` and `Activation1`, rather
+than v6's `ActivationV6`.
+
+No `X-Activate:` literal or `activatewe` endpoint was found in this build.
+There is no identified eight-field response layout for v5. The Browser Plugin
+and generic TitleChanged runtime support alone do not establish an activation
+response handler. The supported recovery route indicated by the evidence is
+manual code entry. A v6-style local activation server has no identified request
+to intercept here; emulating an email/code delivery interface would be separate
+from the application's activation transport.
+
+Scope: these are static findings for this exact Windows executable. No v5 live
+activation or restart test has been performed in this investigation. Non-ASCII
+encoding parity, unusual prefixes, and the alternate-name verifier path remain
+unverified. The existing v6 tools should not be described as v5-compatible
+without adding version handling and validating against a running v5 client.
