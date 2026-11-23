@@ -584,3 +584,85 @@ Remaining work: map HebChar fields, reconstruct the contextual predicates in
 these branches, and validate ordered syllable boundaries against the prayer
 Elem records. Aggregate nucleus counts, including absence of overcounts,
 cannot establish each individual nucleus or rule out compensating errors.
+
+### 10.1 Comparing the heuristic tokenizer with the executable
+
+Review target: `tools/tokenize-notation.py` from `cc3c47a`. The findings below
+distinguish a Python behavior from a recovered executable predicate. They do
+not yet constitute a replacement syllabifier.
+
+**Grouping defect in the Python implementation:** running
+`python3 tools/tokenize-notation.py 'MAL:K.FH'` returns `MA | L:K.FH`. Its own
+heuristic marks `L:` silent, but `syllabify` queues every intervening
+non-nucleus unit into the next syllable. Only the final dangling units attach
+backward. Thus its stated coda policy is not implemented for internal codas.
+The executable's output for this particular fixture has not been captured.
+
+**Character state is richer than the Unit model.** HebChar property metadata
+starting at `01eb1cf1` supplies these offsets relative to the object pointer:
+
+| Property | Signed byte offset |
+| --- | ---: |
+| Cons / Vowel | -4 / -8 |
+| HasDagesh / HasMeteg / HasMaqaf | -9 / -10 / -11 |
+| Trope / Cmd | -24 / -28 |
+| StartOfSyllable / EndOfSyllable | -29 / -30 |
+| PrimaryStress / SecondaryStress | -33 / -34 |
+| StartOfWord | -35 |
+| PreConsSound / PostConsSound | -40 / -44 |
+| Transliteration / VowelSound | -48 / -60 |
+| SpecialVowel / EndOfWord | -61 / -62 |
+
+The string properties hold Xojo string handles; boolean properties are bytes.
+The gap before VowelSound is real: do not infer offsets by packing this table.
+These fields permit direct comparison of boundary positions before and after
+Syllabicate. They also show what information a raw vowel-category model loses.
+
+**One recovered shewa boundary branch:** on reaching `01ea479f`, the code
+evaluates the following condition. `C` is the HebChars array, `i` is local
+`[ebp-0x20]`, `limit` is the second non-self argument (`[ebp-0x18]`), and
+`state7a` is the boolean local `[ebp-0x7a]`.
+
+```text
+!state7a
+AND C[i].VowelSound == ""
+AND C[i].Vowel == ":"
+AND NOT (C[i+1].Cons == ")"
+         AND (i == limit-1 OR C[i+1].HasMaqaf))
+AND NOT (C[i].Vowel == ":" AND C[i+1].Vowel == ":"
+         AND i == limit-1)
+```
+
+If true, `01ea4fe6` writes `C[i].EndOfSyllable = TRUE`, clears local
+`state22`, and jumps to `01ea74ba`. The first tests are at `01ea479f`,
+`01ea4890`, and `01ea49b9`; the next-aleph comparison is at `01ea4af0`;
+next-HasMaqaf is read at `01ea4be0`; paired-shewa comparisons occur at
+`01ea4d58` and `01ea4e5f`. `state7a` starts true (`01e9e492`) and is updated
+to `!state22` at `01ea7890`–`01ea78a0`. Earlier branches can bypass this
+block. Consequently this is a local **boundary** rule, not the complete
+vocal/silent-shewa classifier. The latter must also reproduce the upstream
+VowelSound decision in GetPhonemes and its callees.
+
+This branch differs structurally from the heuristic: it uses the computed
+sound, carried state, next aleph, maqaf, paired shewas, and a position argument.
+Those dependencies must be retained before claiming byte-exact parity.
+
+**Vav and holem:** the comparisons at `01ea0352`–`01ea058d` compute
+`C[i].Cons == "W" AND C[i-1].Vowel == "O" AND C[i].Vowel == ""`,
+setting local `[ebp-0x46]` accordingly at `01ea0693`/`01ea069d`, subject to
+the enclosing control flow. This recognizes an unpointed vav after an
+explicit holem; it does not establish a rule that any bare vav supplies a
+missing nucleus. IsNameOfHashem contains literal H/W/H/Y tests, so the
+`Y:HWFH` example must also be checked against that special-name path.
+
+**Nuclei:** IsVowel's lexical set (§10) includes only `:A`, `:F`, `:E` as
+explicit reduced-vowel tokens, whereas the Python parser labels colon plus
+any of its seven vowels chatef. That is a classification discrepancy to
+check at ScanHebChars, not yet proof of different output on valid corpus
+inputs. Shureq and reduced-vowel *boundary behavior* still require a full
+trace; absence of aggregate overcounts cannot prove those individual rules.
+
+Follow-up remains: recover VowelSound assignment, all boundary-branch
+priorities and state transitions, and validate individual character boundary
+flags on fixtures. No heuristic replacement is justified by this partial
+branch reconstruction alone.
