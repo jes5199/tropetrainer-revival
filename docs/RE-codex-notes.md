@@ -340,3 +340,23 @@ activation or restart test has been performed in this investigation. Non-ASCII
 encoding parity, unusual prefixes, and the alternate-name verifier path remain
 unverified. The existing v6 tools should not be described as v5-compatible
 without adding version handling and validating against a running v5 client.
+
+### Elijah — v5 synthetic test vector
+
+Requested name: `Elijah`. This example assumes v5 Deluxe (prefix `86`) and
+uses a synthetic serial, since no serial was specified for this example.
+
+| Input/result | Value |
+| --- | --- |
+| Name | `Elijah` |
+| Serial (synthetic) | `A123-B456-C789` |
+| Edition prefix | `86` (Deluxe) |
+| MD5 material (ASCII, no newline) | `86:A123-B456-C789:Elijah` |
+| Full MD5 hex | `ECCF174E4A5F47E881128CE68AB85948` |
+| Derived activation code | `86-ECCF-174E-4A` |
+
+Calculated with Python's `hashlib.md5` using the statically reconstructed v5
+formula. This is a reproducible test vector, not a live-verified activation.
+The application's separate serial validation and acceptance of a one-word name
+have not been established; its instructions request a first and last name.
+This example does not establish PRO or unlimited-export entitlements.
