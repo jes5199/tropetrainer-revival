@@ -170,9 +170,37 @@ stays disabled even with a two-word name + a valid-format serial + a 16-char cod
 ungated condition is the **activation-code format** (length/grouping), which isn't yet known (we have
 no example of a real v6 offline code). Next options in §8.
 
+### 5b. Overlay anchoring — BREAKTHROUGH (how to read the activation code)
+
+Static string-xref fails (Xojo strings are pool-indexed), so the way into the overlay is a **dynamic
+anchor**: set a hardware read-watchpoint on a string-pool literal that is read *only* by the target
+code (not by UI rendering), trigger the action, and read the overlay return address off the stack.
+
+Worked example (online activate):
+- The request template `cmd=act&compname=` has a single pool copy at **`0x2469dc2`** (stable across
+  runs). `rwatch *(char*)0x2469dc2`, then click Activate → one hit; the stack carried exactly one
+  overlay-code address, **`0x21dc72c`**.
+- That is the return site inside the **activation/URL-builder method** at overlay entry **`0x21d5091`**.
+  Disassembled, it: reads the request params via vtable getters (`call [ecx+0x170 … +0x18c]`),
+  converts each (overlay helper `0x16808cc`), then concatenates (framework `0x75db0260`/`0x75db0220`)
+  the literals — `?…` `0x2469da8`, `&uid=` `0x2469dd4`, `&singleid=` `0x2469df4`, `&singlehaftid=`
+  `0x2469e18`, `&value=` `0x2469e40` — with the param variables, and loads the URL via the HTMLViewer
+  (`call [ecx+0xac]`). Temp strings are freed with `0x75cb5a80`/`0x75cb5a30`.
+- Memory layout (stable across runs): overlay **code** ≈ `0x015e0000–0x023b1000`; overlay **string
+  pool** ≈ `0x023c0000–0x02481000`. Instrumentation: dump with `/proc/<pid>/mem` as root, disassemble
+  with capstone.
+
+**Remaining to finish the keygen:** follow this method's param-getters to the one that returns
+`value` (the 16-byte digest) to read the exact computation + embedded secret; then anchor the same way
+on the **verifier `G`** (rwatch the activation-code / serial buffer during a verify). The raw-capstone
+trace through Xojo's getter/string-object indirection is slow; **recommend loading the overlay dump
+into Ghidra** (decompiler) for the final extraction now that the entry points and anchoring method are
+known.
+
 ### 5a. Generalization across serials/versions
 Deliverable remains a local tool `(serial, name, ID) -> activation code`, reproducible for any of the
-owner's serials. Not yet reached — pending recovery of `G`.
+owner's serials. Not yet reached — pending recovery of the `value`/`G` computation (now well-scoped
+via §5b).
 
 ## 6. Reactivating the owner's serial (fresh KinnorP)
 <!-- TODO: performing a genuine activation of the owner's serial, producing a NEW KinnorP (not a
