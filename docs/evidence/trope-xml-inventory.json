@@ -1,0 +1,2924 @@
+{
+  "tropedef.xml": {
+    "sha256": "1952c2dd15c5dd93625022f78e6094027fe87c7b8e3b8a47b0bd71bcf3262c0b",
+    "bytes": 1779506,
+    "tags": {
+      "TROPEDEFS": {
+        "count": 1,
+        "attributes": {}
+      },
+      "COMMENT": {
+        "count": 210,
+        "attributes": {}
+      },
+      "TROPEDEF": {
+        "count": 67,
+        "attributes": {
+          "NAME": {
+            "Ashkenazic - Common Melody": 2,
+            "Ashkenazic - J.Jacobson": 1,
+            "Ashkenazic - N.Schwartz": 2,
+            "Ashkenazic - Rosowsky (High Silluq)": 1,
+            "Ashkenazic - Rosowsky": 2,
+            "Ashkenazic - Rosenbaum/Lipton": 2,
+            "Ashkenazic - Propis": 2,
+            "Ashkenazic - Weisberg": 2,
+            "Ashkenazic - Schleifer": 1,
+            "Ashkenazic - Binder": 4,
+            "Ashkenazic - Wolff/Portnoy": 1,
+            "Ashkenazic - Binder/Mod 1": 1,
+            "Ashkenazic - Binder Mod 2": 1,
+            "Ashkenazic - Avery/Binder": 1,
+            "Ashkenazic - Avery/Binder High Sof Pasuk": 1,
+            "Ashkenazic - Avery/Binder - Mod 2": 1,
+            "Ashkenazic - Binder/Avery (Reform Standard)": 1,
+            "Ashkenazic - Binder/Avery Mod 2": 1,
+            "Ashkenazic - Binder/Avery Mod 3": 1,
+            "Ashkenazic - Binder Hi Holiday (Mod)": 1,
+            "Ashkenazic - Jacobson High Holiday": 1,
+            "Ashkenazic - Binder High Holiday": 1,
+            "Ashkenazic - Chabad": 2,
+            "Ashkenazic - Chabad High Holiday": 1,
+            "Ashkenazic - Spiro": 3,
+            "Ashkenazic - Spiro High Holiday": 1,
+            "Ashkenazic - N.Schwartz High Holy Days high key": 1,
+            "Ashkenazic - Grob": 2,
+            "Ashkenazic - Kreinces": 2,
+            "Ashkenazic - Eliot Vogel": 1,
+            "Ashkenazic - British": 2,
+            "Ashkenazic - Hungarian": 1,
+            "Ashkenazic - Hungarian - Mod 1": 1,
+            "Ashkenazic - Urstein": 1,
+            "Ashkenazic - Goldenberg": 2,
+            "Ashkenazic - Landau": 1,
+            "Ashkenazic - Zemel": 2,
+            "Ashkenazic - Spiro/Weber High Sof Pasuk": 1,
+            "Ashkenazic - Schubert": 2,
+            "Ashkenazic - King": 2,
+            "Sephardic - Yerushalmi": 1,
+            "Sephardic - Moroccan - Casablanca": 1,
+            "Sephardic - Moroccan - (Idelsohn)": 1,
+            "Sephardic - Syrian - Halab (Aleppo)": 2,
+            "Sephardic - Moroccan": 1,
+            "Sephardic - Moses Gaster(Spanish-Portuguese)": 2
+          },
+          "TYPE": {
+            "Torah": 32,
+            "Haftarah": 25,
+            "HaftarahBlessing": 2,
+            "TorahBlessing": 2,
+            "HiHoliday": 6
+          },
+          "ENCODING": {
+            "ASHKENAZ-COMMON NAMES": 10,
+            "ASHKENAZ-JACOBSON": 2,
+            "ASHKENAZ-SCHWARTZ": 3,
+            "ASHKENAZ-ACADEMIC NAMES": 2,
+            "ASHKENAZ-AVERY-BINDER": 10,
+            "ASHKENAZ-SPIRO": 6,
+            "ASHKENAZ-WEISBERG": 2,
+            "ASHKENAZ-BINDER": 20,
+            "ASHKENAZ-SPIRO-HAFTARAH": 2,
+            "ASHKENAZ": 2,
+            "YERUSHALMI": 1,
+            "SEPHARDIC": 5,
+            "SEPHARDIC_SPANISH_PORTUGUESE": 2
+          },
+          "PITCHBEND": {
+            "0": 49,
+            "-7": 7,
+            "8": 3,
+            "6": 1,
+            "2": 3,
+            "-5": 1,
+            "4": 2,
+            "5": 1
+          },
+          "AUDIOPITCHBEND": {
+            "1": 36,
+            "2": 18,
+            "5": 1
+          },
+          "KEY": {
+            "F MAJOR": 14,
+            "A MINOR": 5,
+            "C MAJOR": 28,
+            "D MINOR": 11,
+            "G MINOR": 4,
+            "C MINOR": 2,
+            "C": 1,
+            "B- MAJOR": 1,
+            "E- MAJOR": 1
+          },
+          "ASSIMILATE_PITCH": {
+            "False": 53,
+            "FALSE": 12
+          },
+          "ASSIMILATE_RHYTHM": {
+            "False": 7,
+            "True": 30,
+            "TRUE": 30
+          },
+          "DESCRIPTION": {
+            "A common style used in many Chabad and other synagogues.": 1,
+            "A common and traditional East European melody.": 1,
+            "Torah Trope of Dr. Joshua Jacobson as found in 'Chanting the Hebrew Bible', 2002, JPS pub.": 1,
+            "This melody for Torah Cantillation is based on the musical motifs of Rosowsky and Binder, with a few variations as taught by Hazzan Neil Schwartz (JTS '80). ": 1,
+            "A standard for Ashkenazim of Polish-Lithuanian origin. This version features the Silluq [Sof Pasuk] that Rosowsky taught to his students, not what is documented in his book. Also, the most complex with many detailed exceptions, principally with the 'Munach' trope. Many books on the topic of biblical chant make reference to Rosowsky's work.": 1,
+            "A standard for Ashkenazim of Polish-Lithuanian origin. This version features a Silluq [Sof Pasuk] as documented in his book. Also, the most complex with many detailed exceptions, principally with the 'Munach' trope. Many books on the topic of biblical chant make reference to Rosowsky's work.": 1,
+            "A traditional melody of East European origin.": 2,
+            "A standard for Ashkenazim of Polish-Lithuanian origin, as modified by Hazzan Jeremy Lipton.": 2,
+            "As taught by Hazzan David Propis.": 1,
+            "This melody is taught by Hazzan David Propis.": 1,
+            "A melody of traditional East European origin as taught by Roger Weisberg. Similar to Binder/Avery except Mercha Tipcha Sof-pasuk, Mercha Tipcha Munach Etnachta, Munach Legarmeh, Munach Revia, Kadma before Zakef Katon, Gershayim, Telisha Ketana, Telisha Gedola, Munach Zarka Munach Segol and Sof Haftarah.": 1,
+            "This melody is of very traditional East European origin as taught by Hazzan Roger Weisberg. It is similar to Binder with modified Munach L'garmei, Geresh, Kadma with Zakef Katon on one word, Zakef Gadol, Munach before Segol and End of Aliyah.": 1,
+            "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is standard for the Reform movement.": 2,
+            "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue.": 3,
+            "This melody is taught by Josee Wolff and Marshall Portnoy, and is a variant on the melody taught by Abraham Binder. It is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement.": 1,
+            "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. Modifications to Binder include Sof Pasuk, Zarka and melodies of sequential munachs.": 1,
+            "This melody Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement. Sof Pasuk ends on C.": 1,
+            "This melody is Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement, and is how Lawrence Avery taught it. Sof Pasuk ends on F.": 1,
+            "This melody Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. This version has a modified Zakef Katon (and modified munach when preceding Zakef Katon)": 1,
+            "A simplified version of the traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement.": 1,
+            "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a modified version of the popular Binder/Avery varient. Changes to Binder/Avery include Tipcha and Sof Pasuk in Sof Pasuk phrases, Munach and Etnachta in Etnachta phrases, Munach before Revii, Gershayim, Pazer": 1,
+            "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a modified version of the popular Binder/Avery varient. Same as Binder/Avery Mod 2 except Tipcha before Etnachta is the same as Tipcha before Sof Pasuk ": 1,
+            "A traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement, as taught by Portnoy and Wolff. The Sof Pasuk at the end of an aliyah has been changed.": 1,
+            "A traditional melody of East European origin, as taught by Dr. Joshua Jacobson in 'Cantillation of the Hebrew Bible' and at Hebrew College in Boston.": 1,
+            "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the former standard for the Reform movement.": 1,
+            "A traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement.": 1,
+            "Standard for Chabad Chasidim. As chanted by the Lubavitcher Rebbe.": 1,
+            "Standard for Chabad Chasidim. As chanted by Rabbi Mordechai Shusterman z''l.": 2,
+            "Somewhat simplified version of Rosowsky, which is the standard for Ashkenazim of Polish-Lithuanian origin.": 2,
+            "Somewhat simplified version of traditional Polish-Lithuanian melody. Simplified version of Rosowsky with fewer musical exceptions.": 1,
+            "Somewhat simplified version of traditional Polish-Lithuanian melody.": 2,
+            "Simplified based on years of teaching, this is based on traditional European melody.  Compilation ...": 1,
+            "A compilation of Eastern European melodies for High Holy Days Torah cantillation, edited from several printed sources by Hazzan Neil Schwartz.  The Zakeif Katon and Etnachta segments are notated in G minor and the Silluk segment is notated in F Major.": 1,
+            "Simplified based on years of teaching, this is based on traditional European melody.": 2,
+            "Simplified version of traditional East European melody.": 2,
+            "Haftarah trope - Har Zion, Penn Valley, PA.": 1,
+            "The standard for Ashkenazim in the United Kingdom (As arranged by H. Mayerowitsch and G. Prince).": 2,
+            "Torah chant of Hungarian origin.": 1,
+            "Torah chant of Hungarian origin with some modifications to Kadma and Etnachta.": 1,
+            "A version of traditional East European melody.": 1,
+            "A variation of a common and traditional Lithuanian melody, as taught by Hazzan D. Goldenberg.": 1,
+            "This melody a very traditional East European origin as taught by Hazzan D. Goldenberg.": 1,
+            "This is based on the Tropes as learned by Cantor David Landau as taught by Hazzan Henry Rosenblum based on the Trope of S. Rosowsky.": 2,
+            "A variant of Binder/Avery by Hazzan Zemel of a traditional melody of East European origin.         Modifications include Gershayim and its Munach, Pazer, Munach Zarka Munach Segol, and Sof Haftarah.": 1,
+            "This melody Hazzan Zemel's variant on the melody taught by Lawrence Avery, which is based in traditional East European origins. Sof-Aliyah, Shalshelet, Azla are modified.": 1,
+            "This melody is taught by Cantor Thom King.": 2,
+            "Traditional Moroccan melody as chanted in Casablanca. As taught by Yitzchak Revach z'l": 1,
+            "Traditional Moroccan melody. A style without added flourishes. (As recorded by A.Z. Idelsohn.)": 1,
+            "Traditional Syrian melody as chanted in Halab (Aleppo) as recorded by A.Z. Idelsohn.": 1,
+            "Traditional Syrian melody as chanted in Halab (Aleppo), as recorded by A.Z. Idelsohn.": 1,
+            "Traditional Moroccan melody as recorded by A.Z. Idelsohn.": 1,
+            "The standard melody for Spanish-Portuguese synagogues.": 1,
+            "The standard melody of Spanish-Portuguese synagogues.": 1
+          },
+          "ADJUST_HIGH_MILEIL_LAST_NOTE": {
+            "FALSE": 3,
+            "TRUE": 5
+          },
+          "xPITCHBEND": {
+            "-3": 1
+          },
+          "PREFER_FLATS": {
+            "FALSE": 3,
+            "TRUE": 1
+          },
+          "TRUNCATE_EXTRA_UPBEATS": {
+            "TRUE": 7
+          }
+        }
+      },
+      "LESSON_NOTES": {
+        "count": 63,
+        "attributes": {
+          "NAME": {
+            "LESSON_NOTES": 59
+          }
+        }
+      },
+      "NOTE": {
+        "count": 17042,
+        "attributes": {
+          "NAME": {
+            "AZLA_AND_GERESH": 63,
+            "DOUBLE_PASHTA_IN_TEVIR": 63,
+            "SEGOL_PHRASES": 45,
+            "ADVANCED_ZAKEF_KATON_MELODY": 2,
+            "MUNACH_IN_REVIA_PHRASES": 63,
+            "BASIC_ZAKEF_KATON_MELODY": 63,
+            "DOUBLE_PASHTA": 63,
+            "SEGOL_MELODY": 16,
+            "SOF_PASUK_MELODY": 59,
+            "TELISHA_GEDOLA": 3
+          },
+          "PITCH": {
+            "g": 3751,
+            "C": 2005,
+            "a": 3060,
+            "b-": 1052,
+            "d": 1209,
+            "f": 2496,
+            "e": 586,
+            "c": 506,
+            "b": 197,
+            "g#": 24,
+            "D": 792,
+            "E": 201,
+            "F": 104,
+            "G": 76,
+            "D-": 3,
+            "": 49,
+            "A": 11,
+            "C#": 15,
+            "f#": 50,
+            "2": 19,
+            "1": 8,
+            "7": 3,
+            "e-": 176,
+            "g-": 20,
+            "d-": 19,
+            "a-": 75,
+            "2-": 10,
+            "D#": 6,
+            "F#": 2,
+            "E-": 4,
+            "d#": 1,
+            "7-": 1,
+            "f-": 1,
+            "e/": 63,
+            "b/": 2,
+            "fx": 5
+          },
+          "DURATION": {
+            "8": 8706,
+            "6": 999,
+            "16": 227,
+            "12": 1356,
+            "10": 2645,
+            "20": 5,
+            "4": 1518,
+            "3": 248,
+            "11": 195,
+            "14": 46,
+            "5": 49,
+            "32": 31,
+            "": 49,
+            "2": 62,
+            "24": 2,
+            "18": 16,
+            "9": 333,
+            "7": 112,
+            "64": 3
+          },
+          "UPBEAT": {
+            "TRUE": 4720,
+            "FALSE": 1
+          },
+          "CONTINUE": {
+            "FALSE": 1,
+            "TRUE": 1
+          },
+          "EXTRA": {
+            "TRUE": 4
+          }
+        }
+      },
+      "MELODIES": {
+        "count": 22,
+        "attributes": {}
+      },
+      "MELODY": {
+        "count": 861,
+        "attributes": {
+          "LOC": {
+            "GEN1:5": 13,
+            "GEN1:8": 13,
+            "GEN1:13": 13,
+            "GEN1:19": 13,
+            "GEN1:23": 13,
+            "GEN1:31": 13,
+            "EXO14:29": 19,
+            "EXO14:31": 19,
+            "EXO15:1": 22,
+            "EXO15:2": 22,
+            "EXO15:6": 22,
+            "EXO15:11": 22,
+            "EXO15:13": 8,
+            "EXO15:16": 22,
+            "EXO15:17": 8,
+            "EXO15:18": 22,
+            "EXO15:19": 8,
+            "EXO15:21": 19,
+            "EXO15:3": 20,
+            "NUM33:45": 14,
+            "NUM33:46": 14,
+            "NUM33:44": 14,
+            "NUM33:43": 14,
+            "NUM33:42": 14,
+            "NUM33:41": 14,
+            "NUM33:36": 14,
+            "NUM33:35": 14,
+            "NUM33:34": 14,
+            "NUM33:33": 14,
+            "NUM33:32": 14,
+            "NUM33:31": 14,
+            "NUM33:30": 14,
+            "NUM33:29": 14,
+            "NUM33:28": 14,
+            "NUM33:27": 14,
+            "NUM33:26": 14,
+            "NUM33:25": 14,
+            "NUM33:24": 14,
+            "NUM33:23": 14,
+            "NUM33:22": 14,
+            "NUM33:21": 14,
+            "NUM33:20": 14,
+            "NUM33:19": 14,
+            "NUM33:18": 14,
+            "NUM33:17": 14,
+            "NUM33:16": 2,
+            "NUM33:15": 2,
+            "NUM33:14": 1,
+            "NUM33:13": 2,
+            "NUM33:12": 14,
+            "NUM33:11": 14,
+            "NUM33:10": 1,
+            "EXO15:4": 6,
+            "EXO15:5": 6,
+            "EXO15:7": 6,
+            "EXO15:8": 6,
+            "EXO15:9": 6,
+            "EXO15:10": 6,
+            "EXO15:12": 6,
+            "EXO15:14": 6,
+            "EXO15:15": 6,
+            "NUM10:15": 12,
+            "NUM10:16": 12,
+            "NUM10:19": 12,
+            "NUM10:20": 12,
+            "NUM10:23": 12,
+            "NUM10:24": 12,
+            "NUM10:26": 12,
+            "NUM10:27": 12
+          },
+          "TYPE": {
+            "TIP": 797,
+            "ATTRIB": 64
+          },
+          "VALUE": {
+            "TIP": 797,
+            "JOURNEYS1": 32,
+            "JOURNEYS2": 32
+          },
+          "STARTWORD": {
+            "8": 28,
+            "5": 27,
+            "1": 579,
+            "7": 25,
+            "10": 49,
+            "12": 22,
+            "9": 22,
+            "15": 8,
+            "4": 22,
+            "0": 40,
+            "14": 6,
+            "6": 12,
+            "3": 12,
+            "11": 6,
+            "2": 3
+          },
+          "ENDWORD": {
+            "11": 38,
+            "8": 27,
+            "4": 43,
+            "10": 16,
+            "15": 19,
+            "17": 51,
+            "99": 620,
+            "14": 19,
+            "12": 11,
+            "18": 5,
+            "5": 6,
+            "9": 3,
+            "7": 3
+          },
+          "TIP": {
+            "On Simchat Torah: Chanted with 'Festive' melody.": 78,
+            "Chanted with 'Song of Moses' melody.": 287,
+            "Chanted with 'Journeys' melody.": 252,
+            "Chanted with 'Festive' melody.": 180
+          }
+        }
+      },
+      "TROPE": {
+        "count": 2301,
+        "attributes": {
+          "NAME": {
+            "PASHTA": 63,
+            "DOUBLE_PASHTA": 63,
+            "MUNACH": 63,
+            "MUNACH_LEGARMEH": 63,
+            "ZARKA": 63,
+            "SEGOL": 63,
+            "REVIA": 63,
+            "MAPACH": 63,
+            "ZAKEF_KATON": 63,
+            "ZAKEF_GADOL": 63,
+            "MERCHA": 63,
+            "TIPCHA": 63,
+            "SILLUQ": 63,
+            "ETNACHTA": 63,
+            "PAZER": 63,
+            "TELISHA_KETANA": 63,
+            "TELISHA_GEDOLA": 63,
+            "KADMA": 63,
+            "AZLA": 63,
+            "GERESH": 63,
+            "GERSHAYIM": 63,
+            "DARGA": 63,
+            "TEVIR": 63,
+            "YETIV": 63,
+            "SHALSHELET": 63,
+            "KARNEI_FARAH": 63,
+            "YERACH_BEN-YOMO": 63,
+            "MERCHA_CHEFULAH": 63,
+            "PESIK": 61,
+            "V01": 4,
+            "V02": 4,
+            "Vl03": 2,
+            "V04": 2,
+            "V05": 4,
+            "Vl06": 2,
+            "V07": 4,
+            "V08": 4,
+            "Vl09": 2,
+            "V10": 4,
+            "V11": 4,
+            "Vl12": 2,
+            "V13": 4,
+            "V14": 4,
+            "V15": 2,
+            "Vl16": 2,
+            "V17": 4,
+            "Vl18": 2,
+            "V19": 4,
+            "Vl20": 4,
+            "V21": 4,
+            "V:22": 2,
+            "Vl23": 2,
+            "V24": 2,
+            "V25": 4,
+            "V26": 4,
+            "V27": 2,
+            "V28": 4,
+            "Vl29": 2,
+            "V30": 2,
+            "V31": 2,
+            "V32": 2,
+            "V33": 2,
+            "V34": 2,
+            "V35": 2,
+            "Vl36": 2,
+            "V37": 2,
+            "V38": 2,
+            "V39": 2,
+            "Vl40": 2,
+            "V41": 2,
+            "V:42": 2,
+            "V43": 2,
+            "V44": 2,
+            "Vl45": 2,
+            "V46": 2,
+            "Vl47": 2,
+            "V48": 2,
+            "V:49": 2,
+            "V50": 2,
+            "V51": 4,
+            "V52": 4,
+            "V53": 2,
+            "V54": 4,
+            "V55": 4,
+            "Vl56": 4,
+            "V57": 4,
+            "V58": 4,
+            "Vl59": 2,
+            "V60": 4,
+            "V:61": 2,
+            "V62": 4,
+            "V63": 4,
+            "Vl64": 2,
+            "V65": 2,
+            "V66": 4,
+            "V:67": 2,
+            "Vl68": 4,
+            "V69": 4,
+            "Vl70": 2,
+            "V71": 2,
+            "V72": 2,
+            "Vl73": 2,
+            "V74": 2,
+            "V75": 2,
+            "V76": 2,
+            "Vl77": 2,
+            "V78": 2,
+            "Vl79": 2,
+            "V80": 2,
+            "Vl81": 2,
+            "V81": 2,
+            "V82": 2,
+            "V83": 2,
+            "V84": 2,
+            "Vl85": 2,
+            "V86": 2,
+            "V87": 2,
+            "V88": 2,
+            "V89": 2,
+            "V90": 2,
+            "Vl91": 2,
+            "V92": 2,
+            "V93": 2,
+            "V94": 2,
+            "V95": 2,
+            "Vl96": 2,
+            "V97": 2,
+            "V98": 2,
+            "V99": 2,
+            "V100": 2,
+            "V:101": 2,
+            "V102": 2,
+            "V103": 2,
+            "Vl104": 2,
+            "V105": 2,
+            "V:106": 2,
+            "V107": 2,
+            "Vl108": 2,
+            "V109": 2,
+            "Vl110": 2,
+            "V111": 2,
+            "V112": 2,
+            "V113": 2,
+            "V114": 2,
+            "V115": 2,
+            "Vl116": 2,
+            "V157": 2,
+            "V148": 2,
+            "V149": 2,
+            "V155": 2,
+            "V156": 2,
+            "V158": 2,
+            "V159": 2,
+            "V168": 2,
+            "Vl150": 2,
+            "V117": 2,
+            "Vl118": 2,
+            "V119": 2,
+            "Vl120": 2,
+            "V121": 2,
+            "V122": 2,
+            "V151": 2,
+            "V152": 2,
+            "V169": 2,
+            "V170": 2,
+            "Vl171": 2,
+            "V123": 2,
+            "V:124": 2,
+            "V125": 2,
+            "V126": 2,
+            "V127": 2,
+            "V128": 2,
+            "V129": 2,
+            "V130": 2,
+            "Vl131": 2,
+            "V132": 2,
+            "Vl133": 2,
+            "V134": 2,
+            "V135": 2,
+            "V136": 2,
+            "V137": 2,
+            "V138": 2,
+            "V139": 2,
+            "V140": 2,
+            "V:141": 2,
+            "Vl185": 2,
+            "V160": 2,
+            "V161": 2,
+            "V162": 2,
+            "V:163": 2,
+            "V142": 2,
+            "V143": 2,
+            "Vl144": 2,
+            "V172": 2,
+            "V173": 2,
+            "V174": 2,
+            "Vl175": 2,
+            "V176": 2,
+            "V177": 2,
+            "V178": 2,
+            "Vl179": 2,
+            "V180": 2,
+            "V181": 2,
+            "V182": 2,
+            "V183": 2,
+            "Vl184": 2,
+            "V164": 2,
+            "V165": 2,
+            "V166": 2,
+            "V167": 2,
+            "V145": 2,
+            "V:146": 2,
+            "V146": 2,
+            "V153": 2,
+            "V:154": 2,
+            "V147": 2,
+            "V:159": 2,
+            "V:168": 2,
+            "V03": 2,
+            "V:04": 2,
+            "V06": 2,
+            "V:09": 2,
+            "V12": 2,
+            "Vl15": 2,
+            "V16": 2,
+            "V18": 2,
+            "V22": 2,
+            "V23": 2,
+            "V:24": 2,
+            "Vl27": 2,
+            "V:29": 2,
+            "Vl53": 2,
+            "V59": 2,
+            "Vl61": 2,
+            "V64": 2,
+            "V:65": 2,
+            "V67": 2,
+            "V:70": 2
+          },
+          "DISP": {
+            "MUNACH": 2,
+            "GEDOLA": 3,
+            "KETANA": 3,
+            "GADOL": 1,
+            "Before Mahpach": 1,
+            "Before munach zarka": 1,
+            "Segolta": 8,
+            "Pazer gadol": 8,
+            "Tarsa": 2,
+            "Talsha": 14,
+            "Azla": 3,
+            "Gereesh": 16,
+            "Shenei Gereesheen": 8,
+            "Kadma": 6,
+            "Trei Kadmin": 1,
+            "Ma'areech": 8,
+            "Tarcha": 8,
+            "ATNACH": 8,
+            "T'REI T'AMEI": 1,
+            "Shofar-Mehupach": 1,
+            "Shofar Holech Pasek": 8,
+            "SOF PASUK": 8,
+            "Shofar_Mehupach": 5,
+            "KADMA": 7,
+            "RAVIA": 5,
+            "SHOFAR_HOLEICH": 5,
+            "Mehupach": 2
+          }
+        }
+      },
+      "CONTEXT": {
+        "count": 4674,
+        "attributes": {
+          "DEFAULT": {
+            "TRUE": 2302
+          },
+          "SONG_OF_MOSES": {
+            "ChabadSongOfMosesZakefKaton": 6,
+            "ChabadSongOfMosesEndOfBook": 8,
+            "ChabadSongOfMosesSofPasuk": 8,
+            "BinderSongOfMosesSofPasuk": 84,
+            "BinderSongOfMosesEtnachta": 84,
+            "BinderSongOfMosesShortSofPasuk": 28,
+            "BinderSongOfMosesEarlyZakefKaton": 70,
+            "BinderSongOfMosesLateZakefKaton": 84,
+            "BinderSongOfMosesLateZakefKaton2": 56,
+            "TRUE": 28
+          },
+          "AFTER": {
+            "DOUBLE_PASHTA": 64,
+            "ZARKA": 2,
+            "MUNACH_LEGARMEH": 4,
+            "KADMA": 34,
+            "PASHTA": 4,
+            "DARGA": 7,
+            "MERCHA": 50,
+            "MUNACH": 49,
+            "ZAKEF_KATON": 14,
+            "TIPCHA": 8,
+            "----KADMA": 1,
+            "ORIGINAL": 1,
+            "TEVIR": 1,
+            "MAPACH": 4,
+            "YETIV": 1,
+            "xxxDARGA": 1,
+            "DEFAULT": 1
+          },
+          "BEFORE": {
+            "ZARKA": 78,
+            "SEGOL": 51,
+            "REVIA": 51,
+            "ZAKEF_KATON": 107,
+            "ETNACHTA": 97,
+            "MUNACH": 210,
+            "TELISHA_GEDOLA": 10,
+            "TELISHA_KETANA": 34,
+            "YERACH_BEN-YOMO": 17,
+            "TIPCHA": 137,
+            "SILLUQ": 210,
+            "TEVIR": 61,
+            "PASHTA": 50,
+            "DOUBLE_PASHTA": 43,
+            "GERESH": 39,
+            "AZLA": 23,
+            "ZAKEF_GADOL": 18,
+            "DARGA": 12,
+            "MERCHA": 33,
+            "KARNEI_FARAH": 14,
+            "GERSHAYIM": 32,
+            "PAZER": 20,
+            "MAPACH": 15,
+            "MERCHA_CHEFULAH": 2,
+            "MUNACH_LEGARMEH": 2,
+            "PESIK": 1,
+            "xZAKEF_KATON": 1,
+            "TRUE": 1,
+            "xTIPCHA": 1
+          },
+          "TROPE_GROUP": {
+            "ZAKEF_KATON": 45,
+            "PAZER": 15,
+            "REVIA": 9,
+            "SEGOL": 48,
+            "ZARKA": 3,
+            "ETNACHTA": 39,
+            "TELISHA_GEDOLA": 25,
+            "TEVIR": 12,
+            "SOF_PASUK": 38,
+            "TELISHA_KETANA": 1,
+            "GERESH": 2,
+            "AZLA": 1,
+            "END_OF_ALIYAH": 3,
+            "END_OF_BOOK": 3
+          },
+          "ON_ONE_WORD": {
+            "TRUE": 11
+          },
+          "END_OF_ALIYAH": {
+            "TRUE": 225
+          },
+          "IN_CREATION_DAY": {
+            "TRUE": 64
+          },
+          "END_OF_BOOK": {
+            "TRUE": 100
+          },
+          "BEFORE_BEFORE": {
+            "MERCHA": 14,
+            "SILLUQ": 14,
+            "TELISHA_KETANA": 24,
+            "PASHTA": 4,
+            "MUNACH": 15,
+            "ZAKEF_KATON": 18,
+            "TIPCHA": 2,
+            "ZARKA": 10,
+            "ETNACHTA": 5,
+            "SEGOL": 7,
+            "TEVIR": 2
+          },
+          "ATTRIB": {
+            "JOURNEYS2": 22,
+            "JOURNEYS1": 16
+          },
+          "TROPEGROUP": {
+            "ZAKEF_KATON": 14
+          },
+          "IN_JOURNEY": {
+            "1": 101,
+            "2": 101
+          },
+          "MONOSYLLABIC": {
+            "TRUE": 8
+          },
+          "AFTER_AFTER": {
+            "AZLA": 1,
+            "MERCHA": 1,
+            "KADMA": 1,
+            "MAPACH": 1
+          },
+          "DISP": {
+            "MUNACH": 1
+          },
+          "MILEIL": {
+            "TRUE": 2
+          },
+          "MONOSYLLABLE": {
+            "TRUE": 1
+          }
+        }
+      },
+      "NOTES": {
+        "count": 4674,
+        "attributes": {}
+      },
+      "Comment": {
+        "count": 16,
+        "attributes": {}
+      }
+    },
+    "styles": [
+      {
+        "NAME": "Ashkenazic - Common Melody",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "A common style used in many Chabad and other synagogues."
+      },
+      {
+        "NAME": "Ashkenazic - Common Melody",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "A MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A common and traditional East European melody."
+      },
+      {
+        "ENCODING": "ASHKENAZ-JACOBSON",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "NAME": "Ashkenazic - J.Jacobson",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "Torah Trope of Dr. Joshua Jacobson as found in 'Chanting the Hebrew Bible', 2002, JPS pub.",
+        "KEY": "C MAJOR",
+        "TYPE": "Torah",
+        "ASSIMILATE_RHYTHM": "TRUE"
+      },
+      {
+        "ENCODING": "ASHKENAZ-SCHWARTZ",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "NAME": "Ashkenazic - N.Schwartz",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "This melody for Torah Cantillation is based on the musical motifs of Rosowsky and Binder, with a few variations as taught by Hazzan Neil Schwartz (JTS '80). ",
+        "KEY": "C MAJOR",
+        "TYPE": "Torah",
+        "ASSIMILATE_RHYTHM": "TRUE"
+      },
+      {
+        "NAME": "Ashkenazic - Rosowsky (High Silluq)",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-ACADEMIC NAMES",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A standard for Ashkenazim of Polish-Lithuanian origin. This version features the Silluq [Sof Pasuk] that Rosowsky taught to his students, not what is documented in his book. Also, the most complex with many detailed exceptions, principally with the 'Munach' trope. Many books on the topic of biblical chant make reference to Rosowsky's work."
+      },
+      {
+        "NAME": "Ashkenazic - Rosowsky",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-ACADEMIC NAMES",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A standard for Ashkenazim of Polish-Lithuanian origin. This version features a Silluq [Sof Pasuk] as documented in his book. Also, the most complex with many detailed exceptions, principally with the 'Munach' trope. Many books on the topic of biblical chant make reference to Rosowsky's work."
+      },
+      {
+        "NAME": "Ashkenazic - Rosowsky",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A traditional melody of East European origin."
+      },
+      {
+        "TYPE": "Haftarah",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "2",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "NAME": "Ashkenazic - Rosenbaum/Lipton",
+        "DESCRIPTION": "A standard for Ashkenazim of Polish-Lithuanian origin, as modified by Hazzan Jeremy Lipton.",
+        "KEY": "A MINOR"
+      },
+      {
+        "TYPE": "Torah",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "NAME": "Ashkenazic - Rosenbaum/Lipton",
+        "DESCRIPTION": "A standard for Ashkenazim of Polish-Lithuanian origin, as modified by Hazzan Jeremy Lipton.",
+        "KEY": "F MAJOR"
+      },
+      {
+        "NAME": "Ashkenazic - Propis",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "As taught by Hazzan David Propis."
+      },
+      {
+        "NAME": "Ashkenazic - Propis",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is taught by Hazzan David Propis."
+      },
+      {
+        "NAME": "Ashkenazic - Weisberg",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-WEISBERG",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A melody of traditional East European origin as taught by Roger Weisberg. Similar to Binder/Avery except Mercha Tipcha Sof-pasuk, Mercha Tipcha Munach Etnachta, Munach Legarmeh, Munach Revia, Kadma before Zakef Katon, Gershayim, Telisha Ketana, Telisha Gedola, Munach Zarka Munach Segol and Sof Haftarah."
+      },
+      {
+        "NAME": "Ashkenazic - Weisberg",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-WEISBERG",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is of very traditional East European origin as taught by Hazzan Roger Weisberg. It is similar to Binder with modified Munach L'garmei, Geresh, Kadma with Zakef Katon on one word, Zakef Gadol, Munach before Segol and End of Aliyah."
+      },
+      {
+        "NAME": "Ashkenazic - Schleifer",
+        "TYPE": "HaftarahBlessing",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "G MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "FALSE",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Binder",
+        "TYPE": "HaftarahBlessing",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "G MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "FALSE",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue."
+      },
+      {
+        "NAME": "Ashkenazic - Binder",
+        "TYPE": "TorahBlessing",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Binder",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue."
+      },
+      {
+        "NAME": "Ashkenazic - Wolff/Portnoy",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "xPITCHBEND": "-3",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "PREFER_FLATS": "FALSE",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is taught by Josee Wolff and Marshall Portnoy, and is a variant on the melody taught by Abraham Binder. It is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Binder/Mod 1",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. Modifications to Binder include Sof Pasuk, Zarka and melodies of sequential munachs."
+      },
+      {
+        "NAME": "Ashkenazic - Binder Mod 2",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue."
+      },
+      {
+        "NAME": "Ashkenazic - Avery/Binder",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement. Sof Pasuk ends on C."
+      },
+      {
+        "NAME": "Ashkenazic - Avery/Binder High Sof Pasuk",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a standard for the Reform movement, and is how Lawrence Avery taught it. Sof Pasuk ends on F."
+      },
+      {
+        "NAME": "Ashkenazic - Avery/Binder - Mod 2",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody Lawrence Avery's variant on the melody taught by Abraham Binder, and is of very traditional East European origin. This version has a modified Zakef Katon (and modified munach when preceding Zakef Katon)"
+      },
+      {
+        "NAME": "Ashkenazic - Binder/Avery (Reform Standard)",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A simplified version of the traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Binder/Avery Mod 2",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a modified version of the popular Binder/Avery varient. Changes to Binder/Avery include Tipcha and Sof Pasuk in Sof Pasuk phrases, Munach and Etnachta in Etnachta phrases, Munach before Revii, Gershayim, Pazer"
+      },
+      {
+        "NAME": "Ashkenazic - Binder/Avery Mod 3",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is a modified version of the popular Binder/Avery varient. Same as Binder/Avery Mod 2 except Tipcha before Etnachta is the same as Tipcha before Sof Pasuk "
+      },
+      {
+        "NAME": "Ashkenazic - Binder Hi Holiday (Mod)",
+        "TYPE": "HiHoliday",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "8",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "A traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement, as taught by Portnoy and Wolff. The Sof Pasuk at the end of an aliyah has been changed."
+      },
+      {
+        "ENCODING": "ASHKENAZ-JACOBSON",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - Jacobson High Holiday",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "A traditional melody of East European origin, as taught by Dr. Joshua Jacobson in 'Cantillation of the Hebrew Bible' and at Hebrew College in Boston.",
+        "KEY": "C MAJOR",
+        "TYPE": "HiHoliday",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "AUDIOPITCHBEND": "5",
+        "PREFER_FLATS": "FALSE"
+      },
+      {
+        "NAME": "Ashkenazic - Binder",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A melody of traditional East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the former standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Binder High Holiday",
+        "TYPE": "HiHoliday",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "8",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "A traditional melody of East European origin. Many Ashkenazim of all streams will find this melody used in their synagogue. This melody is the current standard for the Reform movement."
+      },
+      {
+        "NAME": "Ashkenazic - Chabad",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "A MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Standard for Chabad Chasidim. As chanted by the Lubavitcher Rebbe."
+      },
+      {
+        "NAME": "Ashkenazic - Chabad",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "Standard for Chabad Chasidim. As chanted by Rabbi Mordechai Shusterman z''l."
+      },
+      {
+        "NAME": "Ashkenazic - Chabad High Holiday",
+        "TYPE": "HiHoliday",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "6",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "Standard for Chabad Chasidim. As chanted by Rabbi Mordechai Shusterman z''l."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "TorahBlessing",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "0",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "Somewhat simplified version of Rosowsky, which is the standard for Ashkenazim of Polish-Lithuanian origin."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "FALSE",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "Somewhat simplified version of traditional Polish-Lithuanian melody. Simplified version of Rosowsky with fewer musical exceptions."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-SPIRO-HAFTARAH",
+        "PITCHBEND": "2",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "Somewhat simplified version of traditional Polish-Lithuanian melody."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro High Holiday",
+        "TYPE": "HiHoliday",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "8",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "Somewhat simplified version of Rosowsky, which is the standard for Ashkenazim of Polish-Lithuanian origin."
+      },
+      {
+        "ENCODING": "ASHKENAZ-SCHWARTZ",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - N.Schwartz",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "Simplified based on years of teaching, this is based on traditional European melody.  Compilation ...",
+        "KEY": "F MAJOR",
+        "TYPE": "Haftarah",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "AUDIOPITCHBEND": "2"
+      },
+      {
+        "ENCODING": "ASHKENAZ-SCHWARTZ",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - N.Schwartz High Holy Days high key",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "A compilation of Eastern European melodies for High Holy Days Torah cantillation, edited from several printed sources by Hazzan Neil Schwartz.  The Zakeif Katon and Etnachta segments are notated in G minor and the Silluk segment is notated in F Major.",
+        "KEY": "C MAJOR",
+        "TYPE": "HiHoliday",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "AUDIOPITCHBEND": "1",
+        "PREFER_FLATS": "TRUE"
+      },
+      {
+        "NAME": "Ashkenazic - Grob",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Simplified based on years of teaching, this is based on traditional European melody."
+      },
+      {
+        "NAME": "Ashkenazic - Grob",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Simplified based on years of teaching, this is based on traditional European melody."
+      },
+      {
+        "NAME": "Ashkenazic - Kreinces",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ",
+        "PITCHBEND": "-5",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "B- MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "Simplified version of traditional East European melody."
+      },
+      {
+        "NAME": "Ashkenazic - Kreinces",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "A MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Simplified version of traditional East European melody."
+      },
+      {
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - Eliot Vogel",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "Haftarah trope - Har Zion, Penn Valley, PA.",
+        "KEY": "D MINOR",
+        "TYPE": "Haftarah",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "AUDIOPITCHBEND": "2"
+      },
+      {
+        "NAME": "Ashkenazic - British",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "The standard for Ashkenazim in the United Kingdom (As arranged by H. Mayerowitsch and G. Prince)."
+      },
+      {
+        "NAME": "Ashkenazic - British",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "0",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "The standard for Ashkenazim in the United Kingdom (As arranged by H. Mayerowitsch and G. Prince)."
+      },
+      {
+        "NAME": "Ashkenazic - Hungarian",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Torah chant of Hungarian origin."
+      },
+      {
+        "NAME": "Ashkenazic - Hungarian - Mod 1",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ASSIMILATE_PITCH": "False",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Torah chant of Hungarian origin with some modifications to Kadma and Etnachta."
+      },
+      {
+        "NAME": "Ashkenazic - Urstein",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "2",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "E- MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A version of traditional East European melody."
+      },
+      {
+        "NAME": "Ashkenazic - Goldenberg",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "A MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "A variation of a common and traditional Lithuanian melody, as taught by Hazzan D. Goldenberg."
+      },
+      {
+        "NAME": "Ashkenazic - Goldenberg",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody a very traditional East European origin as taught by Hazzan D. Goldenberg."
+      },
+      {
+        "NAME": "Ashkenazic - Landau",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This is based on the Tropes as learned by Cantor David Landau as taught by Hazzan Henry Rosenblum based on the Trope of S. Rosowsky."
+      },
+      {
+        "TYPE": "Haftarah",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "ASSIMILATE_RHYTHM": "True",
+        "ASSIMILATE_PITCH": "FALSE",
+        "NAME": "Ashkenazic - Zemel",
+        "DESCRIPTION": "A variant of Binder/Avery by Hazzan Zemel of a traditional melody of East European origin.         Modifications include Gershayim and its Munach, Pazer, Munach Zarka Munach Segol, and Sof Haftarah.",
+        "KEY": "D MINOR"
+      },
+      {
+        "TYPE": "Torah",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "ENCODING": "ASHKENAZ-COMMON NAMES",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "ASSIMILATE_PITCH": "FALSE",
+        "NAME": "Ashkenazic - Zemel",
+        "DESCRIPTION": "This melody Hazzan Zemel's variant on the melody taught by Lawrence Avery, which is based in traditional East European origins. Sof-Aliyah, Shalshelet, Azla are modified.",
+        "KEY": "C MAJOR"
+      },
+      {
+        "NAME": "Ashkenazic - Spiro/Weber High Sof Pasuk",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-SPIRO-HAFTARAH",
+        "PITCHBEND": "2",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "Somewhat simplified version of traditional Polish-Lithuanian melody."
+      },
+      {
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "NAME": "Ashkenazic - Schubert",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "This is based on the Tropes as learned by Cantor David Landau as taught by Hazzan Henry Rosenblum based on the Trope of S. Rosowsky.",
+        "KEY": "C MAJOR",
+        "TYPE": "Torah",
+        "ASSIMILATE_RHYTHM": "TRUE"
+      },
+      {
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "NAME": "Ashkenazic - Schubert",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "A traditional melody of East European origin.",
+        "KEY": "D MINOR",
+        "TYPE": "Haftarah",
+        "ASSIMILATE_RHYTHM": "TRUE"
+      },
+      {
+        "NAME": "Ashkenazic - King",
+        "TYPE": "Torah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "TRUE",
+        "DESCRIPTION": "This melody is taught by Cantor Thom King."
+      },
+      {
+        "NAME": "Ashkenazic - King",
+        "TYPE": "Haftarah",
+        "ENCODING": "ASHKENAZ-AVERY-BINDER",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "2",
+        "KEY": "D MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "This melody is taught by Cantor Thom King."
+      },
+      {
+        "NAME": "Sephardic - Yerushalmi",
+        "TYPE": "Torah",
+        "ENCODING": "YERUSHALMI",
+        "AUDIOPITCHBEND": "1",
+        "PITCHBEND": "0",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "FALSE",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "FALSE",
+        "PREFER_FLATS": "FALSE"
+      },
+      {
+        "NAME": "Sephardic - Moroccan - Casablanca",
+        "TYPE": "Torah",
+        "ENCODING": "SEPHARDIC",
+        "PITCHBEND": "4",
+        "KEY": "G MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "TRUE",
+        "DESCRIPTION": "Traditional Moroccan melody as chanted in Casablanca. As taught by Yitzchak Revach z'l"
+      },
+      {
+        "NAME": "Sephardic - Moroccan - (Idelsohn)",
+        "TYPE": "Torah",
+        "ENCODING": "SEPHARDIC",
+        "PITCHBEND": "0",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "TRUE",
+        "DESCRIPTION": "Traditional Moroccan melody. A style without added flourishes. (As recorded by A.Z. Idelsohn.)"
+      },
+      {
+        "NAME": "Sephardic - Syrian - Halab (Aleppo)",
+        "TYPE": "Torah",
+        "ENCODING": "SEPHARDIC",
+        "PITCHBEND": "4",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "TRUE",
+        "DESCRIPTION": "Traditional Syrian melody as chanted in Halab (Aleppo) as recorded by A.Z. Idelsohn."
+      },
+      {
+        "NAME": "Sephardic - Syrian - Halab (Aleppo)",
+        "TYPE": "Haftarah",
+        "ENCODING": "SEPHARDIC",
+        "PITCHBEND": "0",
+        "KEY": "G MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "TRUE",
+        "DESCRIPTION": "Traditional Syrian melody as chanted in Halab (Aleppo), as recorded by A.Z. Idelsohn."
+      },
+      {
+        "NAME": "Sephardic - Moroccan",
+        "TYPE": "Haftarah",
+        "ENCODING": "SEPHARDIC",
+        "PITCHBEND": "5",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "ADJUST_HIGH_MILEIL_LAST_NOTE": "TRUE",
+        "DESCRIPTION": "Traditional Moroccan melody as recorded by A.Z. Idelsohn."
+      },
+      {
+        "NAME": "Sephardic - Moses Gaster(Spanish-Portuguese)",
+        "TYPE": "Torah",
+        "ENCODING": "SEPHARDIC_SPANISH_PORTUGUESE",
+        "PITCHBEND": "0",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "The standard melody for Spanish-Portuguese synagogues."
+      },
+      {
+        "NAME": "Sephardic - Moses Gaster(Spanish-Portuguese)",
+        "TYPE": "Haftarah",
+        "ENCODING": "SEPHARDIC_SPANISH_PORTUGUESE",
+        "PITCHBEND": "-7",
+        "AUDIOPITCHBEND": "1",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "The standard melody of Spanish-Portuguese synagogues."
+      }
+    ]
+  },
+  "tropedef megillot.xml": {
+    "sha256": "a40a055062e76148370aa89aa019fef972ed6ea53f0a069dfda56a50913f8d2e",
+    "bytes": 434294,
+    "parse_error": "junk after document element: line 2, column 2",
+    "parse_mode": "synthetic root around original fragment for inventory only",
+    "tags": {
+      "Comment": {
+        "count": 17,
+        "attributes": {}
+      },
+      "TROPEDEF": {
+        "count": 11,
+        "attributes": {
+          "NAME": {
+            "Ashkenazic - Binder: No detours ": 1,
+            "Ashkenazic - Jacobson": 1,
+            "Ashkenazic - Chabad": 1,
+            "Ashkenazic - Spiro": 3,
+            "Ashkenazic - Spiro: No Detours": 1,
+            "Ashkenazic - Spiro:No detours": 1,
+            "Ashkenazic - Rosen/JTS": 1,
+            "Ashkenazic - Esther Binder - JTS with Jacobson extras": 1,
+            "Ashkenazic - Rosowsky/JTS": 1
+          },
+          "TYPE": {
+            "Esther": 6,
+            "Eichah": 3,
+            "Ruth-Koheles-ShirHashirim": 2
+          },
+          "ENCODING": {
+            "ASHKENAZ-BINDER": 2,
+            "ASHKENAZ-JACOBSON": 2,
+            "ASHKENAZ-SPIRO": 5,
+            "ASHKENAZ-ACADEMIC NAMES": 2
+          },
+          "PITCHBEND": {
+            "+4": 6,
+            "+3": 1,
+            "+6": 1,
+            "0": 3
+          },
+          "KEY": {
+            "C Minor": 1,
+            "F MAJOR": 1,
+            "F MINOR": 6,
+            "C MAJOR": 1
+          },
+          "ASSIMILATE_PITCH": {
+            "False": 8,
+            "FALSE": 1
+          },
+          "ASSIMILATE_RHYTHM": {
+            "True": 6,
+            "False": 2,
+            "FALSE": 1
+          },
+          "DESCRIPTION": {
+            "Version of traditional East European melody as annotated by Abraham Binder. This version implements none of the musical detours that Binder specifies for 18 verses.": 1,
+            "Version of traditional East European melody. Large set of musical detours.": 1,
+            "Version of Esther as chanted by Rabbi Mordechai Shusterman z''l. This version features a relatively small number of musical detours.": 1,
+            "Version of traditional East European melody as annotated by Pinchas Spiro. Cantor Spiro's Eichah melody was employed for verses using Eichah melody. The melodies for invitational phrases and where special melodies are used have been taken from Joshua Jacobson's version.": 1,
+            "Version of traditional East European melody as annotated by Pinchas Spiro. For those interested in a version with no musical detours, this is Cantor Spiro's version, chanted throughout with the melody he annotated.": 1,
+            "Traditional eastern European melody as annotated by Pinchas Spiro. This version features the special melody annotated by Cantor Spiro for chapter 3.": 1,
+            "Traditional eastern European melody as annotated by Pinchas Spiro. We have provided this version for those congregations that chant Eichah with no musical detours.": 1,
+            "Traditional melody for Ashkenazim of Polish-Lithuanian origin.": 1,
+            "Traditional eastern European melody as taught at JTS.": 1,
+            "Version of traditional East European melody as taught at JTS. With detours as annotated by Jacobson.": 1,
+            "A version of East European melody as taught at JTS.": 1
+          },
+          "PREFER_FLATS": {
+            "FALSE": 1
+          }
+        }
+      },
+      "LESSON_NOTES": {
+        "count": 11,
+        "attributes": {
+          "NAME": {
+            "LESSON_NOTES": 11
+          }
+        }
+      },
+      "NOTE": {
+        "count": 5018,
+        "attributes": {
+          "NAME": {
+            "AZLA_AND_GERESH": 11,
+            "DOUBLE_PASHTA_IN_TEVIR": 11,
+            "SEGOL_PHRASES": 8,
+            "MUNACH_IN_REVIA_PHRASES": 11,
+            "BASIC_ZAKEF_KATON_MELODY": 11,
+            "DOUBLE_PASHTA": 11,
+            "SOF_PASUK_MELODY": 3
+          },
+          "PITCH": {
+            "g": 1007,
+            "e": 215,
+            "c": 202,
+            "a": 622,
+            "f": 721,
+            "d": 379,
+            "C": 339,
+            "b": 238,
+            "D": 83,
+            "b-": 465,
+            "e-": 240,
+            "2-": 37,
+            "a-": 145,
+            "F": 19,
+            "E-": 7,
+            "f#": 78,
+            "1": 6,
+            "c#": 4,
+            "D-": 2,
+            "g#": 121,
+            "d#": 10,
+            "C#": 12
+          },
+          "DURATION": {
+            "8": 2071,
+            "7": 121,
+            "14": 102,
+            "3": 120,
+            "10": 973,
+            "4": 477,
+            "9": 84,
+            "12": 615,
+            "6": 271,
+            "2": 58,
+            "5": 20,
+            "16": 35,
+            "17": 5
+          },
+          "UPBEAT": {
+            "TRUE": 1693
+          },
+          "CONTINUE": {
+            "TRUE": 17
+          }
+        }
+      },
+      "MELODIES": {
+        "count": 8,
+        "attributes": {}
+      },
+      "MELODY": {
+        "count": 210,
+        "attributes": {
+          "LOC": {
+            "EST11:1": 6,
+            "EST11:2": 6,
+            "EST1:7": 2,
+            "EST2:6": 3,
+            "EST3:15": 3,
+            "EST4:1": 3,
+            "EST4:3": 3,
+            "EST4:16": 3,
+            "EST7:3": 4,
+            "EST7:4": 2,
+            "EST8:6": 3,
+            "EST2:4": 5,
+            "EST8:14": 3,
+            "EST8:15": 5,
+            "EST10:2": 5,
+            "EST1:22": 2,
+            "EST2:15": 2,
+            "EST2:17": 2,
+            "EST2:23": 2,
+            "EST5:7": 2,
+            "EST6:1": 2,
+            "EST6:10": 2,
+            "EST7:10": 2,
+            "EST8:16": 2,
+            "EST10:3": 2,
+            "EST8:11": 1,
+            "EST9:2": 1,
+            "LAM3:1": 2,
+            "LAM3:2": 2,
+            "LAM3:3": 2,
+            "LAM3:4": 2,
+            "LAM3:5": 2,
+            "LAM3:6": 2,
+            "LAM3:7": 2,
+            "LAM3:8": 2,
+            "LAM3:9": 2,
+            "LAM3:10": 2,
+            "LAM3:11": 2,
+            "LAM3:12": 2,
+            "LAM3:13": 2,
+            "LAM3:14": 2,
+            "LAM3:15": 2,
+            "LAM3:16": 2,
+            "LAM3:17": 2,
+            "LAM3:18": 2,
+            "LAM3:19": 2,
+            "LAM3:20": 2,
+            "LAM3:21": 2,
+            "LAM3:22": 2,
+            "LAM3:23": 2,
+            "LAM3:24": 2,
+            "LAM3:25": 2,
+            "LAM3:26": 2,
+            "LAM3:27": 2,
+            "LAM3:28": 2,
+            "LAM3:29": 2,
+            "LAM3:30": 2,
+            "LAM3:31": 2,
+            "LAM3:32": 2,
+            "LAM3:33": 2,
+            "LAM3:34": 2,
+            "LAM3:35": 2,
+            "LAM3:36": 2,
+            "LAM3:37": 2,
+            "LAM3:38": 2,
+            "LAM3:39": 2,
+            "LAM3:40": 2,
+            "LAM3:41": 2,
+            "LAM3:42": 2,
+            "LAM3:43": 2,
+            "LAM3:44": 2,
+            "LAM3:45": 2,
+            "LAM3:46": 2,
+            "LAM3:47": 2,
+            "LAM3:48": 2,
+            "LAM3:49": 2,
+            "LAM3:50": 2,
+            "LAM3:51": 2,
+            "LAM3:52": 2,
+            "LAM3:53": 2,
+            "LAM3:54": 2,
+            "LAM3:55": 2,
+            "LAM3:56": 2,
+            "LAM3:57": 2,
+            "LAM3:58": 2,
+            "LAM3:59": 2,
+            "LAM3:60": 2,
+            "LAM3:61": 2,
+            "LAM3:62": 2,
+            "LAM3:63": 2,
+            "LAM3:64": 2,
+            "LAM3:65": 2,
+            "LAM3:66": 2
+          },
+          "TYPE": {
+            "MELODY": 40,
+            "ATTRIB": 168,
+            "TIP": 2
+          },
+          "STARTWORD": {
+            "1": 170,
+            "4": 4,
+            "14": 3,
+            "8": 4,
+            "23": 3,
+            "114": 2,
+            "3": 2,
+            "11": 10,
+            "10": 4,
+            "17": 3,
+            "15": 3,
+            "5": 2
+          },
+          "ENDWORD": {
+            "36": 6,
+            "33": 6,
+            "6": 4,
+            "99": 141,
+            "16": 5,
+            "17": 11,
+            "25": 3,
+            "115": 2,
+            "7": 2,
+            "14": 7,
+            "13": 4,
+            "18": 3,
+            "5": 4,
+            "12": 4,
+            "15": 4,
+            "20": 2,
+            "8": 2
+          },
+          "VALUE": {
+            "EICHAH": 24,
+            "INVITATIONAL": 12,
+            "TIP": 2,
+            "Theme A": 44,
+            "Theme B": 44,
+            "Theme C": 44
+          },
+          "TIP": {
+            "First say 'LaHarog ul-abayd' then repeat saying 'V-LaHarog ul-abayd'.": 1,
+            "First say 'V-Eesh lo-amad Bifneihem' then repeat saying  'V-Eesh lo-amad Lifneihem.'": 1
+          }
+        }
+      },
+      "TROPE": {
+        "count": 346,
+        "attributes": {
+          "NAME": {
+            "EST11:1": 6,
+            "EST11:2": 6,
+            "V01": 6,
+            "Vl01": 6,
+            "V:01": 6,
+            "V:02": 6,
+            "GERESH": 11,
+            "DARGA": 11,
+            "GERSHAYIM": 11,
+            "ETNACHTA": 11,
+            "KADMA": 11,
+            "AZLA": 11,
+            "MAPACH": 11,
+            "MERCHA": 11,
+            "MUNACH_LEGARMEH": 11,
+            "MUNACH": 11,
+            "REVIA": 11,
+            "ZARKA": 11,
+            "PASHTA": 11,
+            "DOUBLE_PASHTA": 11,
+            "PAZER": 11,
+            "SEGOL": 11,
+            "SILLUQ": 11,
+            "TELISHA_GEDOLA": 11,
+            "TELISHA_KETANA": 11,
+            "TEVIR": 11,
+            "TIPCHA": 11,
+            "YETIV": 11,
+            "ZAKEF_GADOL": 11,
+            "ZAKEF_KATON": 11,
+            "YERACH_BEN-YOMO": 9,
+            "KARNEI_FARAH": 9,
+            "EST1:22": 2,
+            "EST2:4": 2,
+            "EST2:15": 2,
+            "EST2:17": 2,
+            "EST2:23": 2,
+            "EST5:7": 2,
+            "EST6:1": 2,
+            "EST6:10": 2,
+            "EST7:3": 2,
+            "EST7:10": 2,
+            "EST8:15": 2,
+            "EST8:16": 2,
+            "EST10:2": 2,
+            "EST10:3": 2
+          }
+        }
+      },
+      "CONTEXT": {
+        "count": 1468,
+        "attributes": {
+          "ATTRIB": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 32,
+            "5": 34,
+            "6": 30,
+            "7": 28,
+            "8": 30,
+            "9": 28,
+            "10": 28,
+            "11": 32,
+            "12": 32,
+            "13": 30,
+            "14": 30,
+            "15": 24,
+            "16": 20,
+            "17": 20,
+            "18": 16,
+            "19": 14,
+            "20": 14,
+            "21": 12,
+            "22": 12,
+            "23": 12,
+            "24": 12,
+            "25": 12,
+            "26": 12,
+            "27": 12,
+            "28": 12,
+            "29": 12,
+            "30": 12,
+            "31": 12,
+            "32": 12,
+            "33": 12,
+            "34": 6,
+            "35": 6,
+            "36": 6,
+            "EICHAH": 59,
+            "INVITATIONAL": 13,
+            "THEME C": 84,
+            "THEME A": 78,
+            "THEME B": 69
+          },
+          "DEFAULT": {
+            "TRUE": 306
+          },
+          "END_OF_ALIYAH": {
+            "TRUE": 3
+          },
+          "BEFORE": {
+            "TIPCHA": 25,
+            "TEVIR": 21,
+            "SILLUQ": 30,
+            "REVIA": 9,
+            "ZAKEF_KATON": 35,
+            "MUNACH": 2,
+            "ZARKA": 8,
+            "SEGOL": 8,
+            "GERESH": 5,
+            "AZLA": 5,
+            "MAPACH": 7,
+            "MERCHA": 10,
+            "PASHTA": 7,
+            "PAZER": 6,
+            "ETNACHTA": 14,
+            "TELISHA_KETANA": 2,
+            "TELISHA_GEDOLA": 2,
+            "DOUBLE_PASHTA": 3,
+            "ZAKEF_GADOL": 1
+          },
+          "TROPE_GROUP": {
+            "ZAKEF_KATON": 4,
+            "ETNACHTA": 2,
+            "SOF_PASUK": 32,
+            "SEGOL": 2,
+            "TEVIR": 3,
+            "END_OF_CHAPTER": 1
+          },
+          "AFTER": {
+            "DOUBLE_PASHTA": 21,
+            "ZARKA": 2,
+            "KADMA": 6,
+            "MUNACH": 15,
+            "TIPCHA": 6,
+            "TEVIR": 16,
+            "MERCHA": 20,
+            "ZAKEF_KATON": 12,
+            "PASHTA": 12,
+            "MAPACH": 21,
+            "ETNACHTA": 3
+          },
+          "END_OF_CHAPTER": {
+            "TRUE": 25
+          },
+          "ON_ONE_WORD": {
+            "TRUE": 3
+          },
+          "BEFORE_BEFORE": {
+            "YERACH_BEN-YOMO": 1,
+            "REVIA": 2,
+            "SILLUQ": 1
+          },
+          "TROPEGROUP": {
+            "TEVIR": 1,
+            "SILLUQ": 1
+          },
+          "AFTER_AFTER": {
+            "TEVIR": 6,
+            "ZAKEF_KATON": 3,
+            "MAPACH": 6,
+            "MUNACH": 3,
+            "ETNACHTA": 3
+          }
+        }
+      },
+      "NOTES": {
+        "count": 1468,
+        "attributes": {}
+      },
+      "COMMENT": {
+        "count": 11,
+        "attributes": {}
+      }
+    },
+    "styles": [
+      {
+        "NAME": "Ashkenazic - Binder: No detours ",
+        "TYPE": "Esther",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "+4",
+        "KEY": "C Minor",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Version of traditional East European melody as annotated by Abraham Binder. This version implements none of the musical detours that Binder specifies for 18 verses."
+      },
+      {
+        "NAME": "Ashkenazic - Jacobson",
+        "TYPE": "Esther",
+        "ENCODING": "ASHKENAZ-JACOBSON",
+        "PITCHBEND": "+3",
+        "KEY": "F MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Version of traditional East European melody. Large set of musical detours."
+      },
+      {
+        "NAME": "Ashkenazic - Chabad",
+        "TYPE": "Esther",
+        "ENCODING": "ASHKENAZ-BINDER",
+        "PITCHBEND": "+6",
+        "KEY": "F MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Version of Esther as chanted by Rabbi Mordechai Shusterman z''l. This version features a relatively small number of musical detours."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "Esther",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "+4",
+        "KEY": "F MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Version of traditional East European melody as annotated by Pinchas Spiro. Cantor Spiro's Eichah melody was employed for verses using Eichah melody. The melodies for invitational phrases and where special melodies are used have been taken from Joshua Jacobson's version."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro: No Detours",
+        "TYPE": "Esther",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "+4",
+        "KEY": "F MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Version of traditional East European melody as annotated by Pinchas Spiro. For those interested in a version with no musical detours, this is Cantor Spiro's version, chanted throughout with the melody he annotated."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "Eichah",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "+4",
+        "KEY": "F MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "Traditional eastern European melody as annotated by Pinchas Spiro. This version features the special melody annotated by Cantor Spiro for chapter 3."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro:No detours",
+        "TYPE": "Eichah",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "+4",
+        "KEY": "F MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "False",
+        "DESCRIPTION": "Traditional eastern European melody as annotated by Pinchas Spiro. We have provided this version for those congregations that chant Eichah with no musical detours."
+      },
+      {
+        "NAME": "Ashkenazic - Spiro",
+        "TYPE": "Ruth-Koheles-ShirHashirim",
+        "ENCODING": "ASHKENAZ-SPIRO",
+        "PITCHBEND": "+4",
+        "KEY": "C MAJOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "Traditional melody for Ashkenazim of Polish-Lithuanian origin."
+      },
+      {
+        "ENCODING": "ASHKENAZ-ACADEMIC NAMES",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - Rosen/JTS",
+        "ASSIMILATE_PITCH": "FALSE",
+        "DESCRIPTION": "Traditional eastern European melody as taught at JTS.",
+        "KEY": "F MINOR",
+        "TYPE": "Eichah",
+        "ASSIMILATE_RHYTHM": "FALSE"
+      },
+      {
+        "ENCODING": "ASHKENAZ-JACOBSON",
+        "PITCHBEND": "0",
+        "NAME": "Ashkenazic - Esther Binder - JTS with Jacobson extras",
+        "TYPE": "Esther",
+        "DESCRIPTION": "Version of traditional East European melody as taught at JTS. With detours as annotated by Jacobson."
+      },
+      {
+        "NAME": "Ashkenazic - Rosowsky/JTS",
+        "TYPE": "Ruth-Koheles-ShirHashirim",
+        "PITCHBEND": "0",
+        "ENCODING": "ASHKENAZ-ACADEMIC NAMES",
+        "PREFER_FLATS": "FALSE",
+        "DESCRIPTION": "A version of East European melody as taught at JTS."
+      }
+    ]
+  },
+  "tropedef Tehillim.xml": {
+    "sha256": "96b7bad0432fca5c7fdd5921ed84925d0c69ed34fbdaf32dd38eb1fe1b959f20",
+    "bytes": 19861,
+    "parse_error": "junk after document element: line 2, column 2",
+    "parse_mode": "synthetic root around original fragment for inventory only",
+    "tags": {
+      "COMMENT": {
+        "count": 3,
+        "attributes": {}
+      },
+      "TROPEDEF": {
+        "count": 1,
+        "attributes": {
+          "NAME": {
+            "Sephardic - Syrian": 1
+          },
+          "TYPE": {
+            "Tehillim": 1
+          },
+          "ENCODING": {
+            "TAAMEI_EMET": 1
+          },
+          "TRUNCATE_EXTRA_UPBEATS": {
+            "TRUE": 1
+          },
+          "PITCHBEND": {
+            "0": 1
+          },
+          "KEY": {
+            "E MINOR": 1
+          },
+          "ASSIMILATE_PITCH": {
+            "False": 1
+          },
+          "ASSIMILATE_RHYTHM": {
+            "True": 1
+          },
+          "DESCRIPTION": {
+            "The standard melody of Spanish-Portuguese synagogues.": 1
+          }
+        }
+      },
+      "LESSON_NOTES": {
+        "count": 1,
+        "attributes": {
+          "NAME": {
+            "LESSON_NOTES": 1
+          }
+        }
+      },
+      "NOTE": {
+        "count": 215,
+        "attributes": {
+          "NAME": {
+            "TELISHA_GEDOLA": 1,
+            "AZLA_AND_GERESH": 1,
+            "DOUBLE_PASHTA_IN_TEVIR": 1,
+            "SEGOL_PHRASES": 1,
+            "MUNACH_IN_REVIA_PHRASES": 1,
+            "BASIC_ZAKEF_KATON_MELODY": 1,
+            "DOUBLE_PASHTA": 1,
+            "SOF_PASUK_MELODY": 1
+          },
+          "PITCH": {
+            "e": 20,
+            "f": 25,
+            "d": 46,
+            "g": 12,
+            "c": 1,
+            "C": 24,
+            "b": 21,
+            "a": 19,
+            "D": 18,
+            "E": 16,
+            "F": 3,
+            "f#": 1,
+            "": 1
+          },
+          "DURATION": {
+            "8": 84,
+            "4": 41,
+            "12": 5,
+            "2": 1,
+            "5": 3,
+            "6": 10,
+            "9": 57,
+            "3": 4,
+            "7": 1,
+            "": 1
+          },
+          "UPBEAT": {
+            "TRUE": 58
+          }
+        }
+      },
+      "TROPE": {
+        "count": 33,
+        "attributes": {
+          "NAME": {
+            "SILLUQ": 1,
+            "MERCHA": 1,
+            "OLEH": 1,
+            "MUNACH": 1,
+            "TIPCHA": 1,
+            "ETNACHTA": 1,
+            "DECHI": 1,
+            "REVIA": 1,
+            "YERACH_BEN-YOMO": 1,
+            "MAPACH": 1,
+            "ZARKA": 1,
+            "TZINNORIT": 1,
+            "PAZER": 1,
+            "SHALSHELET": 1,
+            "KADMA": 1,
+            "ILLUY": 1,
+            "SEGOL": 1,
+            "TELISHA_KETANA": 1,
+            "TELISHA_GEDOLA": 1,
+            "AZLA": 1,
+            "GERESH": 1,
+            "PASHTA": 1,
+            "DOUBLE_PASHTA": 1,
+            "MUNACH_LEGARMEH": 1,
+            "ZAKEF_KATON": 1,
+            "ZAKEF_GADOL": 1,
+            "GERSHAYIM": 1,
+            "DARGA": 1,
+            "TEVIR": 1,
+            "YETIV": 1,
+            "PESIK": 1,
+            "MERCHA_CHEFULAH": 1,
+            "KARNEI_FARAH": 1
+          },
+          "DISP": {
+            "SILLUQ": 1,
+            "Mercha": 1,
+            "Tarcha": 1,
+            "ATNACH": 1,
+            "Mehupach": 1,
+            "Pazer gadol": 1,
+            "Azla": 1,
+            "Segolta": 1,
+            "Talsha": 2,
+            "Gereesh": 2,
+            "KADMA": 1,
+            "Shofar Holech Pasek": 1,
+            "Shenei Gereesheen": 1
+          },
+          "IS": {
+            "GALGAL": 1
+          }
+        }
+      },
+      "CONTEXT": {
+        "count": 56,
+        "attributes": {
+          "DEFAULT": {
+            "TRUE": 33
+          },
+          "is": {
+            "not by itself and after any conjunctive other than tarcha munach": 1,
+            "Yored": 1
+          },
+          "AFTER": {
+            "DISJUNCTIVE": 1,
+            "MUNACH": 3,
+            "OLEH": 1,
+            "TIPCHA": 1,
+            "MUGRASH": 1,
+            "DOUBLE_PASHTA": 1,
+            "MAPACH": 1
+          },
+          "AFTER_AFTER": {
+            "TIPCHA": 1
+          },
+          "TROPE_GROUP": {
+            "REVIA": 2,
+            "xSOF_PASUK": 1,
+            "ETNACHTA": 1,
+            "SOF_PASUK": 1
+          },
+          "BEFORE": {
+            "SILLUQ": 2,
+            "ETNACHTA": 1,
+            "DECHI": 1,
+            "OLEH": 1,
+            "PAZER": 1,
+            "PESIK": 3,
+            "MUNACH": 1,
+            "TEVIR": 1
+          },
+          "IS": {
+            "REVIA GADOL": 1,
+            "REVIA MUGRASH": 1,
+            "REVIA KATON": 1
+          }
+        }
+      },
+      "NOTES": {
+        "count": 56,
+        "attributes": {}
+      }
+    },
+    "styles": [
+      {
+        "NAME": "Sephardic - Syrian",
+        "TYPE": "Tehillim",
+        "ENCODING": "TAAMEI_EMET",
+        "TRUNCATE_EXTRA_UPBEATS": "TRUE",
+        "PITCHBEND": "0",
+        "KEY": "E MINOR",
+        "ASSIMILATE_PITCH": "False",
+        "ASSIMILATE_RHYTHM": "True",
+        "DESCRIPTION": "The standard melody of Spanish-Portuguese synagogues."
+      }
+    ]
+  },
+  "tropenames3.xml": {
+    "sha256": "2add39227339e5dfc6ccc21aaffcd1609be7f00bfa2a56f1804f58b6a91e21ab",
+    "bytes": 60749,
+    "tags": {
+      "TROPENAMES": {
+        "count": 1,
+        "attributes": {
+          "NAME": {
+            "AZLA": 1
+          },
+          "VALUE": {
+            "AZLA": 1
+          },
+          "HEB_VALUE": {
+            ")AZ:LF63)": 1
+          },
+          "HEB_CHAR_VALUE": {
+            "D07DC5F8C5E2": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_VALUE": {
+            "AZLA LEGARMEH": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_HEB_VALUE": {
+            ")AZ:LF63)-L:GAR:M": 1
+          }
+        }
+      },
+      "TRADITION": {
+        "count": 16,
+        "attributes": {
+          "NAME": {
+            "ASHKENAZ-ACADEMIC NAMES": 1,
+            "ASHKENAZ-JACOBSON": 1,
+            "ASHKENAZ-SCHWARTZ": 1,
+            "ASHKENAZ-COMMON NAMES": 1,
+            "ASHKENAZ": 1,
+            "ASHKENAZ-BINDER": 1,
+            "ASHKENAZ-AVERY-BINDER": 1,
+            "ASHKENAZ-SPIRO": 1,
+            "ASHKENAZ-SPIRO-HAFTARAH": 1,
+            "SEPHARDIC": 1,
+            "SEPHARDIC_SPANISH_PORTUGUESE": 1,
+            "YERUSHALMI": 1,
+            "ITALIAN": 1,
+            "ASHKENAZ-WEISBERG": 1,
+            "ASHKENAZ-FEUER": 1,
+            "TAAMEI_EMET": 1
+          },
+          "COMMENT": {
+            "REVIA IS ACCENTED MILRA": 1
+          }
+        }
+      },
+      "CHR": {
+        "count": 509,
+        "attributes": {
+          "NAME": {
+            "SOF_PASUK": 15,
+            "ETNACHTA": 15,
+            "SEGOL": 14,
+            "SHALSHELET": 15,
+            "ZAKEF_KATON": 14,
+            "ZAKEF_GADOL": 14,
+            "MAYELA": 15,
+            "TIPCHA": 15,
+            "REVIA": 15,
+            "TEVIR": 14,
+            "ZARKA": 15,
+            "PASHTA": 15,
+            "DOUBLE_PASHTA": 15,
+            "YETIV": 14,
+            "AZLA": 15,
+            "GERESH": 15,
+            "GERSHAYIM": 14,
+            "PAZER": 15,
+            "TELISHA_GEDOLA": 14,
+            "KARNEI_FARAH": 14,
+            "MUNACH": 15,
+            "ZAKEF": 15,
+            "MUNACH_LEGARMEH": 15,
+            "MERCHA": 15,
+            "MERCHA_CHEFULAH": 14,
+            "MAPACH": 15,
+            "DARGA": 14,
+            "METIGA": 15,
+            "KADMA": 15,
+            "TELISHA_KETANA": 14,
+            "YERACH_BEN-YOMO": 15,
+            "PESIK": 15,
+            "SILLUQ": 15,
+            "METEG": 15,
+            "OLEH": 1,
+            "SHALSHELET_GEDOLAH": 1,
+            "REVIA_MUGRASH": 1,
+            "REVIA_KATAN": 1,
+            "REVIA_EOV": 1,
+            "TZINNORIT": 1,
+            "DECHI": 1,
+            "ILLUY": 1,
+            "AZLA_LEGARMEH": 1,
+            "MAPACH_LEGARMEH": 1
+          },
+          "VALUE": {
+            "SILLUQ": 15,
+            "ETNACHTA": 11,
+            "SEGOL": 11,
+            "SHALSHELET": 14,
+            "ZAKEF KATON": 8,
+            "ZAKEF GADOL": 13,
+            "TIPCHA": 20,
+            "REVIA": 9,
+            "TEVIR": 14,
+            "ZARKA": 14,
+            "PASHTA": 23,
+            "YETIV": 14,
+            "AZLA": 19,
+            "GERESH": 12,
+            "GERSHAYIM": 11,
+            "PAZER": 13,
+            "TELISHA GEDOLA": 9,
+            "KARNEI FARAH": 13,
+            "MUNACH": 22,
+            "MUNACH LEGARMEH": 11,
+            "MERCHA": 12,
+            "MERCHA CHEFULAH": 11,
+            "MAPACH": 11,
+            "DARGA": 14,
+            "KADMA": 24,
+            "TELISHA KETANA": 9,
+            "YERACH BEN YOMO": 4,
+            "PASEIK": 15,
+            "METEG": 15,
+            "MAYELA": 2,
+            "PAZER GADOL": 3,
+            "METIGA": 2,
+            "GALGAL": 2,
+            "SOF PASUK": 15,
+            "REVII": 6,
+            "KATON": 6,
+            "GADOL": 1,
+            "ZAKEF": 2,
+            "YERAKH BEN YOMO": 6,
+            "GEDOLA": 2,
+            "KETANA": 2,
+            "ATNAKH": 3,
+            "SEGOLTA": 3,
+            "TARCHA": 8,
+            "TREI KADMIN": 3,
+            "GERISH": 4,
+            "GERISHIN": 2,
+            "TALSHA [GEDOLA]": 2,
+            "SHOFAR HOLEICH": 6,
+            "SHOFAR HOLEICH PASEIK": 4,
+            "MA'ARIKH": 2,
+            "TREI TA'AMEI": 3,
+            "SHOFAR M'HUPAKH": 3,
+            "TALSHA": 3,
+            "YAREIKH-BEN-YOMO": 1,
+            "GEREISH": 3,
+            "YERAKH-BEN-YOMO": 1,
+            "SH'NEI GERISHIN": 1,
+            "TARSA": 1,
+            "MA'ARICH": 1,
+            "YERACH-BEN-YOMO": 1,
+            "OLEH-VEYORED": 1,
+            "ATNACH": 1,
+            "SHALSHELET GEDOLAH": 1,
+            "SHALSHELET KETANAH": 1,
+            "REVIA MUGRASH": 1,
+            "REVIA KATON": 1,
+            "REVIA GADOL": 1,
+            "TZINNOR": 1,
+            "TZINNORIT": 1,
+            "DECHI": 1,
+            "ILLUY": 1,
+            "AZLA LEGARMEH": 1,
+            "M'HUPACH LEGARMEH": 1,
+            "M'HUPACH": 1
+          },
+          "HEB_VALUE": {
+            "SIL.W.75Q00": 14,
+            ")ET:NAX:T.F92)": 11,
+            "SEG.OWL01": 11,
+            "$AL:$E65LET05": 14,
+            "ZF]-Q\"P-QF+O80N": 8,
+            "ZF]-Q\"P-G.FD85OWL": 13,
+            "+IP.:]-XF73)": 20,
+            "R:BI81Y(A": 8,
+            "T.:BI91YR": 14,
+            "ZAR:QF)02": 14,
+            "P.A$:+F)03": 12,
+            "P.A$:33+F)03": 11,
+            "10Y:TIYB": 14,
+            "W:)AZ:LF61)": 9,
+            "G\"61R\"$": 11,
+            "G.\"R:]-$AYI62YM": 11,
+            "P.FZ\"83R": 13,
+            "14T.:LIY$F35)-G:DOWLF44H": 9,
+            "QAR:N\"Y-PFRF84H": 13,
+            "MUN.A74X": 22,
+            "MUN.AX-L:GAR:M\"74YH05": 11,
+            "M\"R:]-KF71)": 12,
+            "M\"R:]-KF35)-K:PW.LF72H": 11,
+            "MAH:P.A70K:": 11,
+            "D.AR:G.F94)": 11,
+            "QAD:MF63)": 20,
+            "T.:LIY$F35)-Q:+AN.FH04": 9,
+            "YERAX-B.EN-YOWM93OW": 12,
+            "P.FS\"Q05": 15,
+            "": 15,
+            "MF)Y:LF73)": 2,
+            "G\"R\"61$": 1,
+            "P.F]-Z\"R-G.FD84OWL": 1,
+            "M:TIYGF63H": 2,
+            "G.ALG.A93L": 2,
+            ")AZ:LF61)": 1,
+            "SOWP-P.FS75W.Q00": 15,
+            "R:BIY(I81Y": 6,
+            "QF+O80N": 6,
+            "G.FD85OWL": 1,
+            "ZF]-Q\"74P": 2,
+            "14G:DOWLF44H": 2,
+            "Q:+AN.FH04": 2,
+            ")AT:NF92X": 4,
+            "SEG.OWLTF)01": 3,
+            "+AR:]-XF73)": 8,
+            "QAD:MF)03": 3,
+            "T.:R\"Y-QA33D:MIYN03": 3,
+            "G:RIY61$": 3,
+            "G:61RIY$": 4,
+            "$:N\"Y-G:RIY$I62YN": 2,
+            "P.F]-Z\"R-G.FD83OWL": 1,
+            "14T.AL:$A44)": 3,
+            "$OWPF]-R-HOWL\"74K:": 6,
+            "$OWPF]-R-HOWL\"K:]--P.FS\"74Q05": 4,
+            "MA):ARI71YK:": 3,
+            "T.:R\"Y-+A(:AM\"72Y": 1,
+            "$OWPF]-R-M:HUP.F70K:": 3,
+            "D.AR:GF94)": 3,
+            "QA63D:MF)": 1,
+            "T.AL:$A)04": 2,
+            "YAR\"X-B.EN-YOWM93OW": 1,
+            "G:RIY$I62YN": 1,
+            "T.:R\"Y-TA(:AM\"72Y": 2,
+            ")AZ:LF63(": 6,
+            "P.FZ\"R-G.FD83OWL": 1,
+            "T.AR:SA)04": 1,
+            "R:BIY(A81": 1,
+            "SIL.75W.Q00": 1,
+            "(OWLEH-W:YO60WR\"71D": 1,
+            "$AL:$ELET-G.:DOWLF65H05": 1,
+            "$AL:$ELET-Q:+AN.F65H": 1,
+            "R:BIY(A-11MUG:RF81$": 1,
+            "R:]+BIY(A-QF+O81N": 1,
+            "R:]+BIY(A-G.FDO81WL": 1,
+            "CIN.OWR02": 1,
+            "CIN.OWRI82YT": 1,
+            "13D.EXI35Y": 1,
+            "(IL.64W.Y": 1,
+            ")AZ:LF]-)-L:GAR:M\"63YH05": 1,
+            ")AZ:LF63)": 3,
+            "M:HUP.F35K:-L:GAR:M\"70YH05": 1,
+            "M:HUP.F70K:": 1
+          },
+          "HEB_CHAR_VALUE": {
+            "CFF7CD86ECC4F1": 15,
+            "E0B2C89CC0E7C7F0C0FAC6E0": 11,
+            "ECBFD7E2C6F1": 11,
+            "FAC6ECB6C6D0C0ECC7D0": 14,
+            "EFBDD7E8C8F7CEF3C5F7C8E6": 8,
+            "ECB9D7E3C883CEF3C5F7C8E6": 13,
+            "E0B1C8E7C096C4E8": 20,
+            "C7F2E9ABC4E1C0F8": 8,
+            "F8E9B8C4E1C0E8": 14,
+            "BEE0C8F7C0F8C7E6": 14,
+            "4720E0C8E8C0D0C796": 23,
+            "E1E9C4FAC0E9A7": 14,
+            "E07DC8ECC0E6C7E0": 11,
+            "D0C5F843C5E2": 14,
+            "EDE9AEC4E9C7D0C0F8C5E2": 12,
+            "F8A9C5E6C896": 14,
+            "E4B3C8ECD7E3C0E2CEE0C8D0E9C4ECC07BB3": 8,
+            "E4AAC8F8C8F4CEE9C5F0C0F8C7F7": 13,
+            "E7AFC7F086EE": 22,
+            "42E4E9C541EEC0F8C7E2C0ECCEE7C7F086EE": 11,
+            "E0B0C8EBC0F8C5EE": 12,
+            "E4BAC8EC86F4C0EBCEE0C8EBC0F8C5EE": 12,
+            "D4B5C796C0E4C7EE": 11,
+            "E0BBC8E2C0F8C7E3": 14,
+            "E0ACC8EEC0E3C7F7": 20,
+            "B420E4C8F0C7E8C0F7CEE0C8D0E9C4ECC07B": 8,
+            "86BCEE86E9CEEFC682CEE7C7F8C6E9": 12,
+            "FFF7C5F1C896": 15,
+            "": 15,
+            "E0B1C8ECC0E9E0C8EE": 2,
+            "D07DC5F8C5E2": 4,
+            "ECAAD7E3C883CEF8C5E6C896": 1,
+            "E4ACC8E2E9C4FAC0EE": 2,
+            "ECBCC783ECC783": 1,
+            "CFF7CD86F1C896CEF3D7F1": 15,
+            "E9ABC4F2E9C4E1C0F8": 2,
+            "EFBDD7E8C8F7": 6,
+            "ECB9D7E3C883": 1,
+            "F3AFC5F7C8E6": 2,
+            "E9C4F2E9ABC4E1C0F8": 4,
+            "E4B3C8ECD7E3C0E2B3": 2,
+            "B420E4C8F0C7E8C0F7": 2,
+            "E7B2C8F0C0FAC7E0": 4,
+            "BFE0C8FAECD7E2C6F1": 3,
+            "E0B1C8E7C0F8C7E8": 8,
+            "4720E0C8EEC0E3C7F7": 4,
+            "EFE9C4EEC0E347C7F7CEE9C5F8469C": 2,
+            "D07DE9C4F846E2": 1,
+            "EFE9AEC4D0E9C4F846E2CEE9C5F046D0": 2,
+            "ECA9D7E3C8E2CEF8C5E6C896": 1,
+            "E0B3C7D0C0ECC77BB3": 3,
+            "D4AFC5ECD7E4CEF8C8F4D7D0": 6,
+            "42F741C5F1C896CED4C5ECD7E4CEF8C8F4D7D0": 1,
+            "D4E9B0C4F8C2E0C7EE": 3,
+            "20E9BAC5EEC2F2C7E8CEE9C5F8467B": 1,
+            "D4B5C896CBE446EECEF8C8F4D7D0": 3,
+            "E0C8EEC0E3ACC7F7": 1,
+            "B420E0C7D0C0ECC77B": 2,
+            "86BCEE86E9CEEFC682CEE7C5F8C7E9": 1,
+            "EFE9C4EEC0E347C7F7CEE9C5F8467B": 1,
+            "42EAC5F1C896CEEA41C5ECD7E4CEF8C8F4D7D0": 2,
+            "F2ACC8ECC0E6C7E0": 6,
+            "4748484848EFE9C4EEC0E34847C7F7CEE9C5F8467B": 1,
+            "E0B3C7D0C0ECC77BB34848484848": 1,
+            "48FF4848F7AFC5F1C875CED4C5ECD7E4CEF8C8F4D7D0": 1,
+            "E9BAC5EEC2F2C7FACEE9C5F8467B": 1,
+            "ABC7F2E9C4E146F8": 1,
+            "E4B3C8ECD7E3C0E2CEE0C8D0E9C4ECC09CB3": 1,
+            "B420E4C8F0C7E8C0F7CEE0C8D0E9C4ECC09C": 1,
+            "E3B0C5F8D7DDE946E5CEE4C6ECD7F2": 1,
+            "FFE4B6C8ECD7E34663CEFAC6ECC6D0C0ECC7D0": 1,
+            "E4B6C871C7E846F7CEFAC6ECC6D0C0ECC7D0": 1,
+            "D0ABC8F8C0E2CBEE7D20CEC7F2E9C4E146F8": 1,
+            "EFABC9E8C8F7CEC7F2E9C4E146F8": 1,
+            "ECD7ABE3C863CEC7F2E9C4E146F8": 1,
+            "BEF8D771C4F6": 1,
+            "FAE9BEC4F8D771C4F6": 1,
+            "E9CDC4E7C664B1": 1,
+            "E966DE6DC4F2": 1,
+            "FFE4E9ACC5EEC0F8C7E246ECCEE0C8ECC0E6C7E0": 1,
+            "FFE4E9B5C5EEC0F8C7E246ECCED4C896CBE446EE": 1,
+            "D4B5C896CBE446EE": 1,
+            "ECBCC763ECC763": 1
+          },
+          "ON_ONE_WORD_BEFORE_ETNACHTA_VALUE": {
+            "MAYELA": 2
+          },
+          "ON_ONE_WORD_BEFORE_ETNACHTA_HEB_VALUE": {
+            "MF)Y:LF73)": 1,
+            "MF)Y:L73F)": 1
+          },
+          "ON_ONE_WORD_BEFORE_ETNACHTA_CHAR_VALUE": {
+            "E0B1C8ECC0E9E0C8EE": 2
+          },
+          "ON_ONE_WORD_BEFORE_SILLUQ_VALUE": {
+            "MAYELA": 2
+          },
+          "ON_ONE_WORD_BEFORE_SILLUQ_HEB_VALUE": {
+            "MF)Y:LF73)": 1,
+            "MF)Y:L73F)": 1
+          },
+          "ON_ONE_WORD_BEFORE_SILLUQ_CHAR_VALUE": {
+            "E0B1C8ECC0E9E0C8EE": 2
+          },
+          "ON_ONE_WORD_BEFORE_ZAKEF_KATON_VALUE": {
+            "METIGA": 2
+          },
+          "ON_ONE_WORD_BEFORE_ZAKEF_KATON_HEB_VALUE": {
+            "M:TIYGF63H": 2
+          },
+          "ON_ONE_WORD_BEFORE_ZAKEF_KATON_CHAR_VALUE": {
+            "E4ACC8E2E9C4FAC0EE": 2
+          },
+          "BEFORE_ZAKEF_KATON_VALUE": {
+            "ZAKEF": 1
+          },
+          "BEFORE_ZAKEF_GADOL_HEB_VALUE": {
+            "ZF]-Q\"74P": 1
+          },
+          "BEFORE_ZAKEF_GADOL_HEB_CHAR_VALUE": {
+            "F3C5F7C8E6": 1
+          },
+          "BEFORE_ZAKEF_GADOL_VALUE": {
+            "ZAKEF": 1
+          },
+          "BEFORE_ZAKEF_KATON_HEB_VALUE": {
+            "ZF]-Q\"74P": 1
+          },
+          "BEFORE_ZAKEF_KATON_HEB_CHAR_VALUE": {
+            "F3C5F7C8E6": 1
+          },
+          "BEFORE_AZLA_VALUE": {
+            "KADMA": 2
+          },
+          "BEFORE_AZLA_HEB_VALUE": {
+            "QAD:MF63)": 2
+          },
+          "BEFORE_AZLA_HEB_CHAR_VALUE": {
+            "E0ACC8EEC0E3C7F7": 2
+          },
+          "BEFORE_GERESH_VALUE": {
+            "KADMA": 2
+          },
+          "BEFORE_GERESH_HEB_VALUE": {
+            "QAD:MF63)": 2
+          },
+          "BEFORE_GERESH_HEB_CHAR_VALUE": {
+            "E0ACC8EEC0E3C7F7": 2
+          },
+          "ON_ONE_WORD_AFTER_YERACH_BEN-YOMO_VALUE": {
+            "OLEH": 1
+          },
+          "ON_ONE_WORD_AFTER_YERACH_BEN-YOMO_HEB_VALUE": {
+            "(OWLEH": 1
+          },
+          "ON_ONE_WORD_AFTER_YERACH_BEN-YOMO_HEB_CHAR_VALUE": {
+            "E4C6ECD7F2": 1
+          },
+          "ON_ONE_WORD_BEFORE_MERCHA_VALUE": {
+            " ": 1
+          },
+          "ON_ONE_WORD_BEFORE_MERCHA_HEB_VALUE": {
+            "": 1
+          },
+          "ON_ONE_WORD_BEFORE_MERCHA_HEB_CHAR_VALUE": {
+            "": 1
+          },
+          "DONE": {
+            "F": 4
+          },
+          "AFTER_OLEH_VALUE": {
+            "OLEH-VEYORED": 1
+          },
+          "AFTER_OLEH_HEB_VALUE": {
+            "(OWLEH-W:YO60WR\"71D": 1
+          },
+          "AFTER_OLEH_CHAR_VALUE": {
+            "E3B0C5F8D7DDE946E5CEE4C6ECD7F2": 1
+          },
+          "ON_ONE_WORD_AFTER_OLEH_VALUE": {
+            "OLEH-VEYORED": 1
+          },
+          "ON_ONE_WORD_AFTER_OLEH_HEB_VALUE": {
+            "(OWLEH-W:YO60WR\"71D": 1
+          },
+          "ON_ONE_WORD_AFTER_OLEH_HEB_CHAR_VALUE": {
+            "E3B0C5F8D7DDE946E5CEE4C6ECD7F2": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_VALUE": {
+            "SHALSHELET GEDOLAH": 1,
+            "AZLA LEGARMEH": 4,
+            "M'HUPACH LEGARMEH": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_HEB_VALUE": {
+            "$AL:$ELET-G.:DOWLF65H05": 1,
+            ")AZ:LF]-)-L:GAR:M\"63YH05": 1,
+            ")AZ:LF63)-L:GAR:M\"74YH05": 3,
+            "M:HUP.F35K:-L:GAR:M\"70YH05": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_HEB_CHAR_VALUE": {
+            "FFE4B6C8ECD7E34663CEFAC6ECC6D0C0ECC7D0": 1,
+            "FFE4E9ACC5EEC0F8C7E246ECCEE0C8ECC0E6C7E0": 1,
+            "E4ACC8E2E9C4FAC0EE": 1,
+            "FFE4E9B5C5EEC0F8C7E246ECCED4C896CBE446EE": 1
+          },
+          "ON_ONE_WORD_AFTER_MUGRASH_VALUE": {
+            "REVIA MUGRASH": 1
+          },
+          "ON_ONE_WORD_AFTER_MUGRASH_HEB_VALUE": {
+            "R:BIY(A-11MUG:RF81$": 1
+          },
+          "ON_ONE_WORD_AFTER_MUGRASH_HEB_CHAR_VALUE": {
+            "D0ABC8F8C0E2CBEE7D20CEC7F2E9C4E146F8": 1
+          },
+          "ON_ONE_WORD_AFTER_AFTER_MUGRASH_VALUE": {
+            "REVIA MUGRASH": 1
+          },
+          "ON_ONE_WORD_AFTER_AFTER_MUGRASH_HEB_VALUE": {
+            "R:BIY(A-11MUG:RF81$": 1
+          },
+          "ON_ONE_WORD_AFTER_AFTER_MUGRASH_HEB_CHAR_VALUE": {
+            "D0ABC8F8C0E2CBEE7D20CEC7F2E9C4E146F8": 1
+          },
+          "BEFORE_SILLUQ_VALUE": {
+            "REVIA": 1
+          },
+          "BEFORE_SILLUQ_HEB_VALUE": {
+            "R:]+BI81Y(A": 1
+          },
+          "BEFORE_SILLUQ_HEB_CHAR_VALUE": {
+            "C7F2E9ABC4E1C0F8": 1
+          },
+          "BEFORE_BEFORE_SILLUQ_VALUE": {
+            "REVIA": 1
+          },
+          "BEFORE_BEFORE_SILLUQ_HEB_VALUE": {
+            "R:]+BI81Y(A": 1
+          },
+          "BEFORE_BEFORE_SILLUQ_HEB_CHAR_VALUE": {
+            "C7F2E9ABC4E1C0F8": 1
+          },
+          "BEFORE_OLEH_VALUE": {
+            "REVIA KATAN": 1
+          },
+          "BEFORE_OLEH_HEB_VALUE": {
+            "R:]+BIY(A-QF+O81N": 1
+          },
+          "BEFORE_OLEH_HEB_CHAR_VALUE": {
+            "EFABC9E8C8F7CEC7F2E9C4E146F8": 1
+          },
+          "BEFORE_BEFORE_OLEH_VALUE": {
+            "REVIA KATAN": 1
+          },
+          "BEFORE_BEFORE_OLEH_HEB_VALUE": {
+            "R:]+BIY(A-QF+O81N": 1
+          },
+          "BEFORE_BEFORE_OLEH_HEB_CHAR_VALUE": {
+            "EFABC9E8C8F7CEC7F2E9C4E146F8": 1
+          },
+          "ON_ONE_WORD_BEFORE_PESIK_CHAR_VALUE": {
+            "E4ACC8E2E9C4FAC0EE": 2
+          },
+          "ON_ONE_WORD_BEFORE_REVIA_VALUE": {
+            "": 1
+          },
+          "ON_ONE_WORD_BEFORE_REVIA_HEB_VALUE": {
+            "M:TIYGF63H": 1
+          },
+          "ON_ONE_WORD_BEFORE_REVIA_HEB_CHAR_VALUE": {
+            "E4ACC8E2E9C4FAC0EE": 1
+          }
+        }
+      }
+    },
+    "styles": []
+  }
+}

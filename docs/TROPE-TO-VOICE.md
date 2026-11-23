@@ -1,0 +1,370 @@
+# TropeTrainer 6: from a reading to a DECtalk command
+
+This is the algorithm investigation for the web reimplementation. It connects
+the original XML formats, traced x86 routines, and a live Genesis command
+capture. It is **not yet a complete compatibility specification**: the reading
+blob layout, context-selection precedence, full phoneme rules, and a complete
+word-level capture remain unresolved. Those gaps are identified at their point
+in the pipeline rather than filled with plausible musical rules.
+
+Evidence applies to the saved v6 overlays used in [RE-codex-notes.md](RE-codex-notes.md).
+Addresses are virtual addresses in that dump layout, not portable offsets for
+arbitrary builds. The live capture was supplied by the Claude collaborator.
+[VOICE-TTS.md](VOICE-TTS.md) covers the native DLL boundary and playback setup.
+Where that earlier overview calls the pipeline fully specified or labels the
+captured integer as Hz, the narrower evidence qualifications here apply.
+
+The code dump `dump_overlay_a.bin` has SHA-256
+`2f2acb53a2d7d9c4e48a89cc74af3403e7151d7a1d7bc2ee0eb7864a3fbe6667`.
+Annotated evidence is retained for [GetPitchNumber](evidence/tts-pitchnumber.txt),
+[Dur2ms](evidence/tts-dur2ms.txt), and
+[Dur2Frac](evidence/tts-durationparse.txt). Linear disassembly may display
+exception metadata as instructions; use the traced control flow, not every
+line of the listing as executable code.
+
+## 1. The pipeline and its representations
+
+```mermaid
+flowchart LR
+  R[Reading data: words, syllables, trope assignments] --> C[Style and context selection]
+  X[XML melody definitions and naming tradition] --> C
+  C --> N[Ordered note events and phoneme-bearing elements]
+  N --> P[Note parsing and transposition]
+  N --> D[Duration decoding and tempo]
+  N --> H[Phoneme selection and vowel handling]
+  P --> F[Calc_DT_String]
+  D --> F
+  H --> F
+  F --> S[Voice header, brackets, rest tokens, index markers]
+  S --> L[US002.ttt L4: speak]
+```
+
+These are distinct formats. XML `DURATION="8"` is not eight milliseconds;
+an XML pitch token is not a frequency; an internal fixed-point note number
+is not the final integer written into DECtalk. A word with a multi-note trope
+also needs a syllable/phoneme allocation rule before it can be synthesized.
+
+## 2. Source data and file formats
+
+### Reading database
+
+`ProgramData/Kinnor Software/Trope Trainer/US004.ttt` is opened with
+EncryptionKey `DaLifneiMiAtt`. The filename setter call is `01ba7a69`;
+key construction and setter are `01ba7b1c..01ba7b71`.
+Database extraction is a separate workstream. **No successful US004 opening or
+`sqlite_master` result is included in this document.**
+
+The executable contains competing CREATE TABLE definitions. One `Readings`
+definition includes `Reading_WordDescs`, `Reading_WordTropes`,
+`Reading_WordPhonemes`, `Reading_Attribs`, `Reading_DText`, and `Reading_XLat`
+blobs, alongside book/chapter/verse/index columns. Another has `Reading_Text`,
+`Reading_Length`, alternate-reading fields, and translation fields. These are
+schema candidates, not proof of the installed database's actual tables or
+blob encoding. Do not assume that a blob is UTF-8, one byte per word, or a
+direct Unicode cantillation sequence.
+
+The app has methods named `GetPhonemes` (`01e378c5`) and `ProcTrope`
+(`01e995b0`), plus fields named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
+`iTropeGroup`, `sLeftTropeName`, `iLeftTropeSyllable`, `sRightTropeName`,
+`iRightTropeSyllable`, and extra-trope equivalents. This establishes a richer
+internal word/syllable model than one trope ID per word; the names alone do
+not define its serialization.
+
+### Melody and naming XML
+
+The checked installed files have the following shapes:
+
+| File | Observed structure |
+| --- | --- |
+| `tropedef.xml` | XML document with `TROPEDEFS` root; 67 styles, 2,301 TROPE nodes, 4,674 CONTEXT nodes |
+| `tropedef megillot.xml` | XML fragment with 11 TROPEDEF styles; no single document root |
+| `tropedef Tehillim.xml` | XML fragment with one TROPEDEF style; no single document root |
+| `tropenames3.xml` | TROPENAMES root, 16 TRADITION nodes and 509 CHR nodes |
+
+[The generated inventory](evidence/trope-xml-inventory.json) records hashes,
+sizes, every observed tag/attribute spelling, value frequencies, and all style
+attributes. Regenerate it with
+`python3 tools/inventory-trope-xml.py /path/to/Encodings`. The two fragments
+are wrapped in a synthetic root **only for inventory parsing**. This does not
+claim that the app loads them by the same mechanism.
+
+The main file's SHA-256 is
+`1952c2dd15c5dd93625022f78e6094027fe87c7b8e3b8a47b0bd71bcf3262c0b`.
+Its 17,042 NOTE nodes include lesson-note prose as well as musical notes;
+classify NOTE nodes by their parent path, not their tag alone.
+
+### TROPEDEF attributes
+
+| Attribute | Meaning and evidence limit |
+| --- | --- |
+| `NAME` | Style label; preserve verbatim, including whitespace |
+| `TYPE` | Reading category; main file includes Torah, Haftarah, HaftarahBlessing, TorahBlessing, HiHoliday |
+| `ENCODING` | Names a tradition, e.g. ASHKENAZ-COMMON NAMES; connects style with trope naming conventions, not a text byte encoding |
+| `DESCRIPTION` | Human-readable description |
+| `KEY` | Musical key text, e.g. F MAJOR, A MINOR, B- MAJOR; its complete effect on note spelling/transposition is not yet traced |
+| `PITCHBEND` | Integer read at `0225b671`; passed into melody processing `0227fd9d` |
+| `AUDIOPITCHBEND` | Integer read at `0225b48d`, stored to `0247d32f` at `0225b4e6..4eb`; added to final audio transposition |
+| `ASSIMILATE_PITCH` | Uppercased and compared with TRUE at `0225a99f..0225aa44`; passed into melody processing; exact assimilation rule pending |
+| `ASSIMILATE_RHYTHM` | Same Boolean parsing at `0225aa8b..0225ab30`; passed into melody processing; exact rhythm rule pending |
+| `PREFER_FLATS` | Read at `0225b540`; spelling preference by name, downstream effect not yet fully traced |
+| `ADJUST_HIGH_MILEIL_LAST_NOTE` | Observed TRUE/FALSE option; exact final-note adjustment pending |
+| `TRUNCATE_EXTRA_UPBEATS` | Observed TRUE option; truncation criterion/order pending |
+| `xPITCHBEND` | Observed spelling; do not silently alias it to PITCHBEND without evidence |
+
+The main file has no true ASSIMILATE_PITCH value, but does contain true
+ASSIMILATE_RHYTHM values. Absence of a true case in this file does not mean
+the pitch-assimilation code is absent or that other files behave identically.
+PITCHBEND and AUDIOPITCHBEND must remain separate parameters.
+
+### TROPE, CONTEXT, NOTES, and NOTE
+
+Each style contains named TROPE nodes, usually with several CONTEXT children.
+Each CONTEXT contains an ordered NOTES list. TROPE attributes are `NAME`,
+optional `DISP`, and, in Tehillim, `IS`. Display/alias semantics of DISP/IS
+have not been fully traced.
+
+The union of observed CONTEXT attributes is:
+
+| Group | Exact spellings |
+| --- | --- |
+| Default | `DEFAULT` |
+| Neighbors | `AFTER`, `BEFORE`, `AFTER_AFTER`, `BEFORE_BEFORE` |
+| Phrase membership | `TROPE_GROUP`, `TROPEGROUP` |
+| Word/stress | `ON_ONE_WORD`, `MONOSYLLABIC`, `MONOSYLLABLE`, `MILEIL` |
+| Reading boundaries | `END_OF_ALIYAH`, `END_OF_BOOK`, `END_OF_CHAPTER` |
+| Passage exceptions | `SONG_OF_MOSES`, `IN_CREATION_DAY`, `IN_JOURNEY`, `ATTRIB` |
+| Display/alias candidates | `DISP`, `IS`, `is` |
+
+The labels suggest their predicates, and the actual XML contains concrete
+neighbor/boundary variants. Matching precedence, conjunction rules, and
+fallback behavior are not yet established. In particular, preserve the
+different spellings rather than guessing they are aliases. Values such as
+`xxxDARGA` and `xTIPCHA` occur; their apparent disabling convention remains
+an inference, not a parser rule.
+
+Musical NOTE attributes are `PITCH`, `DURATION`, `UPBEAT`, `CONTINUE`, and
+`EXTRA`. PITCH/DURATION can be empty. UPBEAT is usually TRUE when present.
+CONTINUE and EXTRA are rare and cannot safely be discarded. Lesson NOTE
+nodes instead use `NAME` and contain prose. NOTES itself has no observed
+attributes.
+
+### Passage overrides, lesson notes, and names
+
+MELODY nodes under MELODIES carry `LOC` (e.g. GEN1:5), `TYPE` (`TIP` or
+`ATTRIB`), `VALUE`, `STARTWORD`, `ENDWORD`, and optional `TIP` text. Word
+bounds include 0 and 99 in the source; their sentinel/index semantics need
+verification. They are not automatically safe zero-based array bounds.
+The processing code explicitly reads these fields around
+`0228f546..02291782`, adding contextual attributes and messages.
+
+LESSON_NOTES has optional NAME; its NOTE/NAME entries contain explanations.
+Both COMMENT and Comment tags appear and must remain distinguishable during
+inventory. TROPENAMES/TRADITION/CHR provide naming/display conventions:
+CHR has NAME, VALUE, HEB_VALUE, HEB_CHAR_VALUE and numerous context-prefixed
+variants (e.g. ON_ONE_WORD_BEFORE_ETNACHTA_VALUE). The inventory lists every
+variant, including irregular CHAR_VALUE versus HEB_CHAR_VALUE spellings.
+Do not treat this naming file as the phonetic dictionary.
+
+## 3. From context to note events
+
+A concrete source example is Ashkenazic - Common Melody / Torah / PASHTA:
+
+| Context | Ordered notes (pitch, duration, flags) |
+| --- | --- |
+| DEFAULT=TRUE | `(g,8,UPBEAT=TRUE)`, `(C,6)`, `(a,8)` |
+| SONG_OF_MOSES=ChabadSongOfMosesZakefKaton | `(g,6,UPBEAT=TRUE)`, `(C,8)` |
+| AFTER=DOUBLE_PASHTA | `(a,8)` |
+
+This proves that the trope's melody depends on context and can contain
+multiple notes. The XML's own explanatory material describes doubled Pashta
+as distributing melody across the two marks. It does not by itself specify
+the executable's complete syllable allocation algorithm.
+
+`0227fd9d` receives the selected XML object, PITCHBEND, a numeric parameter
+initially 76 in this caller, and Boolean options including both assimilation
+flags. It is a large reading/melody processing routine, not just a pitch
+adder. Note attributes are read in paths around `0223289e` (DURATION) and
+`02233048` (PITCH), with further reads for other branches. DURATION is parsed
+numerically, modified by conditional arithmetic, and carried into the internal
+events. UPBEAT is read at `0224c6ca`. These paths still need full data-flow
+reconstruction before claiming exact assimilation, upbeat removal, or ties.
+
+## 4. Internal note grammar and final pitch
+
+`GetPitchNumber` at `018444ae` returns `base * 256 + fractional_modifier`.
+The final multiplication/addition is `01845c89..01845c9f`. Its note table is
+case-sensitive in intent: uppercase and lowercase name different registers.
+
+| Natural tokens | Base values |
+| --- | --- |
+| `C D E F G A B` | `72 74 76 77 79 81 83` |
+| `c d e f g a b` | `60 62 64 65 67 69 71` |
+| `3 4 5 6 7 1 2` | `48 50 52 53 55 57 59` |
+
+The table also recognizes sharp/flat alternatives such as A#/Bb, G#/Ab,
+and lowercase equivalents. Suffix `/` or `,` sets a modifier of -128;
+`x` or `+` sets +128; `%` strips the suffix with zero modifier. Thus these
+suffixes represent half-semitone changes in the fixed-point representation,
+not octave changes. XML also contains spellings such as `b-`, `e-`, `2-`;
+their normalization to the internal grammar is not yet fully mapped.
+An unknown token must not be silently accepted as a known note in a new
+implementation merely because the original routine has a zero-initialized
+fallback.
+
+`GetElementDTString` calls the parser at `0183f908`. For a non-rest event:
+
+```text
+N = GetPitchNumber(internal_note_token) / 256
+T = selection_adjustment + Val(pitch_control_text) + AUDIOPITCHBEND
+P = trunc_toward_zero(Round(13.75 * 2^((N + T - 9) / 12)) / 2)
+```
+
+The last operation is signed **integer division** by two, not a floating-point
+division. The runtime makes several single-precision intermediate stores;
+exact rounding parity at boundaries needs to reproduce those operations.
+The selected adjustment is +6 for indices 0/1, 0 for 2/3, -6 for 4, -12 for 5.
+The index is obtained through getter d0 and pitch text through getter d8;
+the mapping from those indices to named UI voices remains unverified.
+
+Evidence: fixed-point division `0183fd81`; transposition sum
+`0183fc39..0183fc5b`; exponent `0183fdf0..0183fe7b`; multiplication
+`0183fe8c..0183fea5`; Round `0183fedc`; integer division `0183ff21`.
+Helpers `017197d1` and `0171a0c9` call RuntimePow and RuntimeRound.
+The rest branch detects a zero parsed note and sets zero pitch.
+
+This is an exponential semitone-to-frequency-shaped conversion. The observed
+integer is definitively the DECtalk token argument. Whether the particular
+native engine interprets it directly in Hz still needs native documentation
+or an audio-frequency measurement; a captured integer alone cannot prove it.
+
+## 5. Duration decoding and tempo
+
+`Dur2ms` at `0183bf08` takes `(self, duration_string, bpm, multiplier)`:
+
+```text
+duration_ms = Round((60 / bpm) * D(duration_string) * multiplier * 1000)
+```
+
+`D` is vtable slot 17c, function `0185a78b`. It checks whether the string
+contains a dot, lowercases it and takes its first character. Its table is:
+
+| First character | D without dot | D with dot |
+| --- | ---: | ---: |
+| w or i | 1 | 1.5 |
+| h or j | 0.5 | 0.75 |
+| q or k | 0.25 | 0.375 |
+| e or l | 0.125 | 0.1875 |
+| s or m | 0.0625 | 0.09375 |
+| t or n | 0.03125 | 0.046875 |
+| f or o | 0.015625 | 0.0234375 |
+
+The method metadata names D `Dur2Frac`. Its inverse `Frac2Dur` is at
+`01887c69`: it maps the corresponding fractions back to the letter codes,
+including dotted variants. This confirms an internal musical-duration
+representation, but does not yet resolve which fraction is produced from
+each XML DURATION value after the context/stress adjustments.
+
+The analyzed caller uses multiplier 2 (`01840172..01840183`). Its bpm
+argument is derived from an event field (default 72 when zero), multiplied
+by global `0247d26f` and rounded. Do not assume the header's `[:rate 97]`
+is this bpm: the header rate and explicit note-duration calculations are
+different controls.
+
+For an internal `e` token, bpm=72, multiplier=2, the result is 208 ms;
+`e.` gives 312 ms. These are numeric examples of the traced helper, not
+claims about the captured word. The preceding XML-number-to-internal-code
+conversion remains an explicit gap. Feeding XML `"8"` straight into D
+would not implement this table.
+
+## 6. Phonemes and assembly
+
+The installed `dtalk_hb.dic` examined in this pass is **eight zero bytes**.
+It is not an available Hebrew-to-ARPABET lookup table. `[:lang he]` in a
+command and a filename are insufficient evidence that a full dictionary is
+present. `GetPhonemes` (`01e378c5`) and `ProcTrope` (`01e995b0`) are app-side
+entry points for further tracing; the complete Hebrew/phoneme mapping is
+not reconstructed here.
+
+`Calc_DT_String` (`0181a9c4`, slot 124) accepts a phoneme string, integer
+pitch, integer duration, several flags, and a secondary string. It has
+branches for phoneme/vowel tokens including `~gr_u`, `~gr_a`, `~sp_o`,
+`~iy`, `~sp_e`, `~uk_ey`, and `~ah`; it also handles variants such as OY,
+US_OY, EI, US_EY, AHY, AU. This is not a universal one-character Hebrew
+transliteration routine, and its language/voice alternatives cannot yet be
+replaced with a single ARPABET table.
+
+The positive-duration formatting block emits
+`phoneme<duration_ms,pitch>` at `0181df19..0181e047`.
+Other blocks emit `<0,pitch>` (`0181d591`, `0181daae`), so a zero duration
+in the live command is not evidence of a zero-length XML note. Rest/bracket
+paths emit strings such as `[_ <duration,>-]`; index markers and bracket
+management are handled by `GetElementDTString` (`0183c1af`, slot 140).
+This method also contains named-trope branches, not only generic note loops.
+
+The output includes voice/language settings, phoneme-mode controls, index
+markers, and bracketed phoneme material. Index numbers are synchronization
+identifiers; their complete mapping to word/syllable/highlight indices is
+still to be established. Do not equate marker 5 with word 5 merely from
+its value.
+
+## 7. Live Genesis evidence and worked arithmetic
+
+The collaborator captured this prefix at the native speak call during
+Genesis / B'reisheet Rishon playback:
+
+```text
+[:phon arpa on] [:volume set 99] [:index start 250]  [:name paul][:dv hs 105 gf 65] [:lang he] [:comma -40] [:period -140] [:volume att 70] [:rate 97][:mode reading on] [jh-][:index mark 5][B <0,147>A…
+```
+
+The ellipsis is debugger truncation, not literal input. The prefix confirms
+that these headers and the `<duration,pitch>` syntax reach the synth.
+It does not contain an entire word, the selected XML context, or the runtime
+N/T values.
+
+Here is an arithmetic consistency check, **not a reconstructed B'reisheet**:
+
+```text
+Assume N + T = 62.
+13.75 * 2^((62 - 9) / 12) = 293.6647679...
+Round(...) = 294
+294 integer-divided by 2 = 147
+Zero-duration phoneme branch -> B <0,147>
+```
+
+Multiple inputs can produce that sum: e.g. N=62,T=0 or N=61,T=1. The
+truncated capture does not distinguish them. A legitimate word-level worked
+example must provide the actual reading word/syllables, style/context,
+normalized note tokens, voice adjustment, pitch controls, tempo, and complete
+output string. Until those are captured, presenting this consistency check
+as the word's provenance would be inventing evidence.
+
+## 8. Native delivery and the remaining parity work
+
+`TropeTrainer6 Libs/US002.ttt` is a PE32 DLL (internal name dtUS.dll).
+App wrapper `DT_TextToSpeechSpeak` (`01f4a2d2`) dynamically loads export L4
+(RVA 1060) and calls it at `01f4a661` as `(handle, C_string, 1)`.
+Immediately before the call, the C-string pointer is `[esp+4]`; at native
+L4 entry it is `[esp+8]`. Startup/configuration and wave-output exports are
+listed in [VOICE-TTS.md](VOICE-TTS.md). They still require a tested standalone
+harness; generating plausible text does not establish successful synthesis.
+
+Capture the full C string to a file at the native boundary, rather than using
+the debugger's abbreviated printed value. Capture settings and internal
+note/phoneme elements at the same time. The collaborator observed that repeat
+playback can use cached wave audio without calling L4 again; choose an uncached
+reading or explicitly invalidate the cache through supported app behavior.
+
+The remaining compatibility requirements are concrete:
+
+1. Actual US004 schema, a decoded reading record, and blob/word/syllable layout.
+2. Context predicate precedence, alias handling, and passage-override indexing.
+3. PITCHBEND/KEY normalization, XML duration conversion, assimilation, upbeat
+   allocation/truncation, continuation/tie behavior, and stress adjustments.
+4. Full phoneme production and vowel-duration allocation for each pronunciation
+   setting, including behavior of the zero-duration consonant branches.
+5. An untruncated known-word fixture with runtime intermediate values and a
+   standalone replay test; frequency measurement to settle native pitch units.
+
+This document and the exhaustive inventory are the current evidence base for
+those steps. The numerical pitch and duration helpers are traced; the full
+reading-to-voice algorithm is not yet proven end to end.

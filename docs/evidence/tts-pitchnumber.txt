@@ -1,0 +1,1685 @@
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+018444ae <.data+0x2644ae>:
+ 18444ae:	55                   	push   ebp
+ 18444af:	8b ec                	mov    ebp,esp
+ 18444b1:	81 ec 60 03 00 00    	sub    esp,0x360
+ 18444b7:	53                   	push   ebx
+ 18444b8:	56                   	push   esi
+ 18444b9:	89 a5 a4 fc ff ff    	mov    DWORD PTR [ebp-0x35c],esp
+ 18444bf:	8b c5                	mov    eax,ebp
+ 18444c1:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 18444c4:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 18444c7:	8b c5                	mov    eax,ebp
+ 18444c9:	8b 40 0c             	mov    eax,DWORD PTR [eax+0xc]
+ 18444cc:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 18444cf:	33 c0                	xor    eax,eax
+ 18444d1:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 18444d4:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 18444d7:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 18444da:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 18444dd:	88 45 ce             	mov    BYTE PTR [ebp-0x32],al
+ 18444e0:	89 45 c4             	mov    DWORD PTR [ebp-0x3c],eax
+ 18444e3:	89 45 bc             	mov    DWORD PTR [ebp-0x44],eax
+ 18444e6:	88 45 ba             	mov    BYTE PTR [ebp-0x46],al
+ 18444e9:	89 45 b0             	mov    DWORD PTR [ebp-0x50],eax
+ 18444ec:	88 45 ae             	mov    BYTE PTR [ebp-0x52],al
+ 18444ef:	89 45 a4             	mov    DWORD PTR [ebp-0x5c],eax
+ 18444f2:	89 45 9c             	mov    DWORD PTR [ebp-0x64],eax
+ 18444f5:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 18444f8:	89 45 8c             	mov    DWORD PTR [ebp-0x74],eax
+ 18444fb:	88 45 8a             	mov    BYTE PTR [ebp-0x76],al
+ 18444fe:	89 45 80             	mov    DWORD PTR [ebp-0x80],eax
+ 1844501:	89 85 78 ff ff ff    	mov    DWORD PTR [ebp-0x88],eax
+ 1844507:	88 85 76 ff ff ff    	mov    BYTE PTR [ebp-0x8a],al
+ 184450d:	89 85 6c ff ff ff    	mov    DWORD PTR [ebp-0x94],eax
+ 1844513:	88 85 6a ff ff ff    	mov    BYTE PTR [ebp-0x96],al
+ 1844519:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 184451f:	89 85 58 ff ff ff    	mov    DWORD PTR [ebp-0xa8],eax
+ 1844525:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 184452b:	89 85 48 ff ff ff    	mov    DWORD PTR [ebp-0xb8],eax
+ 1844531:	88 85 46 ff ff ff    	mov    BYTE PTR [ebp-0xba],al
+ 1844537:	89 85 3c ff ff ff    	mov    DWORD PTR [ebp-0xc4],eax
+ 184453d:	89 85 34 ff ff ff    	mov    DWORD PTR [ebp-0xcc],eax
+ 1844543:	89 85 2c ff ff ff    	mov    DWORD PTR [ebp-0xd4],eax
+ 1844549:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 184454f:	89 85 1c ff ff ff    	mov    DWORD PTR [ebp-0xe4],eax
+ 1844555:	88 85 1a ff ff ff    	mov    BYTE PTR [ebp-0xe6],al
+ 184455b:	89 85 10 ff ff ff    	mov    DWORD PTR [ebp-0xf0],eax
+ 1844561:	88 85 0e ff ff ff    	mov    BYTE PTR [ebp-0xf2],al
+ 1844567:	89 85 04 ff ff ff    	mov    DWORD PTR [ebp-0xfc],eax
+ 184456d:	88 85 02 ff ff ff    	mov    BYTE PTR [ebp-0xfe],al
+ 1844573:	88 85 00 ff ff ff    	mov    BYTE PTR [ebp-0x100],al
+ 1844579:	89 85 f8 fe ff ff    	mov    DWORD PTR [ebp-0x108],eax
+ 184457f:	88 85 f6 fe ff ff    	mov    BYTE PTR [ebp-0x10a],al
+ 1844585:	89 85 ec fe ff ff    	mov    DWORD PTR [ebp-0x114],eax
+ 184458b:	88 85 ea fe ff ff    	mov    BYTE PTR [ebp-0x116],al
+ 1844591:	89 85 e0 fe ff ff    	mov    DWORD PTR [ebp-0x120],eax
+ 1844597:	88 85 de fe ff ff    	mov    BYTE PTR [ebp-0x122],al
+ 184459d:	88 85 dc fe ff ff    	mov    BYTE PTR [ebp-0x124],al
+ 18445a3:	89 85 d4 fe ff ff    	mov    DWORD PTR [ebp-0x12c],eax
+ 18445a9:	88 85 d2 fe ff ff    	mov    BYTE PTR [ebp-0x12e],al
+ 18445af:	89 85 c8 fe ff ff    	mov    DWORD PTR [ebp-0x138],eax
+ 18445b5:	88 85 c6 fe ff ff    	mov    BYTE PTR [ebp-0x13a],al
+ 18445bb:	89 85 bc fe ff ff    	mov    DWORD PTR [ebp-0x144],eax
+ 18445c1:	88 85 ba fe ff ff    	mov    BYTE PTR [ebp-0x146],al
+ 18445c7:	88 85 b8 fe ff ff    	mov    BYTE PTR [ebp-0x148],al
+ 18445cd:	89 85 b0 fe ff ff    	mov    DWORD PTR [ebp-0x150],eax
+ 18445d3:	88 85 ae fe ff ff    	mov    BYTE PTR [ebp-0x152],al
+ 18445d9:	89 85 a4 fe ff ff    	mov    DWORD PTR [ebp-0x15c],eax
+ 18445df:	88 85 a2 fe ff ff    	mov    BYTE PTR [ebp-0x15e],al
+ 18445e5:	89 85 98 fe ff ff    	mov    DWORD PTR [ebp-0x168],eax
+ 18445eb:	88 85 96 fe ff ff    	mov    BYTE PTR [ebp-0x16a],al
+ 18445f1:	89 85 8c fe ff ff    	mov    DWORD PTR [ebp-0x174],eax
+ 18445f7:	88 85 8a fe ff ff    	mov    BYTE PTR [ebp-0x176],al
+ 18445fd:	88 85 88 fe ff ff    	mov    BYTE PTR [ebp-0x178],al
+ 1844603:	89 85 80 fe ff ff    	mov    DWORD PTR [ebp-0x180],eax
+ 1844609:	88 85 7e fe ff ff    	mov    BYTE PTR [ebp-0x182],al
+ 184460f:	89 85 74 fe ff ff    	mov    DWORD PTR [ebp-0x18c],eax
+ 1844615:	88 85 72 fe ff ff    	mov    BYTE PTR [ebp-0x18e],al
+ 184461b:	89 85 68 fe ff ff    	mov    DWORD PTR [ebp-0x198],eax
+ 1844621:	88 85 66 fe ff ff    	mov    BYTE PTR [ebp-0x19a],al
+ 1844627:	88 85 64 fe ff ff    	mov    BYTE PTR [ebp-0x19c],al
+ 184462d:	89 85 5c fe ff ff    	mov    DWORD PTR [ebp-0x1a4],eax
+ 1844633:	88 85 5a fe ff ff    	mov    BYTE PTR [ebp-0x1a6],al
+ 1844639:	89 85 50 fe ff ff    	mov    DWORD PTR [ebp-0x1b0],eax
+ 184463f:	88 85 4e fe ff ff    	mov    BYTE PTR [ebp-0x1b2],al
+ 1844645:	89 85 44 fe ff ff    	mov    DWORD PTR [ebp-0x1bc],eax
+ 184464b:	88 85 42 fe ff ff    	mov    BYTE PTR [ebp-0x1be],al
+ 1844651:	89 85 38 fe ff ff    	mov    DWORD PTR [ebp-0x1c8],eax
+ 1844657:	88 85 36 fe ff ff    	mov    BYTE PTR [ebp-0x1ca],al
+ 184465d:	88 85 34 fe ff ff    	mov    BYTE PTR [ebp-0x1cc],al
+ 1844663:	89 85 2c fe ff ff    	mov    DWORD PTR [ebp-0x1d4],eax
+ 1844669:	88 85 2a fe ff ff    	mov    BYTE PTR [ebp-0x1d6],al
+ 184466f:	89 85 20 fe ff ff    	mov    DWORD PTR [ebp-0x1e0],eax
+ 1844675:	88 85 1e fe ff ff    	mov    BYTE PTR [ebp-0x1e2],al
+ 184467b:	89 85 14 fe ff ff    	mov    DWORD PTR [ebp-0x1ec],eax
+ 1844681:	88 85 12 fe ff ff    	mov    BYTE PTR [ebp-0x1ee],al
+ 1844687:	88 85 10 fe ff ff    	mov    BYTE PTR [ebp-0x1f0],al
+ 184468d:	89 85 08 fe ff ff    	mov    DWORD PTR [ebp-0x1f8],eax
+ 1844693:	88 85 06 fe ff ff    	mov    BYTE PTR [ebp-0x1fa],al
+ 1844699:	89 85 fc fd ff ff    	mov    DWORD PTR [ebp-0x204],eax
+ 184469f:	88 85 fa fd ff ff    	mov    BYTE PTR [ebp-0x206],al
+ 18446a5:	89 85 f0 fd ff ff    	mov    DWORD PTR [ebp-0x210],eax
+ 18446ab:	88 85 ee fd ff ff    	mov    BYTE PTR [ebp-0x212],al
+ 18446b1:	88 85 ec fd ff ff    	mov    BYTE PTR [ebp-0x214],al
+ 18446b7:	89 85 e4 fd ff ff    	mov    DWORD PTR [ebp-0x21c],eax
+ 18446bd:	88 85 e2 fd ff ff    	mov    BYTE PTR [ebp-0x21e],al
+ 18446c3:	89 85 d8 fd ff ff    	mov    DWORD PTR [ebp-0x228],eax
+ 18446c9:	88 85 d6 fd ff ff    	mov    BYTE PTR [ebp-0x22a],al
+ 18446cf:	89 85 cc fd ff ff    	mov    DWORD PTR [ebp-0x234],eax
+ 18446d5:	88 85 ca fd ff ff    	mov    BYTE PTR [ebp-0x236],al
+ 18446db:	89 85 c0 fd ff ff    	mov    DWORD PTR [ebp-0x240],eax
+ 18446e1:	88 85 be fd ff ff    	mov    BYTE PTR [ebp-0x242],al
+ 18446e7:	88 85 bc fd ff ff    	mov    BYTE PTR [ebp-0x244],al
+ 18446ed:	89 85 b4 fd ff ff    	mov    DWORD PTR [ebp-0x24c],eax
+ 18446f3:	88 85 b2 fd ff ff    	mov    BYTE PTR [ebp-0x24e],al
+ 18446f9:	89 85 a8 fd ff ff    	mov    DWORD PTR [ebp-0x258],eax
+ 18446ff:	88 85 a6 fd ff ff    	mov    BYTE PTR [ebp-0x25a],al
+ 1844705:	89 85 9c fd ff ff    	mov    DWORD PTR [ebp-0x264],eax
+ 184470b:	88 85 9a fd ff ff    	mov    BYTE PTR [ebp-0x266],al
+ 1844711:	88 85 98 fd ff ff    	mov    BYTE PTR [ebp-0x268],al
+ 1844717:	89 85 90 fd ff ff    	mov    DWORD PTR [ebp-0x270],eax
+ 184471d:	88 85 8e fd ff ff    	mov    BYTE PTR [ebp-0x272],al
+ 1844723:	89 85 84 fd ff ff    	mov    DWORD PTR [ebp-0x27c],eax
+ 1844729:	88 85 82 fd ff ff    	mov    BYTE PTR [ebp-0x27e],al
+ 184472f:	89 85 78 fd ff ff    	mov    DWORD PTR [ebp-0x288],eax
+ 1844735:	88 85 76 fd ff ff    	mov    BYTE PTR [ebp-0x28a],al
+ 184473b:	89 85 6c fd ff ff    	mov    DWORD PTR [ebp-0x294],eax
+ 1844741:	88 85 6a fd ff ff    	mov    BYTE PTR [ebp-0x296],al
+ 1844747:	88 85 68 fd ff ff    	mov    BYTE PTR [ebp-0x298],al
+ 184474d:	89 85 60 fd ff ff    	mov    DWORD PTR [ebp-0x2a0],eax
+ 1844753:	88 85 5e fd ff ff    	mov    BYTE PTR [ebp-0x2a2],al
+ 1844759:	89 85 54 fd ff ff    	mov    DWORD PTR [ebp-0x2ac],eax
+ 184475f:	88 85 52 fd ff ff    	mov    BYTE PTR [ebp-0x2ae],al
+ 1844765:	89 85 48 fd ff ff    	mov    DWORD PTR [ebp-0x2b8],eax
+ 184476b:	88 85 46 fd ff ff    	mov    BYTE PTR [ebp-0x2ba],al
+ 1844771:	88 85 44 fd ff ff    	mov    BYTE PTR [ebp-0x2bc],al
+ 1844777:	89 85 3c fd ff ff    	mov    DWORD PTR [ebp-0x2c4],eax
+ 184477d:	88 85 3a fd ff ff    	mov    BYTE PTR [ebp-0x2c6],al
+ 1844783:	89 85 30 fd ff ff    	mov    DWORD PTR [ebp-0x2d0],eax
+ 1844789:	88 85 2e fd ff ff    	mov    BYTE PTR [ebp-0x2d2],al
+ 184478f:	89 85 24 fd ff ff    	mov    DWORD PTR [ebp-0x2dc],eax
+ 1844795:	88 85 22 fd ff ff    	mov    BYTE PTR [ebp-0x2de],al
+ 184479b:	88 85 20 fd ff ff    	mov    BYTE PTR [ebp-0x2e0],al
+ 18447a1:	89 85 18 fd ff ff    	mov    DWORD PTR [ebp-0x2e8],eax
+ 18447a7:	88 85 16 fd ff ff    	mov    BYTE PTR [ebp-0x2ea],al
+ 18447ad:	89 85 0c fd ff ff    	mov    DWORD PTR [ebp-0x2f4],eax
+ 18447b3:	88 85 0a fd ff ff    	mov    BYTE PTR [ebp-0x2f6],al
+ 18447b9:	89 85 00 fd ff ff    	mov    DWORD PTR [ebp-0x300],eax
+ 18447bf:	88 85 fe fc ff ff    	mov    BYTE PTR [ebp-0x302],al
+ 18447c5:	89 85 f4 fc ff ff    	mov    DWORD PTR [ebp-0x30c],eax
+ 18447cb:	88 85 f2 fc ff ff    	mov    BYTE PTR [ebp-0x30e],al
+ 18447d1:	88 85 f0 fc ff ff    	mov    BYTE PTR [ebp-0x310],al
+ 18447d7:	89 85 e8 fc ff ff    	mov    DWORD PTR [ebp-0x318],eax
+ 18447dd:	88 85 e6 fc ff ff    	mov    BYTE PTR [ebp-0x31a],al
+ 18447e3:	89 85 dc fc ff ff    	mov    DWORD PTR [ebp-0x324],eax
+ 18447e9:	88 85 da fc ff ff    	mov    BYTE PTR [ebp-0x326],al
+ 18447ef:	89 85 d0 fc ff ff    	mov    DWORD PTR [ebp-0x330],eax
+ 18447f5:	88 85 ce fc ff ff    	mov    BYTE PTR [ebp-0x332],al
+ 18447fb:	88 85 cc fc ff ff    	mov    BYTE PTR [ebp-0x334],al
+ 1844801:	89 85 c4 fc ff ff    	mov    DWORD PTR [ebp-0x33c],eax
+ 1844807:	88 85 c2 fc ff ff    	mov    BYTE PTR [ebp-0x33e],al
+ 184480d:	89 85 b8 fc ff ff    	mov    DWORD PTR [ebp-0x348],eax
+ 1844813:	89 85 b0 fc ff ff    	mov    DWORD PTR [ebp-0x350],eax
+ 1844819:	50                   	push   eax
+ 184481a:	50                   	push   eax
+ 184481b:	50                   	push   eax
+ 184481c:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 184481f:	e8 ec 11 47 74       	call   0x75cb5a10 <RuntimeLockArray,RuntimeLockObject>
+ 1844824:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184482a:	50                   	push   eax
+ 184482b:	50                   	push   eax
+ 184482c:	50                   	push   eax
+ 184482d:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844830:	e8 2b 12 47 74       	call   0x75cb5a60 <RuntimeLockString>
+ 1844835:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184483b:	e8 a0 d2 56 74       	call   0x75db1ae0 <RuntimeStackCheck>
+ 1844840:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844846:	50                   	push   eax
+ 1844847:	50                   	push   eax
+ 1844848:	50                   	push   eax
+ 1844849:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 184484c:	e8 2f 12 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844851:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844857:	33 c0                	xor    eax,eax
+ 1844859:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 184485c:	50                   	push   eax
+ 184485d:	50                   	push   eax
+ 184485e:	68 01 00 00 00       	push   0x1
+ 1844863:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844866:	e8 2c 56 ed ff       	call   0x1719e97
+ 184486b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844871:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1844874:	50                   	push   eax
+ 1844875:	50                   	push   eax
+ 1844876:	68 f0 90 3c 02       	push   0x23c90f0 STRING b'/'
+ 184487b:	50                   	push   eax
+ 184487c:	e8 9f 42 46 74       	call   0x75ca8b20 <RuntimeStringCompare>
+ 1844881:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844887:	89 45 c4             	mov    DWORD PTR [ebp-0x3c],eax
+ 184488a:	33 c9                	xor    ecx,ecx
+ 184488c:	3b c1                	cmp    eax,ecx
+ 184488e:	0f 94 c2             	sete   dl
+ 1844891:	83 e2 01             	and    edx,0x1
+ 1844894:	88 55 ce             	mov    BYTE PTR [ebp-0x32],dl
+ 1844897:	33 db                	xor    ebx,ebx
+ 1844899:	3b d3                	cmp    edx,ebx
+ 184489b:	0f 85 63 00 00 00    	jne    0x1844904
+ 18448a1:	50                   	push   eax
+ 18448a2:	50                   	push   eax
+ 18448a3:	50                   	push   eax
+ 18448a4:	ff 75 bc             	push   DWORD PTR [ebp-0x44]
+ 18448a7:	e8 d4 11 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 18448ac:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18448b2:	33 c0                	xor    eax,eax
+ 18448b4:	89 45 bc             	mov    DWORD PTR [ebp-0x44],eax
+ 18448b7:	50                   	push   eax
+ 18448b8:	50                   	push   eax
+ 18448b9:	68 01 00 00 00       	push   0x1
+ 18448be:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18448c1:	e8 d1 55 ed ff       	call   0x1719e97
+ 18448c6:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18448cc:	89 45 bc             	mov    DWORD PTR [ebp-0x44],eax
+ 18448cf:	50                   	push   eax
+ 18448d0:	50                   	push   eax
+ 18448d1:	68 e4 15 3c 02       	push   0x23c15e4 STRING b','
+ 18448d6:	50                   	push   eax
+ 18448d7:	e8 44 42 46 74       	call   0x75ca8b20 <RuntimeStringCompare>
+ 18448dc:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18448e2:	89 45 b0             	mov    DWORD PTR [ebp-0x50],eax
+ 18448e5:	33 c9                	xor    ecx,ecx
+ 18448e7:	3b c1                	cmp    eax,ecx
+ 18448e9:	0f 94 c2             	sete   dl
+ 18448ec:	83 e2 01             	and    edx,0x1
+ 18448ef:	88 55 ba             	mov    BYTE PTR [ebp-0x46],dl
+ 18448f2:	33 db                	xor    ebx,ebx
+ 18448f4:	3b d3                	cmp    edx,ebx
+ 18448f6:	0f 85 08 00 00 00    	jne    0x1844904
+ 18448fc:	88 5d ae             	mov    BYTE PTR [ebp-0x52],bl
+ 18448ff:	e9 08 00 00 00       	jmp    0x184490c
+ 1844904:	b8 01 00 00 00       	mov    eax,0x1
+ 1844909:	88 45 ae             	mov    BYTE PTR [ebp-0x52],al
+ 184490c:	50                   	push   eax
+ 184490d:	50                   	push   eax
+ 184490e:	50                   	push   eax
+ 184490f:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1844912:	e8 69 11 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844917:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184491d:	33 c0                	xor    eax,eax
+ 184491f:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1844922:	50                   	push   eax
+ 1844923:	50                   	push   eax
+ 1844924:	50                   	push   eax
+ 1844925:	ff 75 bc             	push   DWORD PTR [ebp-0x44]
+ 1844928:	e8 53 11 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 184492d:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844933:	33 c0                	xor    eax,eax
+ 1844935:	89 45 bc             	mov    DWORD PTR [ebp-0x44],eax
+ 1844938:	8a 4d ae             	mov    cl,BYTE PTR [ebp-0x52]
+ 184493b:	83 f9 00             	cmp    ecx,0x0
+ 184493e:	83 e1 01             	and    ecx,0x1
+ 1844941:	33 d2                	xor    edx,edx
+ 1844943:	3b ca                	cmp    ecx,edx
+ 1844945:	0f 84 a0 00 00 00    	je     0x18449eb
+ 184494b:	89 45 a4             	mov    DWORD PTR [ebp-0x5c],eax
+ 184494e:	89 45 9c             	mov    DWORD PTR [ebp-0x64],eax
+ 1844951:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 1844954:	bb 80 ff ff ff       	mov    ebx,0xffffff80
+ 1844959:	89 5d e0             	mov    DWORD PTR [ebp-0x20],ebx
+ 184495c:	50                   	push   eax
+ 184495d:	50                   	push   eax
+ 184495e:	50                   	push   eax
+ 184495f:	50                   	push   eax
+ 1844960:	e8 1b 11 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844965:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184496b:	33 c0                	xor    eax,eax
+ 184496d:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 1844970:	50                   	push   eax
+ 1844971:	50                   	push   eax
+ 1844972:	50                   	push   eax
+ 1844973:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844976:	e8 1f 3f ed ff       	call   0x171889a
+ 184497b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844981:	89 45 a4             	mov    DWORD PTR [ebp-0x5c],eax
+ 1844984:	b9 01 00 00 00       	mov    ecx,0x1
+ 1844989:	2b c1                	sub    eax,ecx
+ 184498b:	89 45 9c             	mov    DWORD PTR [ebp-0x64],eax
+ 184498e:	50                   	push   eax
+ 184498f:	50                   	push   eax
+ 1844990:	50                   	push   eax
+ 1844991:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844994:	e8 1f 3c ed ff       	call   0x17185b8
+ 1844999:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184499f:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 18449a2:	50                   	push   eax
+ 18449a3:	50                   	push   eax
+ 18449a4:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18449a7:	50                   	push   eax
+ 18449a8:	e8 73 b8 56 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 18449ad:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18449b3:	33 c0                	xor    eax,eax
+ 18449b5:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 18449b8:	8b 4d 94             	mov    ecx,DWORD PTR [ebp-0x6c]
+ 18449bb:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 18449be:	50                   	push   eax
+ 18449bf:	50                   	push   eax
+ 18449c0:	50                   	push   eax
+ 18449c1:	51                   	push   ecx
+ 18449c2:	e8 b9 10 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 18449c7:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18449cd:	33 c0                	xor    eax,eax
+ 18449cf:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 18449d2:	50                   	push   eax
+ 18449d3:	50                   	push   eax
+ 18449d4:	50                   	push   eax
+ 18449d5:	50                   	push   eax
+ 18449d6:	e8 a5 10 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 18449db:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18449e1:	33 c0                	xor    eax,eax
+ 18449e3:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 18449e6:	e9 db 02 00 00       	jmp    0x1844cc6
+ 18449eb:	50                   	push   eax
+ 18449ec:	50                   	push   eax
+ 18449ed:	50                   	push   eax
+ 18449ee:	ff 75 8c             	push   DWORD PTR [ebp-0x74]
+ 18449f1:	e8 8a 10 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 18449f6:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18449fc:	33 c0                	xor    eax,eax
+ 18449fe:	89 45 8c             	mov    DWORD PTR [ebp-0x74],eax
+ 1844a01:	50                   	push   eax
+ 1844a02:	50                   	push   eax
+ 1844a03:	68 01 00 00 00       	push   0x1
+ 1844a08:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844a0b:	e8 87 54 ed ff       	call   0x1719e97
+ 1844a10:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844a16:	89 45 8c             	mov    DWORD PTR [ebp-0x74],eax
+ 1844a19:	50                   	push   eax
+ 1844a1a:	50                   	push   eax
+ 1844a1b:	68 2c 12 3c 02       	push   0x23c122c STRING b'x'
+ 1844a20:	50                   	push   eax
+ 1844a21:	e8 fa 40 46 74       	call   0x75ca8b20 <RuntimeStringCompare>
+ 1844a26:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844a2c:	89 45 80             	mov    DWORD PTR [ebp-0x80],eax
+ 1844a2f:	33 c9                	xor    ecx,ecx
+ 1844a31:	3b c1                	cmp    eax,ecx
+ 1844a33:	0f 94 c2             	sete   dl
+ 1844a36:	83 e2 01             	and    edx,0x1
+ 1844a39:	88 55 8a             	mov    BYTE PTR [ebp-0x76],dl
+ 1844a3c:	33 db                	xor    ebx,ebx
+ 1844a3e:	3b d3                	cmp    edx,ebx
+ 1844a40:	0f 85 75 00 00 00    	jne    0x1844abb
+ 1844a46:	50                   	push   eax
+ 1844a47:	50                   	push   eax
+ 1844a48:	50                   	push   eax
+ 1844a49:	ff b5 78 ff ff ff    	push   DWORD PTR [ebp-0x88]
+ 1844a4f:	e8 2c 10 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844a54:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844a5a:	33 c0                	xor    eax,eax
+ 1844a5c:	89 85 78 ff ff ff    	mov    DWORD PTR [ebp-0x88],eax
+ 1844a62:	50                   	push   eax
+ 1844a63:	50                   	push   eax
+ 1844a64:	68 01 00 00 00       	push   0x1
+ 1844a69:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844a6c:	e8 26 54 ed ff       	call   0x1719e97
+ 1844a71:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844a77:	89 85 78 ff ff ff    	mov    DWORD PTR [ebp-0x88],eax
+ 1844a7d:	50                   	push   eax
+ 1844a7e:	50                   	push   eax
+ 1844a7f:	68 c0 93 3c 02       	push   0x23c93c0 STRING b'+'
+ 1844a84:	50                   	push   eax
+ 1844a85:	e8 96 40 46 74       	call   0x75ca8b20 <RuntimeStringCompare>
+ 1844a8a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844a90:	89 85 6c ff ff ff    	mov    DWORD PTR [ebp-0x94],eax
+ 1844a96:	33 c9                	xor    ecx,ecx
+ 1844a98:	3b c1                	cmp    eax,ecx
+ 1844a9a:	0f 94 c2             	sete   dl
+ 1844a9d:	83 e2 01             	and    edx,0x1
+ 1844aa0:	88 95 76 ff ff ff    	mov    BYTE PTR [ebp-0x8a],dl
+ 1844aa6:	33 db                	xor    ebx,ebx
+ 1844aa8:	3b d3                	cmp    edx,ebx
+ 1844aaa:	0f 85 0b 00 00 00    	jne    0x1844abb
+ 1844ab0:	88 9d 6a ff ff ff    	mov    BYTE PTR [ebp-0x96],bl
+ 1844ab6:	e9 0b 00 00 00       	jmp    0x1844ac6
+ 1844abb:	b8 01 00 00 00       	mov    eax,0x1
+ 1844ac0:	88 85 6a ff ff ff    	mov    BYTE PTR [ebp-0x96],al
+ 1844ac6:	8a 85 6a ff ff ff    	mov    al,BYTE PTR [ebp-0x96]
+ 1844acc:	83 f8 00             	cmp    eax,0x0
+ 1844acf:	83 e0 01             	and    eax,0x1
+ 1844ad2:	33 c9                	xor    ecx,ecx
+ 1844ad4:	3b c1                	cmp    eax,ecx
+ 1844ad6:	0f 84 c0 00 00 00    	je     0x1844b9c
+ 1844adc:	33 d2                	xor    edx,edx
+ 1844ade:	89 95 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],edx
+ 1844ae4:	89 95 58 ff ff ff    	mov    DWORD PTR [ebp-0xa8],edx
+ 1844aea:	89 95 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],edx
+ 1844af0:	bb 80 00 00 00       	mov    ebx,0x80
+ 1844af5:	89 5d e0             	mov    DWORD PTR [ebp-0x20],ebx
+ 1844af8:	50                   	push   eax
+ 1844af9:	50                   	push   eax
+ 1844afa:	50                   	push   eax
+ 1844afb:	52                   	push   edx
+ 1844afc:	e8 7f 0f 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844b01:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b07:	33 c0                	xor    eax,eax
+ 1844b09:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 1844b0f:	50                   	push   eax
+ 1844b10:	50                   	push   eax
+ 1844b11:	50                   	push   eax
+ 1844b12:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844b15:	e8 80 3d ed ff       	call   0x171889a
+ 1844b1a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b20:	89 85 60 ff ff ff    	mov    DWORD PTR [ebp-0xa0],eax
+ 1844b26:	b9 01 00 00 00       	mov    ecx,0x1
+ 1844b2b:	2b c1                	sub    eax,ecx
+ 1844b2d:	89 85 58 ff ff ff    	mov    DWORD PTR [ebp-0xa8],eax
+ 1844b33:	50                   	push   eax
+ 1844b34:	50                   	push   eax
+ 1844b35:	50                   	push   eax
+ 1844b36:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844b39:	e8 7a 3a ed ff       	call   0x17185b8
+ 1844b3e:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b44:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 1844b4a:	50                   	push   eax
+ 1844b4b:	50                   	push   eax
+ 1844b4c:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844b4f:	50                   	push   eax
+ 1844b50:	e8 cb b6 56 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1844b55:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b5b:	33 c0                	xor    eax,eax
+ 1844b5d:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 1844b60:	8b 8d 50 ff ff ff    	mov    ecx,DWORD PTR [ebp-0xb0]
+ 1844b66:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 1844b69:	50                   	push   eax
+ 1844b6a:	50                   	push   eax
+ 1844b6b:	50                   	push   eax
+ 1844b6c:	51                   	push   ecx
+ 1844b6d:	e8 0e 0f 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844b72:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b78:	33 c0                	xor    eax,eax
+ 1844b7a:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 1844b80:	50                   	push   eax
+ 1844b81:	50                   	push   eax
+ 1844b82:	50                   	push   eax
+ 1844b83:	50                   	push   eax
+ 1844b84:	e8 f7 0e 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844b89:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844b8f:	33 c0                	xor    eax,eax
+ 1844b91:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 1844b97:	e9 2a 01 00 00       	jmp    0x1844cc6
+ 1844b9c:	50                   	push   eax
+ 1844b9d:	50                   	push   eax
+ 1844b9e:	50                   	push   eax
+ 1844b9f:	ff b5 48 ff ff ff    	push   DWORD PTR [ebp-0xb8]
+ 1844ba5:	e8 d6 0e 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844baa:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844bb0:	33 c0                	xor    eax,eax
+ 1844bb2:	89 85 48 ff ff ff    	mov    DWORD PTR [ebp-0xb8],eax
+ 1844bb8:	50                   	push   eax
+ 1844bb9:	50                   	push   eax
+ 1844bba:	68 01 00 00 00       	push   0x1
+ 1844bbf:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844bc2:	e8 d0 52 ed ff       	call   0x1719e97
+ 1844bc7:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844bcd:	89 85 48 ff ff ff    	mov    DWORD PTR [ebp-0xb8],eax
+ 1844bd3:	50                   	push   eax
+ 1844bd4:	50                   	push   eax
+ 1844bd5:	68 20 1e 3c 02       	push   0x23c1e20 STRING b'%'
+ 1844bda:	50                   	push   eax
+ 1844bdb:	e8 40 3f 46 74       	call   0x75ca8b20 <RuntimeStringCompare>
+ 1844be0:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844be6:	89 85 3c ff ff ff    	mov    DWORD PTR [ebp-0xc4],eax
+ 1844bec:	33 c9                	xor    ecx,ecx
+ 1844bee:	3b c1                	cmp    eax,ecx
+ 1844bf0:	0f 94 c2             	sete   dl
+ 1844bf3:	83 e2 01             	and    edx,0x1
+ 1844bf6:	88 95 46 ff ff ff    	mov    BYTE PTR [ebp-0xba],dl
+ 1844bfc:	33 db                	xor    ebx,ebx
+ 1844bfe:	3b d3                	cmp    edx,ebx
+ 1844c00:	0f 84 bb 00 00 00    	je     0x1844cc1
+ 1844c06:	89 8d 34 ff ff ff    	mov    DWORD PTR [ebp-0xcc],ecx
+ 1844c0c:	89 8d 2c ff ff ff    	mov    DWORD PTR [ebp-0xd4],ecx
+ 1844c12:	89 8d 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],ecx
+ 1844c18:	33 f6                	xor    esi,esi
+ 1844c1a:	89 75 e0             	mov    DWORD PTR [ebp-0x20],esi
+ 1844c1d:	50                   	push   eax
+ 1844c1e:	50                   	push   eax
+ 1844c1f:	50                   	push   eax
+ 1844c20:	51                   	push   ecx
+ 1844c21:	e8 5a 0e 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844c26:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844c2c:	33 c0                	xor    eax,eax
+ 1844c2e:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 1844c34:	50                   	push   eax
+ 1844c35:	50                   	push   eax
+ 1844c36:	50                   	push   eax
+ 1844c37:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844c3a:	e8 5b 3c ed ff       	call   0x171889a
+ 1844c3f:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844c45:	89 85 34 ff ff ff    	mov    DWORD PTR [ebp-0xcc],eax
+ 1844c4b:	b9 01 00 00 00       	mov    ecx,0x1
+ 1844c50:	2b c1                	sub    eax,ecx
+ 1844c52:	89 85 2c ff ff ff    	mov    DWORD PTR [ebp-0xd4],eax
+ 1844c58:	50                   	push   eax
+ 1844c59:	50                   	push   eax
+ 1844c5a:	50                   	push   eax
+ 1844c5b:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844c5e:	e8 55 39 ed ff       	call   0x17185b8
+ 1844c63:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844c69:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 1844c6f:	50                   	push   eax
+ 1844c70:	50                   	push   eax
+ 1844c71:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844c74:	50                   	push   eax
+ 1844c75:	e8 a6 b5 56 74       	call   0x75db0220 <RuntimeLockUnlockStrings>
+ 1844c7a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844c80:	33 c0                	xor    eax,eax
+ 1844c82:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 1844c85:	8b 8d 24 ff ff ff    	mov    ecx,DWORD PTR [ebp-0xdc]
+ 1844c8b:	89 4d f0             	mov    DWORD PTR [ebp-0x10],ecx
+ 1844c8e:	50                   	push   eax
+ 1844c8f:	50                   	push   eax
+ 1844c90:	50                   	push   eax
+ 1844c91:	51                   	push   ecx
+ 1844c92:	e8 e9 0d 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844c97:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844c9d:	33 c0                	xor    eax,eax
+ 1844c9f:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 1844ca5:	50                   	push   eax
+ 1844ca6:	50                   	push   eax
+ 1844ca7:	50                   	push   eax
+ 1844ca8:	50                   	push   eax
+ 1844ca9:	e8 d2 0d 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1844cae:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844cb4:	33 c0                	xor    eax,eax
+ 1844cb6:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 1844cbc:	e9 05 00 00 00       	jmp    0x1844cc6
+ 1844cc1:	33 c0                	xor    eax,eax
+ 1844cc3:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 1844cc6:	50                   	push   eax
+ 1844cc7:	68 01 00 00 00       	push   0x1
+ 1844ccc:	68 fc 27 3d 02       	push   0x23d27fc STRING b'B'
+ 1844cd1:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844cd4:	e8 ca 5f ed ff       	call   0x171aca3
+ 1844cd9:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844cdf:	89 85 1c ff ff ff    	mov    DWORD PTR [ebp-0xe4],eax
+ 1844ce5:	33 c9                	xor    ecx,ecx
+ 1844ce7:	3b c1                	cmp    eax,ecx
+ 1844ce9:	0f 94 c2             	sete   dl
+ 1844cec:	83 e2 01             	and    edx,0x1
+ 1844cef:	88 95 1a ff ff ff    	mov    BYTE PTR [ebp-0xe6],dl
+ 1844cf5:	33 db                	xor    ebx,ebx
+ 1844cf7:	3b d3                	cmp    edx,ebx
+ 1844cf9:	0f 84 0d 00 00 00    	je     0x1844d0c
+ 1844cff:	be 53 00 00 00       	mov    esi,0x53
+ 1844d04:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1844d07:	e9 7d 0f 00 00       	jmp    0x1845c89
+ 1844d0c:	50                   	push   eax
+ 1844d0d:	68 01 00 00 00       	push   0x1
+ 1844d12:	68 18 28 3d 02       	push   0x23d2818 STRING b'A#'
+ 1844d17:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844d1a:	e8 84 5f ed ff       	call   0x171aca3
+ 1844d1f:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844d25:	89 85 10 ff ff ff    	mov    DWORD PTR [ebp-0xf0],eax
+ 1844d2b:	33 c9                	xor    ecx,ecx
+ 1844d2d:	3b c1                	cmp    eax,ecx
+ 1844d2f:	0f 94 c2             	sete   dl
+ 1844d32:	83 e2 01             	and    edx,0x1
+ 1844d35:	88 95 0e ff ff ff    	mov    BYTE PTR [ebp-0xf2],dl
+ 1844d3b:	33 db                	xor    ebx,ebx
+ 1844d3d:	3b d3                	cmp    edx,ebx
+ 1844d3f:	0f 85 44 00 00 00    	jne    0x1844d89
+ 1844d45:	50                   	push   eax
+ 1844d46:	68 01 00 00 00       	push   0x1
+ 1844d4b:	68 34 28 3d 02       	push   0x23d2834 STRING b'Bb'
+ 1844d50:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844d53:	e8 4b 5f ed ff       	call   0x171aca3
+ 1844d58:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844d5e:	89 85 04 ff ff ff    	mov    DWORD PTR [ebp-0xfc],eax
+ 1844d64:	33 c9                	xor    ecx,ecx
+ 1844d66:	3b c1                	cmp    eax,ecx
+ 1844d68:	0f 94 c2             	sete   dl
+ 1844d6b:	83 e2 01             	and    edx,0x1
+ 1844d6e:	88 95 02 ff ff ff    	mov    BYTE PTR [ebp-0xfe],dl
+ 1844d74:	33 db                	xor    ebx,ebx
+ 1844d76:	3b d3                	cmp    edx,ebx
+ 1844d78:	0f 85 0b 00 00 00    	jne    0x1844d89
+ 1844d7e:	88 9d 00 ff ff ff    	mov    BYTE PTR [ebp-0x100],bl
+ 1844d84:	e9 0b 00 00 00       	jmp    0x1844d94
+ 1844d89:	b8 01 00 00 00       	mov    eax,0x1
+ 1844d8e:	88 85 00 ff ff ff    	mov    BYTE PTR [ebp-0x100],al
+ 1844d94:	8a 85 00 ff ff ff    	mov    al,BYTE PTR [ebp-0x100]
+ 1844d9a:	83 f8 00             	cmp    eax,0x0
+ 1844d9d:	83 e0 01             	and    eax,0x1
+ 1844da0:	33 c9                	xor    ecx,ecx
+ 1844da2:	3b c1                	cmp    eax,ecx
+ 1844da4:	0f 84 0d 00 00 00    	je     0x1844db7
+ 1844daa:	ba 52 00 00 00       	mov    edx,0x52
+ 1844daf:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1844db2:	e9 d2 0e 00 00       	jmp    0x1845c89
+ 1844db7:	50                   	push   eax
+ 1844db8:	68 01 00 00 00       	push   0x1
+ 1844dbd:	68 10 0e 3c 02       	push   0x23c0e10 STRING b'A'
+ 1844dc2:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844dc5:	e8 d9 5e ed ff       	call   0x171aca3
+ 1844dca:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844dd0:	89 85 f8 fe ff ff    	mov    DWORD PTR [ebp-0x108],eax
+ 1844dd6:	33 c9                	xor    ecx,ecx
+ 1844dd8:	3b c1                	cmp    eax,ecx
+ 1844dda:	0f 94 c2             	sete   dl
+ 1844ddd:	83 e2 01             	and    edx,0x1
+ 1844de0:	88 95 f6 fe ff ff    	mov    BYTE PTR [ebp-0x10a],dl
+ 1844de6:	33 db                	xor    ebx,ebx
+ 1844de8:	3b d3                	cmp    edx,ebx
+ 1844dea:	0f 84 0d 00 00 00    	je     0x1844dfd
+ 1844df0:	be 51 00 00 00       	mov    esi,0x51
+ 1844df5:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1844df8:	e9 8c 0e 00 00       	jmp    0x1845c89
+ 1844dfd:	50                   	push   eax
+ 1844dfe:	68 01 00 00 00       	push   0x1
+ 1844e03:	68 50 28 3d 02       	push   0x23d2850 STRING b'G#'
+ 1844e08:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844e0b:	e8 93 5e ed ff       	call   0x171aca3
+ 1844e10:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844e16:	89 85 ec fe ff ff    	mov    DWORD PTR [ebp-0x114],eax
+ 1844e1c:	33 c9                	xor    ecx,ecx
+ 1844e1e:	3b c1                	cmp    eax,ecx
+ 1844e20:	0f 94 c2             	sete   dl
+ 1844e23:	83 e2 01             	and    edx,0x1
+ 1844e26:	88 95 ea fe ff ff    	mov    BYTE PTR [ebp-0x116],dl
+ 1844e2c:	33 db                	xor    ebx,ebx
+ 1844e2e:	3b d3                	cmp    edx,ebx
+ 1844e30:	0f 85 44 00 00 00    	jne    0x1844e7a
+ 1844e36:	50                   	push   eax
+ 1844e37:	68 01 00 00 00       	push   0x1
+ 1844e3c:	68 6c 28 3d 02       	push   0x23d286c STRING b'Ab'
+ 1844e41:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844e44:	e8 5a 5e ed ff       	call   0x171aca3
+ 1844e49:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844e4f:	89 85 e0 fe ff ff    	mov    DWORD PTR [ebp-0x120],eax
+ 1844e55:	33 c9                	xor    ecx,ecx
+ 1844e57:	3b c1                	cmp    eax,ecx
+ 1844e59:	0f 94 c2             	sete   dl
+ 1844e5c:	83 e2 01             	and    edx,0x1
+ 1844e5f:	88 95 de fe ff ff    	mov    BYTE PTR [ebp-0x122],dl
+ 1844e65:	33 db                	xor    ebx,ebx
+ 1844e67:	3b d3                	cmp    edx,ebx
+ 1844e69:	0f 85 0b 00 00 00    	jne    0x1844e7a
+ 1844e6f:	88 9d dc fe ff ff    	mov    BYTE PTR [ebp-0x124],bl
+ 1844e75:	e9 0b 00 00 00       	jmp    0x1844e85
+ 1844e7a:	b8 01 00 00 00       	mov    eax,0x1
+ 1844e7f:	88 85 dc fe ff ff    	mov    BYTE PTR [ebp-0x124],al
+ 1844e85:	8a 85 dc fe ff ff    	mov    al,BYTE PTR [ebp-0x124]
+ 1844e8b:	83 f8 00             	cmp    eax,0x0
+ 1844e8e:	83 e0 01             	and    eax,0x1
+ 1844e91:	33 c9                	xor    ecx,ecx
+ 1844e93:	3b c1                	cmp    eax,ecx
+ 1844e95:	0f 84 0d 00 00 00    	je     0x1844ea8
+ 1844e9b:	ba 50 00 00 00       	mov    edx,0x50
+ 1844ea0:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1844ea3:	e9 e1 0d 00 00       	jmp    0x1845c89
+ 1844ea8:	50                   	push   eax
+ 1844ea9:	68 01 00 00 00       	push   0x1
+ 1844eae:	68 40 20 3d 02       	push   0x23d2040 STRING b'G'
+ 1844eb3:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844eb6:	e8 e8 5d ed ff       	call   0x171aca3
+ 1844ebb:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844ec1:	89 85 d4 fe ff ff    	mov    DWORD PTR [ebp-0x12c],eax
+ 1844ec7:	33 c9                	xor    ecx,ecx
+ 1844ec9:	3b c1                	cmp    eax,ecx
+ 1844ecb:	0f 94 c2             	sete   dl
+ 1844ece:	83 e2 01             	and    edx,0x1
+ 1844ed1:	88 95 d2 fe ff ff    	mov    BYTE PTR [ebp-0x12e],dl
+ 1844ed7:	33 db                	xor    ebx,ebx
+ 1844ed9:	3b d3                	cmp    edx,ebx
+ 1844edb:	0f 84 0d 00 00 00    	je     0x1844eee
+ 1844ee1:	be 4f 00 00 00       	mov    esi,0x4f
+ 1844ee6:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1844ee9:	e9 9b 0d 00 00       	jmp    0x1845c89
+ 1844eee:	50                   	push   eax
+ 1844eef:	68 01 00 00 00       	push   0x1
+ 1844ef4:	68 88 28 3d 02       	push   0x23d2888 STRING b'F#'
+ 1844ef9:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844efc:	e8 a2 5d ed ff       	call   0x171aca3
+ 1844f01:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844f07:	89 85 c8 fe ff ff    	mov    DWORD PTR [ebp-0x138],eax
+ 1844f0d:	33 c9                	xor    ecx,ecx
+ 1844f0f:	3b c1                	cmp    eax,ecx
+ 1844f11:	0f 94 c2             	sete   dl
+ 1844f14:	83 e2 01             	and    edx,0x1
+ 1844f17:	88 95 c6 fe ff ff    	mov    BYTE PTR [ebp-0x13a],dl
+ 1844f1d:	33 db                	xor    ebx,ebx
+ 1844f1f:	3b d3                	cmp    edx,ebx
+ 1844f21:	0f 85 44 00 00 00    	jne    0x1844f6b
+ 1844f27:	50                   	push   eax
+ 1844f28:	68 01 00 00 00       	push   0x1
+ 1844f2d:	68 a4 28 3d 02       	push   0x23d28a4 STRING b'Gb'
+ 1844f32:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844f35:	e8 69 5d ed ff       	call   0x171aca3
+ 1844f3a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844f40:	89 85 bc fe ff ff    	mov    DWORD PTR [ebp-0x144],eax
+ 1844f46:	33 c9                	xor    ecx,ecx
+ 1844f48:	3b c1                	cmp    eax,ecx
+ 1844f4a:	0f 94 c2             	sete   dl
+ 1844f4d:	83 e2 01             	and    edx,0x1
+ 1844f50:	88 95 ba fe ff ff    	mov    BYTE PTR [ebp-0x146],dl
+ 1844f56:	33 db                	xor    ebx,ebx
+ 1844f58:	3b d3                	cmp    edx,ebx
+ 1844f5a:	0f 85 0b 00 00 00    	jne    0x1844f6b
+ 1844f60:	88 9d b8 fe ff ff    	mov    BYTE PTR [ebp-0x148],bl
+ 1844f66:	e9 0b 00 00 00       	jmp    0x1844f76
+ 1844f6b:	b8 01 00 00 00       	mov    eax,0x1
+ 1844f70:	88 85 b8 fe ff ff    	mov    BYTE PTR [ebp-0x148],al
+ 1844f76:	8a 85 b8 fe ff ff    	mov    al,BYTE PTR [ebp-0x148]
+ 1844f7c:	83 f8 00             	cmp    eax,0x0
+ 1844f7f:	83 e0 01             	and    eax,0x1
+ 1844f82:	33 c9                	xor    ecx,ecx
+ 1844f84:	3b c1                	cmp    eax,ecx
+ 1844f86:	0f 84 0d 00 00 00    	je     0x1844f99
+ 1844f8c:	ba 4e 00 00 00       	mov    edx,0x4e
+ 1844f91:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1844f94:	e9 f0 0c 00 00       	jmp    0x1845c89
+ 1844f99:	50                   	push   eax
+ 1844f9a:	68 01 00 00 00       	push   0x1
+ 1844f9f:	68 c0 28 3d 02       	push   0x23d28c0 STRING b'F'
+ 1844fa4:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844fa7:	e8 f7 5c ed ff       	call   0x171aca3
+ 1844fac:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844fb2:	89 85 b0 fe ff ff    	mov    DWORD PTR [ebp-0x150],eax
+ 1844fb8:	33 c9                	xor    ecx,ecx
+ 1844fba:	3b c1                	cmp    eax,ecx
+ 1844fbc:	0f 94 c2             	sete   dl
+ 1844fbf:	83 e2 01             	and    edx,0x1
+ 1844fc2:	88 95 ae fe ff ff    	mov    BYTE PTR [ebp-0x152],dl
+ 1844fc8:	33 db                	xor    ebx,ebx
+ 1844fca:	3b d3                	cmp    edx,ebx
+ 1844fcc:	0f 84 0d 00 00 00    	je     0x1844fdf
+ 1844fd2:	be 4d 00 00 00       	mov    esi,0x4d
+ 1844fd7:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1844fda:	e9 aa 0c 00 00       	jmp    0x1845c89
+ 1844fdf:	50                   	push   eax
+ 1844fe0:	68 01 00 00 00       	push   0x1
+ 1844fe5:	68 9c a0 3c 02       	push   0x23ca09c STRING b'E'
+ 1844fea:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1844fed:	e8 b1 5c ed ff       	call   0x171aca3
+ 1844ff2:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1844ff8:	89 85 a4 fe ff ff    	mov    DWORD PTR [ebp-0x15c],eax
+ 1844ffe:	33 c9                	xor    ecx,ecx
+ 1845000:	3b c1                	cmp    eax,ecx
+ 1845002:	0f 94 c2             	sete   dl
+ 1845005:	83 e2 01             	and    edx,0x1
+ 1845008:	88 95 a2 fe ff ff    	mov    BYTE PTR [ebp-0x15e],dl
+ 184500e:	33 db                	xor    ebx,ebx
+ 1845010:	3b d3                	cmp    edx,ebx
+ 1845012:	0f 84 0d 00 00 00    	je     0x1845025
+ 1845018:	be 4c 00 00 00       	mov    esi,0x4c
+ 184501d:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845020:	e9 64 0c 00 00       	jmp    0x1845c89
+ 1845025:	50                   	push   eax
+ 1845026:	68 01 00 00 00       	push   0x1
+ 184502b:	68 dc 28 3d 02       	push   0x23d28dc STRING b'D#'
+ 1845030:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845033:	e8 6b 5c ed ff       	call   0x171aca3
+ 1845038:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184503e:	89 85 98 fe ff ff    	mov    DWORD PTR [ebp-0x168],eax
+ 1845044:	33 c9                	xor    ecx,ecx
+ 1845046:	3b c1                	cmp    eax,ecx
+ 1845048:	0f 94 c2             	sete   dl
+ 184504b:	83 e2 01             	and    edx,0x1
+ 184504e:	88 95 96 fe ff ff    	mov    BYTE PTR [ebp-0x16a],dl
+ 1845054:	33 db                	xor    ebx,ebx
+ 1845056:	3b d3                	cmp    edx,ebx
+ 1845058:	0f 85 44 00 00 00    	jne    0x18450a2
+ 184505e:	50                   	push   eax
+ 184505f:	68 01 00 00 00       	push   0x1
+ 1845064:	68 f8 28 3d 02       	push   0x23d28f8 STRING b'Eb'
+ 1845069:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184506c:	e8 32 5c ed ff       	call   0x171aca3
+ 1845071:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845077:	89 85 8c fe ff ff    	mov    DWORD PTR [ebp-0x174],eax
+ 184507d:	33 c9                	xor    ecx,ecx
+ 184507f:	3b c1                	cmp    eax,ecx
+ 1845081:	0f 94 c2             	sete   dl
+ 1845084:	83 e2 01             	and    edx,0x1
+ 1845087:	88 95 8a fe ff ff    	mov    BYTE PTR [ebp-0x176],dl
+ 184508d:	33 db                	xor    ebx,ebx
+ 184508f:	3b d3                	cmp    edx,ebx
+ 1845091:	0f 85 0b 00 00 00    	jne    0x18450a2
+ 1845097:	88 9d 88 fe ff ff    	mov    BYTE PTR [ebp-0x178],bl
+ 184509d:	e9 0b 00 00 00       	jmp    0x18450ad
+ 18450a2:	b8 01 00 00 00       	mov    eax,0x1
+ 18450a7:	88 85 88 fe ff ff    	mov    BYTE PTR [ebp-0x178],al
+ 18450ad:	8a 85 88 fe ff ff    	mov    al,BYTE PTR [ebp-0x178]
+ 18450b3:	83 f8 00             	cmp    eax,0x0
+ 18450b6:	83 e0 01             	and    eax,0x1
+ 18450b9:	33 c9                	xor    ecx,ecx
+ 18450bb:	3b c1                	cmp    eax,ecx
+ 18450bd:	0f 84 0d 00 00 00    	je     0x18450d0
+ 18450c3:	ba 4b 00 00 00       	mov    edx,0x4b
+ 18450c8:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18450cb:	e9 b9 0b 00 00       	jmp    0x1845c89
+ 18450d0:	50                   	push   eax
+ 18450d1:	68 01 00 00 00       	push   0x1
+ 18450d6:	68 20 e5 3c 02       	push   0x23ce520 STRING b'D'
+ 18450db:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18450de:	e8 c0 5b ed ff       	call   0x171aca3
+ 18450e3:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18450e9:	89 85 80 fe ff ff    	mov    DWORD PTR [ebp-0x180],eax
+ 18450ef:	33 c9                	xor    ecx,ecx
+ 18450f1:	3b c1                	cmp    eax,ecx
+ 18450f3:	0f 94 c2             	sete   dl
+ 18450f6:	83 e2 01             	and    edx,0x1
+ 18450f9:	88 95 7e fe ff ff    	mov    BYTE PTR [ebp-0x182],dl
+ 18450ff:	33 db                	xor    ebx,ebx
+ 1845101:	3b d3                	cmp    edx,ebx
+ 1845103:	0f 84 0d 00 00 00    	je     0x1845116
+ 1845109:	be 4a 00 00 00       	mov    esi,0x4a
+ 184510e:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845111:	e9 73 0b 00 00       	jmp    0x1845c89
+ 1845116:	50                   	push   eax
+ 1845117:	68 01 00 00 00       	push   0x1
+ 184511c:	68 14 29 3d 02       	push   0x23d2914 STRING b'C#'
+ 1845121:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845124:	e8 7a 5b ed ff       	call   0x171aca3
+ 1845129:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184512f:	89 85 74 fe ff ff    	mov    DWORD PTR [ebp-0x18c],eax
+ 1845135:	33 c9                	xor    ecx,ecx
+ 1845137:	3b c1                	cmp    eax,ecx
+ 1845139:	0f 94 c2             	sete   dl
+ 184513c:	83 e2 01             	and    edx,0x1
+ 184513f:	88 95 72 fe ff ff    	mov    BYTE PTR [ebp-0x18e],dl
+ 1845145:	33 db                	xor    ebx,ebx
+ 1845147:	3b d3                	cmp    edx,ebx
+ 1845149:	0f 85 44 00 00 00    	jne    0x1845193
+ 184514f:	50                   	push   eax
+ 1845150:	68 01 00 00 00       	push   0x1
+ 1845155:	68 30 29 3d 02       	push   0x23d2930 STRING b'Db'
+ 184515a:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184515d:	e8 41 5b ed ff       	call   0x171aca3
+ 1845162:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845168:	89 85 68 fe ff ff    	mov    DWORD PTR [ebp-0x198],eax
+ 184516e:	33 c9                	xor    ecx,ecx
+ 1845170:	3b c1                	cmp    eax,ecx
+ 1845172:	0f 94 c2             	sete   dl
+ 1845175:	83 e2 01             	and    edx,0x1
+ 1845178:	88 95 66 fe ff ff    	mov    BYTE PTR [ebp-0x19a],dl
+ 184517e:	33 db                	xor    ebx,ebx
+ 1845180:	3b d3                	cmp    edx,ebx
+ 1845182:	0f 85 0b 00 00 00    	jne    0x1845193
+ 1845188:	88 9d 64 fe ff ff    	mov    BYTE PTR [ebp-0x19c],bl
+ 184518e:	e9 0b 00 00 00       	jmp    0x184519e
+ 1845193:	b8 01 00 00 00       	mov    eax,0x1
+ 1845198:	88 85 64 fe ff ff    	mov    BYTE PTR [ebp-0x19c],al
+ 184519e:	8a 85 64 fe ff ff    	mov    al,BYTE PTR [ebp-0x19c]
+ 18451a4:	83 f8 00             	cmp    eax,0x0
+ 18451a7:	83 e0 01             	and    eax,0x1
+ 18451aa:	33 c9                	xor    ecx,ecx
+ 18451ac:	3b c1                	cmp    eax,ecx
+ 18451ae:	0f 84 0d 00 00 00    	je     0x18451c1
+ 18451b4:	ba 49 00 00 00       	mov    edx,0x49
+ 18451b9:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18451bc:	e9 c8 0a 00 00       	jmp    0x1845c89
+ 18451c1:	50                   	push   eax
+ 18451c2:	68 01 00 00 00       	push   0x1
+ 18451c7:	68 dc 23 3d 02       	push   0x23d23dc STRING b'C'
+ 18451cc:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18451cf:	e8 cf 5a ed ff       	call   0x171aca3
+ 18451d4:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18451da:	89 85 5c fe ff ff    	mov    DWORD PTR [ebp-0x1a4],eax
+ 18451e0:	33 c9                	xor    ecx,ecx
+ 18451e2:	3b c1                	cmp    eax,ecx
+ 18451e4:	0f 94 c2             	sete   dl
+ 18451e7:	83 e2 01             	and    edx,0x1
+ 18451ea:	88 95 5a fe ff ff    	mov    BYTE PTR [ebp-0x1a6],dl
+ 18451f0:	33 db                	xor    ebx,ebx
+ 18451f2:	3b d3                	cmp    edx,ebx
+ 18451f4:	0f 84 0d 00 00 00    	je     0x1845207
+ 18451fa:	be 48 00 00 00       	mov    esi,0x48
+ 18451ff:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845202:	e9 82 0a 00 00       	jmp    0x1845c89
+ 1845207:	50                   	push   eax
+ 1845208:	68 01 00 00 00       	push   0x1
+ 184520d:	68 dc 0e 3c 02       	push   0x23c0edc STRING b'b'
+ 1845212:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845215:	e8 89 5a ed ff       	call   0x171aca3
+ 184521a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845220:	89 85 50 fe ff ff    	mov    DWORD PTR [ebp-0x1b0],eax
+ 1845226:	33 c9                	xor    ecx,ecx
+ 1845228:	3b c1                	cmp    eax,ecx
+ 184522a:	0f 94 c2             	sete   dl
+ 184522d:	83 e2 01             	and    edx,0x1
+ 1845230:	88 95 4e fe ff ff    	mov    BYTE PTR [ebp-0x1b2],dl
+ 1845236:	33 db                	xor    ebx,ebx
+ 1845238:	3b d3                	cmp    edx,ebx
+ 184523a:	0f 84 0d 00 00 00    	je     0x184524d
+ 1845240:	be 47 00 00 00       	mov    esi,0x47
+ 1845245:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845248:	e9 3c 0a 00 00       	jmp    0x1845c89
+ 184524d:	50                   	push   eax
+ 184524e:	68 01 00 00 00       	push   0x1
+ 1845253:	68 4c 29 3d 02       	push   0x23d294c STRING b'a#'
+ 1845258:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184525b:	e8 43 5a ed ff       	call   0x171aca3
+ 1845260:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845266:	89 85 44 fe ff ff    	mov    DWORD PTR [ebp-0x1bc],eax
+ 184526c:	33 c9                	xor    ecx,ecx
+ 184526e:	3b c1                	cmp    eax,ecx
+ 1845270:	0f 94 c2             	sete   dl
+ 1845273:	83 e2 01             	and    edx,0x1
+ 1845276:	88 95 42 fe ff ff    	mov    BYTE PTR [ebp-0x1be],dl
+ 184527c:	33 db                	xor    ebx,ebx
+ 184527e:	3b d3                	cmp    edx,ebx
+ 1845280:	0f 85 44 00 00 00    	jne    0x18452ca
+ 1845286:	50                   	push   eax
+ 1845287:	68 01 00 00 00       	push   0x1
+ 184528c:	68 68 29 3d 02       	push   0x23d2968 STRING b'bb'
+ 1845291:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845294:	e8 0a 5a ed ff       	call   0x171aca3
+ 1845299:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184529f:	89 85 38 fe ff ff    	mov    DWORD PTR [ebp-0x1c8],eax
+ 18452a5:	33 c9                	xor    ecx,ecx
+ 18452a7:	3b c1                	cmp    eax,ecx
+ 18452a9:	0f 94 c2             	sete   dl
+ 18452ac:	83 e2 01             	and    edx,0x1
+ 18452af:	88 95 36 fe ff ff    	mov    BYTE PTR [ebp-0x1ca],dl
+ 18452b5:	33 db                	xor    ebx,ebx
+ 18452b7:	3b d3                	cmp    edx,ebx
+ 18452b9:	0f 85 0b 00 00 00    	jne    0x18452ca
+ 18452bf:	88 9d 34 fe ff ff    	mov    BYTE PTR [ebp-0x1cc],bl
+ 18452c5:	e9 0b 00 00 00       	jmp    0x18452d5
+ 18452ca:	b8 01 00 00 00       	mov    eax,0x1
+ 18452cf:	88 85 34 fe ff ff    	mov    BYTE PTR [ebp-0x1cc],al
+ 18452d5:	8a 85 34 fe ff ff    	mov    al,BYTE PTR [ebp-0x1cc]
+ 18452db:	83 f8 00             	cmp    eax,0x0
+ 18452de:	83 e0 01             	and    eax,0x1
+ 18452e1:	33 c9                	xor    ecx,ecx
+ 18452e3:	3b c1                	cmp    eax,ecx
+ 18452e5:	0f 84 0d 00 00 00    	je     0x18452f8
+ 18452eb:	ba 46 00 00 00       	mov    edx,0x46
+ 18452f0:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18452f3:	e9 91 09 00 00       	jmp    0x1845c89
+ 18452f8:	50                   	push   eax
+ 18452f9:	68 01 00 00 00       	push   0x1
+ 18452fe:	68 84 29 3d 02       	push   0x23d2984 STRING b'a'
+ 1845303:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845306:	e8 98 59 ed ff       	call   0x171aca3
+ 184530b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845311:	89 85 2c fe ff ff    	mov    DWORD PTR [ebp-0x1d4],eax
+ 1845317:	33 c9                	xor    ecx,ecx
+ 1845319:	3b c1                	cmp    eax,ecx
+ 184531b:	0f 94 c2             	sete   dl
+ 184531e:	83 e2 01             	and    edx,0x1
+ 1845321:	88 95 2a fe ff ff    	mov    BYTE PTR [ebp-0x1d6],dl
+ 1845327:	33 db                	xor    ebx,ebx
+ 1845329:	3b d3                	cmp    edx,ebx
+ 184532b:	0f 84 0d 00 00 00    	je     0x184533e
+ 1845331:	be 45 00 00 00       	mov    esi,0x45
+ 1845336:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845339:	e9 4b 09 00 00       	jmp    0x1845c89
+ 184533e:	50                   	push   eax
+ 184533f:	68 01 00 00 00       	push   0x1
+ 1845344:	68 a0 29 3d 02       	push   0x23d29a0 STRING b'g#'
+ 1845349:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184534c:	e8 52 59 ed ff       	call   0x171aca3
+ 1845351:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845357:	89 85 20 fe ff ff    	mov    DWORD PTR [ebp-0x1e0],eax
+ 184535d:	33 c9                	xor    ecx,ecx
+ 184535f:	3b c1                	cmp    eax,ecx
+ 1845361:	0f 94 c2             	sete   dl
+ 1845364:	83 e2 01             	and    edx,0x1
+ 1845367:	88 95 1e fe ff ff    	mov    BYTE PTR [ebp-0x1e2],dl
+ 184536d:	33 db                	xor    ebx,ebx
+ 184536f:	3b d3                	cmp    edx,ebx
+ 1845371:	0f 85 44 00 00 00    	jne    0x18453bb
+ 1845377:	50                   	push   eax
+ 1845378:	68 01 00 00 00       	push   0x1
+ 184537d:	68 bc 29 3d 02       	push   0x23d29bc STRING b'ab'
+ 1845382:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845385:	e8 19 59 ed ff       	call   0x171aca3
+ 184538a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845390:	89 85 14 fe ff ff    	mov    DWORD PTR [ebp-0x1ec],eax
+ 1845396:	33 c9                	xor    ecx,ecx
+ 1845398:	3b c1                	cmp    eax,ecx
+ 184539a:	0f 94 c2             	sete   dl
+ 184539d:	83 e2 01             	and    edx,0x1
+ 18453a0:	88 95 12 fe ff ff    	mov    BYTE PTR [ebp-0x1ee],dl
+ 18453a6:	33 db                	xor    ebx,ebx
+ 18453a8:	3b d3                	cmp    edx,ebx
+ 18453aa:	0f 85 0b 00 00 00    	jne    0x18453bb
+ 18453b0:	88 9d 10 fe ff ff    	mov    BYTE PTR [ebp-0x1f0],bl
+ 18453b6:	e9 0b 00 00 00       	jmp    0x18453c6
+ 18453bb:	b8 01 00 00 00       	mov    eax,0x1
+ 18453c0:	88 85 10 fe ff ff    	mov    BYTE PTR [ebp-0x1f0],al
+ 18453c6:	8a 85 10 fe ff ff    	mov    al,BYTE PTR [ebp-0x1f0]
+ 18453cc:	83 f8 00             	cmp    eax,0x0
+ 18453cf:	83 e0 01             	and    eax,0x1
+ 18453d2:	33 c9                	xor    ecx,ecx
+ 18453d4:	3b c1                	cmp    eax,ecx
+ 18453d6:	0f 84 0d 00 00 00    	je     0x18453e9
+ 18453dc:	ba 44 00 00 00       	mov    edx,0x44
+ 18453e1:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18453e4:	e9 a0 08 00 00       	jmp    0x1845c89
+ 18453e9:	50                   	push   eax
+ 18453ea:	68 01 00 00 00       	push   0x1
+ 18453ef:	68 5c 20 3d 02       	push   0x23d205c STRING b'g'
+ 18453f4:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18453f7:	e8 a7 58 ed ff       	call   0x171aca3
+ 18453fc:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845402:	89 85 08 fe ff ff    	mov    DWORD PTR [ebp-0x1f8],eax
+ 1845408:	33 c9                	xor    ecx,ecx
+ 184540a:	3b c1                	cmp    eax,ecx
+ 184540c:	0f 94 c2             	sete   dl
+ 184540f:	83 e2 01             	and    edx,0x1
+ 1845412:	88 95 06 fe ff ff    	mov    BYTE PTR [ebp-0x1fa],dl
+ 1845418:	33 db                	xor    ebx,ebx
+ 184541a:	3b d3                	cmp    edx,ebx
+ 184541c:	0f 84 0d 00 00 00    	je     0x184542f
+ 1845422:	be 43 00 00 00       	mov    esi,0x43
+ 1845427:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 184542a:	e9 5a 08 00 00       	jmp    0x1845c89
+ 184542f:	50                   	push   eax
+ 1845430:	68 01 00 00 00       	push   0x1
+ 1845435:	68 d8 29 3d 02       	push   0x23d29d8 STRING b'f#'
+ 184543a:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184543d:	e8 61 58 ed ff       	call   0x171aca3
+ 1845442:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845448:	89 85 fc fd ff ff    	mov    DWORD PTR [ebp-0x204],eax
+ 184544e:	33 c9                	xor    ecx,ecx
+ 1845450:	3b c1                	cmp    eax,ecx
+ 1845452:	0f 94 c2             	sete   dl
+ 1845455:	83 e2 01             	and    edx,0x1
+ 1845458:	88 95 fa fd ff ff    	mov    BYTE PTR [ebp-0x206],dl
+ 184545e:	33 db                	xor    ebx,ebx
+ 1845460:	3b d3                	cmp    edx,ebx
+ 1845462:	0f 85 44 00 00 00    	jne    0x18454ac
+ 1845468:	50                   	push   eax
+ 1845469:	68 01 00 00 00       	push   0x1
+ 184546e:	68 f4 29 3d 02       	push   0x23d29f4 STRING b'gb'
+ 1845473:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845476:	e8 28 58 ed ff       	call   0x171aca3
+ 184547b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845481:	89 85 f0 fd ff ff    	mov    DWORD PTR [ebp-0x210],eax
+ 1845487:	33 c9                	xor    ecx,ecx
+ 1845489:	3b c1                	cmp    eax,ecx
+ 184548b:	0f 94 c2             	sete   dl
+ 184548e:	83 e2 01             	and    edx,0x1
+ 1845491:	88 95 ee fd ff ff    	mov    BYTE PTR [ebp-0x212],dl
+ 1845497:	33 db                	xor    ebx,ebx
+ 1845499:	3b d3                	cmp    edx,ebx
+ 184549b:	0f 85 0b 00 00 00    	jne    0x18454ac
+ 18454a1:	88 9d ec fd ff ff    	mov    BYTE PTR [ebp-0x214],bl
+ 18454a7:	e9 0b 00 00 00       	jmp    0x18454b7
+ 18454ac:	b8 01 00 00 00       	mov    eax,0x1
+ 18454b1:	88 85 ec fd ff ff    	mov    BYTE PTR [ebp-0x214],al
+ 18454b7:	8a 85 ec fd ff ff    	mov    al,BYTE PTR [ebp-0x214]
+ 18454bd:	83 f8 00             	cmp    eax,0x0
+ 18454c0:	83 e0 01             	and    eax,0x1
+ 18454c3:	33 c9                	xor    ecx,ecx
+ 18454c5:	3b c1                	cmp    eax,ecx
+ 18454c7:	0f 84 0d 00 00 00    	je     0x18454da
+ 18454cd:	ba 42 00 00 00       	mov    edx,0x42
+ 18454d2:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18454d5:	e9 af 07 00 00       	jmp    0x1845c89
+ 18454da:	50                   	push   eax
+ 18454db:	68 01 00 00 00       	push   0x1
+ 18454e0:	68 10 2a 3d 02       	push   0x23d2a10 STRING b'f'
+ 18454e5:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18454e8:	e8 b6 57 ed ff       	call   0x171aca3
+ 18454ed:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18454f3:	89 85 e4 fd ff ff    	mov    DWORD PTR [ebp-0x21c],eax
+ 18454f9:	33 c9                	xor    ecx,ecx
+ 18454fb:	3b c1                	cmp    eax,ecx
+ 18454fd:	0f 94 c2             	sete   dl
+ 1845500:	83 e2 01             	and    edx,0x1
+ 1845503:	88 95 e2 fd ff ff    	mov    BYTE PTR [ebp-0x21e],dl
+ 1845509:	33 db                	xor    ebx,ebx
+ 184550b:	3b d3                	cmp    edx,ebx
+ 184550d:	0f 84 0d 00 00 00    	je     0x1845520
+ 1845513:	be 41 00 00 00       	mov    esi,0x41
+ 1845518:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 184551b:	e9 69 07 00 00       	jmp    0x1845c89
+ 1845520:	50                   	push   eax
+ 1845521:	68 01 00 00 00       	push   0x1
+ 1845526:	68 74 11 3c 02       	push   0x23c1174 STRING b'e'
+ 184552b:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184552e:	e8 70 57 ed ff       	call   0x171aca3
+ 1845533:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845539:	89 85 d8 fd ff ff    	mov    DWORD PTR [ebp-0x228],eax
+ 184553f:	33 c9                	xor    ecx,ecx
+ 1845541:	3b c1                	cmp    eax,ecx
+ 1845543:	0f 94 c2             	sete   dl
+ 1845546:	83 e2 01             	and    edx,0x1
+ 1845549:	88 95 d6 fd ff ff    	mov    BYTE PTR [ebp-0x22a],dl
+ 184554f:	33 db                	xor    ebx,ebx
+ 1845551:	3b d3                	cmp    edx,ebx
+ 1845553:	0f 84 0d 00 00 00    	je     0x1845566
+ 1845559:	be 40 00 00 00       	mov    esi,0x40
+ 184555e:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845561:	e9 23 07 00 00       	jmp    0x1845c89
+ 1845566:	50                   	push   eax
+ 1845567:	68 01 00 00 00       	push   0x1
+ 184556c:	68 2c 2a 3d 02       	push   0x23d2a2c STRING b'd#'
+ 1845571:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845574:	e8 2a 57 ed ff       	call   0x171aca3
+ 1845579:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184557f:	89 85 cc fd ff ff    	mov    DWORD PTR [ebp-0x234],eax
+ 1845585:	33 c9                	xor    ecx,ecx
+ 1845587:	3b c1                	cmp    eax,ecx
+ 1845589:	0f 94 c2             	sete   dl
+ 184558c:	83 e2 01             	and    edx,0x1
+ 184558f:	88 95 ca fd ff ff    	mov    BYTE PTR [ebp-0x236],dl
+ 1845595:	33 db                	xor    ebx,ebx
+ 1845597:	3b d3                	cmp    edx,ebx
+ 1845599:	0f 85 44 00 00 00    	jne    0x18455e3
+ 184559f:	50                   	push   eax
+ 18455a0:	68 01 00 00 00       	push   0x1
+ 18455a5:	68 48 2a 3d 02       	push   0x23d2a48 STRING b'eb'
+ 18455aa:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18455ad:	e8 f1 56 ed ff       	call   0x171aca3
+ 18455b2:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18455b8:	89 85 c0 fd ff ff    	mov    DWORD PTR [ebp-0x240],eax
+ 18455be:	33 c9                	xor    ecx,ecx
+ 18455c0:	3b c1                	cmp    eax,ecx
+ 18455c2:	0f 94 c2             	sete   dl
+ 18455c5:	83 e2 01             	and    edx,0x1
+ 18455c8:	88 95 be fd ff ff    	mov    BYTE PTR [ebp-0x242],dl
+ 18455ce:	33 db                	xor    ebx,ebx
+ 18455d0:	3b d3                	cmp    edx,ebx
+ 18455d2:	0f 85 0b 00 00 00    	jne    0x18455e3
+ 18455d8:	88 9d bc fd ff ff    	mov    BYTE PTR [ebp-0x244],bl
+ 18455de:	e9 0b 00 00 00       	jmp    0x18455ee
+ 18455e3:	b8 01 00 00 00       	mov    eax,0x1
+ 18455e8:	88 85 bc fd ff ff    	mov    BYTE PTR [ebp-0x244],al
+ 18455ee:	8a 85 bc fd ff ff    	mov    al,BYTE PTR [ebp-0x244]
+ 18455f4:	83 f8 00             	cmp    eax,0x0
+ 18455f7:	83 e0 01             	and    eax,0x1
+ 18455fa:	33 c9                	xor    ecx,ecx
+ 18455fc:	3b c1                	cmp    eax,ecx
+ 18455fe:	0f 84 0d 00 00 00    	je     0x1845611
+ 1845604:	ba 3f 00 00 00       	mov    edx,0x3f
+ 1845609:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 184560c:	e9 78 06 00 00       	jmp    0x1845c89
+ 1845611:	50                   	push   eax
+ 1845612:	68 01 00 00 00       	push   0x1
+ 1845617:	68 64 2a 3d 02       	push   0x23d2a64 STRING b'd'
+ 184561c:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184561f:	e8 7f 56 ed ff       	call   0x171aca3
+ 1845624:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184562a:	89 85 b4 fd ff ff    	mov    DWORD PTR [ebp-0x24c],eax
+ 1845630:	33 c9                	xor    ecx,ecx
+ 1845632:	3b c1                	cmp    eax,ecx
+ 1845634:	0f 94 c2             	sete   dl
+ 1845637:	83 e2 01             	and    edx,0x1
+ 184563a:	88 95 b2 fd ff ff    	mov    BYTE PTR [ebp-0x24e],dl
+ 1845640:	33 db                	xor    ebx,ebx
+ 1845642:	3b d3                	cmp    edx,ebx
+ 1845644:	0f 84 0d 00 00 00    	je     0x1845657
+ 184564a:	be 3e 00 00 00       	mov    esi,0x3e
+ 184564f:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845652:	e9 32 06 00 00       	jmp    0x1845c89
+ 1845657:	50                   	push   eax
+ 1845658:	68 01 00 00 00       	push   0x1
+ 184565d:	68 80 2a 3d 02       	push   0x23d2a80 STRING b'c#'
+ 1845662:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845665:	e8 39 56 ed ff       	call   0x171aca3
+ 184566a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845670:	89 85 a8 fd ff ff    	mov    DWORD PTR [ebp-0x258],eax
+ 1845676:	33 c9                	xor    ecx,ecx
+ 1845678:	3b c1                	cmp    eax,ecx
+ 184567a:	0f 94 c2             	sete   dl
+ 184567d:	83 e2 01             	and    edx,0x1
+ 1845680:	88 95 a6 fd ff ff    	mov    BYTE PTR [ebp-0x25a],dl
+ 1845686:	33 db                	xor    ebx,ebx
+ 1845688:	3b d3                	cmp    edx,ebx
+ 184568a:	0f 85 44 00 00 00    	jne    0x18456d4
+ 1845690:	50                   	push   eax
+ 1845691:	68 01 00 00 00       	push   0x1
+ 1845696:	68 9c 2a 3d 02       	push   0x23d2a9c STRING b'db'
+ 184569b:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184569e:	e8 00 56 ed ff       	call   0x171aca3
+ 18456a3:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18456a9:	89 85 9c fd ff ff    	mov    DWORD PTR [ebp-0x264],eax
+ 18456af:	33 c9                	xor    ecx,ecx
+ 18456b1:	3b c1                	cmp    eax,ecx
+ 18456b3:	0f 94 c2             	sete   dl
+ 18456b6:	83 e2 01             	and    edx,0x1
+ 18456b9:	88 95 9a fd ff ff    	mov    BYTE PTR [ebp-0x266],dl
+ 18456bf:	33 db                	xor    ebx,ebx
+ 18456c1:	3b d3                	cmp    edx,ebx
+ 18456c3:	0f 85 0b 00 00 00    	jne    0x18456d4
+ 18456c9:	88 9d 98 fd ff ff    	mov    BYTE PTR [ebp-0x268],bl
+ 18456cf:	e9 0b 00 00 00       	jmp    0x18456df
+ 18456d4:	b8 01 00 00 00       	mov    eax,0x1
+ 18456d9:	88 85 98 fd ff ff    	mov    BYTE PTR [ebp-0x268],al
+ 18456df:	8a 85 98 fd ff ff    	mov    al,BYTE PTR [ebp-0x268]
+ 18456e5:	83 f8 00             	cmp    eax,0x0
+ 18456e8:	83 e0 01             	and    eax,0x1
+ 18456eb:	33 c9                	xor    ecx,ecx
+ 18456ed:	3b c1                	cmp    eax,ecx
+ 18456ef:	0f 84 0d 00 00 00    	je     0x1845702
+ 18456f5:	ba 3d 00 00 00       	mov    edx,0x3d
+ 18456fa:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 18456fd:	e9 87 05 00 00       	jmp    0x1845c89
+ 1845702:	50                   	push   eax
+ 1845703:	68 01 00 00 00       	push   0x1
+ 1845708:	68 b4 11 3c 02       	push   0x23c11b4 STRING b'c'
+ 184570d:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845710:	e8 8e 55 ed ff       	call   0x171aca3
+ 1845715:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 184571b:	89 85 90 fd ff ff    	mov    DWORD PTR [ebp-0x270],eax
+ 1845721:	33 c9                	xor    ecx,ecx
+ 1845723:	3b c1                	cmp    eax,ecx
+ 1845725:	0f 94 c2             	sete   dl
+ 1845728:	83 e2 01             	and    edx,0x1
+ 184572b:	88 95 8e fd ff ff    	mov    BYTE PTR [ebp-0x272],dl
+ 1845731:	33 db                	xor    ebx,ebx
+ 1845733:	3b d3                	cmp    edx,ebx
+ 1845735:	0f 84 0d 00 00 00    	je     0x1845748
+ 184573b:	be 3c 00 00 00       	mov    esi,0x3c
+ 1845740:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845743:	e9 41 05 00 00       	jmp    0x1845c89
+ 1845748:	50                   	push   eax
+ 1845749:	68 01 00 00 00       	push   0x1
+ 184574e:	68 b8 2a 3d 02       	push   0x23d2ab8 STRING b'2'
+ 1845753:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845756:	e8 48 55 ed ff       	call   0x171aca3
+ 184575b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845761:	89 85 84 fd ff ff    	mov    DWORD PTR [ebp-0x27c],eax
+ 1845767:	33 c9                	xor    ecx,ecx
+ 1845769:	3b c1                	cmp    eax,ecx
+ 184576b:	0f 94 c2             	sete   dl
+ 184576e:	83 e2 01             	and    edx,0x1
+ 1845771:	88 95 82 fd ff ff    	mov    BYTE PTR [ebp-0x27e],dl
+ 1845777:	33 db                	xor    ebx,ebx
+ 1845779:	3b d3                	cmp    edx,ebx
+ 184577b:	0f 84 0d 00 00 00    	je     0x184578e
+ 1845781:	be 3b 00 00 00       	mov    esi,0x3b
+ 1845786:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845789:	e9 fb 04 00 00       	jmp    0x1845c89
+ 184578e:	50                   	push   eax
+ 184578f:	68 01 00 00 00       	push   0x1
+ 1845794:	68 d4 2a 3d 02       	push   0x23d2ad4 STRING b'1#'
+ 1845799:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184579c:	e8 02 55 ed ff       	call   0x171aca3
+ 18457a1:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18457a7:	89 85 78 fd ff ff    	mov    DWORD PTR [ebp-0x288],eax
+ 18457ad:	33 c9                	xor    ecx,ecx
+ 18457af:	3b c1                	cmp    eax,ecx
+ 18457b1:	0f 94 c2             	sete   dl
+ 18457b4:	83 e2 01             	and    edx,0x1
+ 18457b7:	88 95 76 fd ff ff    	mov    BYTE PTR [ebp-0x28a],dl
+ 18457bd:	33 db                	xor    ebx,ebx
+ 18457bf:	3b d3                	cmp    edx,ebx
+ 18457c1:	0f 85 44 00 00 00    	jne    0x184580b
+ 18457c7:	50                   	push   eax
+ 18457c8:	68 01 00 00 00       	push   0x1
+ 18457cd:	68 f0 2a 3d 02       	push   0x23d2af0 STRING b'2b'
+ 18457d2:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18457d5:	e8 c9 54 ed ff       	call   0x171aca3
+ 18457da:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18457e0:	89 85 6c fd ff ff    	mov    DWORD PTR [ebp-0x294],eax
+ 18457e6:	33 c9                	xor    ecx,ecx
+ 18457e8:	3b c1                	cmp    eax,ecx
+ 18457ea:	0f 94 c2             	sete   dl
+ 18457ed:	83 e2 01             	and    edx,0x1
+ 18457f0:	88 95 6a fd ff ff    	mov    BYTE PTR [ebp-0x296],dl
+ 18457f6:	33 db                	xor    ebx,ebx
+ 18457f8:	3b d3                	cmp    edx,ebx
+ 18457fa:	0f 85 0b 00 00 00    	jne    0x184580b
+ 1845800:	88 9d 68 fd ff ff    	mov    BYTE PTR [ebp-0x298],bl
+ 1845806:	e9 0b 00 00 00       	jmp    0x1845816
+ 184580b:	b8 01 00 00 00       	mov    eax,0x1
+ 1845810:	88 85 68 fd ff ff    	mov    BYTE PTR [ebp-0x298],al
+ 1845816:	8a 85 68 fd ff ff    	mov    al,BYTE PTR [ebp-0x298]
+ 184581c:	83 f8 00             	cmp    eax,0x0
+ 184581f:	83 e0 01             	and    eax,0x1
+ 1845822:	33 c9                	xor    ecx,ecx
+ 1845824:	3b c1                	cmp    eax,ecx
+ 1845826:	0f 84 0d 00 00 00    	je     0x1845839
+ 184582c:	ba 3a 00 00 00       	mov    edx,0x3a
+ 1845831:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1845834:	e9 50 04 00 00       	jmp    0x1845c89
+ 1845839:	50                   	push   eax
+ 184583a:	68 01 00 00 00       	push   0x1
+ 184583f:	68 34 a0 3c 02       	push   0x23ca034 STRING b'1'
+ 1845844:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845847:	e8 57 54 ed ff       	call   0x171aca3
+ 184584c:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845852:	89 85 60 fd ff ff    	mov    DWORD PTR [ebp-0x2a0],eax
+ 1845858:	33 c9                	xor    ecx,ecx
+ 184585a:	3b c1                	cmp    eax,ecx
+ 184585c:	0f 94 c2             	sete   dl
+ 184585f:	83 e2 01             	and    edx,0x1
+ 1845862:	88 95 5e fd ff ff    	mov    BYTE PTR [ebp-0x2a2],dl
+ 1845868:	33 db                	xor    ebx,ebx
+ 184586a:	3b d3                	cmp    edx,ebx
+ 184586c:	0f 84 0d 00 00 00    	je     0x184587f
+ 1845872:	be 39 00 00 00       	mov    esi,0x39
+ 1845877:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 184587a:	e9 0a 04 00 00       	jmp    0x1845c89
+ 184587f:	50                   	push   eax
+ 1845880:	68 01 00 00 00       	push   0x1
+ 1845885:	68 0c 2b 3d 02       	push   0x23d2b0c STRING b'7#'
+ 184588a:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184588d:	e8 11 54 ed ff       	call   0x171aca3
+ 1845892:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845898:	89 85 54 fd ff ff    	mov    DWORD PTR [ebp-0x2ac],eax
+ 184589e:	33 c9                	xor    ecx,ecx
+ 18458a0:	3b c1                	cmp    eax,ecx
+ 18458a2:	0f 94 c2             	sete   dl
+ 18458a5:	83 e2 01             	and    edx,0x1
+ 18458a8:	88 95 52 fd ff ff    	mov    BYTE PTR [ebp-0x2ae],dl
+ 18458ae:	33 db                	xor    ebx,ebx
+ 18458b0:	3b d3                	cmp    edx,ebx
+ 18458b2:	0f 85 44 00 00 00    	jne    0x18458fc
+ 18458b8:	50                   	push   eax
+ 18458b9:	68 01 00 00 00       	push   0x1
+ 18458be:	68 28 2b 3d 02       	push   0x23d2b28 STRING b'1b'
+ 18458c3:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18458c6:	e8 d8 53 ed ff       	call   0x171aca3
+ 18458cb:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18458d1:	89 85 48 fd ff ff    	mov    DWORD PTR [ebp-0x2b8],eax
+ 18458d7:	33 c9                	xor    ecx,ecx
+ 18458d9:	3b c1                	cmp    eax,ecx
+ 18458db:	0f 94 c2             	sete   dl
+ 18458de:	83 e2 01             	and    edx,0x1
+ 18458e1:	88 95 46 fd ff ff    	mov    BYTE PTR [ebp-0x2ba],dl
+ 18458e7:	33 db                	xor    ebx,ebx
+ 18458e9:	3b d3                	cmp    edx,ebx
+ 18458eb:	0f 85 0b 00 00 00    	jne    0x18458fc
+ 18458f1:	88 9d 44 fd ff ff    	mov    BYTE PTR [ebp-0x2bc],bl
+ 18458f7:	e9 0b 00 00 00       	jmp    0x1845907
+ 18458fc:	b8 01 00 00 00       	mov    eax,0x1
+ 1845901:	88 85 44 fd ff ff    	mov    BYTE PTR [ebp-0x2bc],al
+ 1845907:	8a 85 44 fd ff ff    	mov    al,BYTE PTR [ebp-0x2bc]
+ 184590d:	83 f8 00             	cmp    eax,0x0
+ 1845910:	83 e0 01             	and    eax,0x1
+ 1845913:	33 c9                	xor    ecx,ecx
+ 1845915:	3b c1                	cmp    eax,ecx
+ 1845917:	0f 84 0d 00 00 00    	je     0x184592a
+ 184591d:	ba 38 00 00 00       	mov    edx,0x38
+ 1845922:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1845925:	e9 5f 03 00 00       	jmp    0x1845c89
+ 184592a:	50                   	push   eax
+ 184592b:	68 01 00 00 00       	push   0x1
+ 1845930:	68 44 2b 3d 02       	push   0x23d2b44 STRING b'7'
+ 1845935:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845938:	e8 66 53 ed ff       	call   0x171aca3
+ 184593d:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845943:	89 85 3c fd ff ff    	mov    DWORD PTR [ebp-0x2c4],eax
+ 1845949:	33 c9                	xor    ecx,ecx
+ 184594b:	3b c1                	cmp    eax,ecx
+ 184594d:	0f 94 c2             	sete   dl
+ 1845950:	83 e2 01             	and    edx,0x1
+ 1845953:	88 95 3a fd ff ff    	mov    BYTE PTR [ebp-0x2c6],dl
+ 1845959:	33 db                	xor    ebx,ebx
+ 184595b:	3b d3                	cmp    edx,ebx
+ 184595d:	0f 84 0d 00 00 00    	je     0x1845970
+ 1845963:	be 37 00 00 00       	mov    esi,0x37
+ 1845968:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 184596b:	e9 19 03 00 00       	jmp    0x1845c89
+ 1845970:	50                   	push   eax
+ 1845971:	68 01 00 00 00       	push   0x1
+ 1845976:	68 60 2b 3d 02       	push   0x23d2b60 STRING b'6#'
+ 184597b:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 184597e:	e8 20 53 ed ff       	call   0x171aca3
+ 1845983:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845989:	89 85 30 fd ff ff    	mov    DWORD PTR [ebp-0x2d0],eax
+ 184598f:	33 c9                	xor    ecx,ecx
+ 1845991:	3b c1                	cmp    eax,ecx
+ 1845993:	0f 94 c2             	sete   dl
+ 1845996:	83 e2 01             	and    edx,0x1
+ 1845999:	88 95 2e fd ff ff    	mov    BYTE PTR [ebp-0x2d2],dl
+ 184599f:	33 db                	xor    ebx,ebx
+ 18459a1:	3b d3                	cmp    edx,ebx
+ 18459a3:	0f 85 44 00 00 00    	jne    0x18459ed
+ 18459a9:	50                   	push   eax
+ 18459aa:	68 01 00 00 00       	push   0x1
+ 18459af:	68 7c 2b 3d 02       	push   0x23d2b7c STRING b'7b'
+ 18459b4:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 18459b7:	e8 e7 52 ed ff       	call   0x171aca3
+ 18459bc:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 18459c2:	89 85 24 fd ff ff    	mov    DWORD PTR [ebp-0x2dc],eax
+ 18459c8:	33 c9                	xor    ecx,ecx
+ 18459ca:	3b c1                	cmp    eax,ecx
+ 18459cc:	0f 94 c2             	sete   dl
+ 18459cf:	83 e2 01             	and    edx,0x1
+ 18459d2:	88 95 22 fd ff ff    	mov    BYTE PTR [ebp-0x2de],dl
+ 18459d8:	33 db                	xor    ebx,ebx
+ 18459da:	3b d3                	cmp    edx,ebx
+ 18459dc:	0f 85 0b 00 00 00    	jne    0x18459ed
+ 18459e2:	88 9d 20 fd ff ff    	mov    BYTE PTR [ebp-0x2e0],bl
+ 18459e8:	e9 0b 00 00 00       	jmp    0x18459f8
+ 18459ed:	b8 01 00 00 00       	mov    eax,0x1
+ 18459f2:	88 85 20 fd ff ff    	mov    BYTE PTR [ebp-0x2e0],al
+ 18459f8:	8a 85 20 fd ff ff    	mov    al,BYTE PTR [ebp-0x2e0]
+ 18459fe:	83 f8 00             	cmp    eax,0x0
+ 1845a01:	83 e0 01             	and    eax,0x1
+ 1845a04:	33 c9                	xor    ecx,ecx
+ 1845a06:	3b c1                	cmp    eax,ecx
+ 1845a08:	0f 84 0d 00 00 00    	je     0x1845a1b
+ 1845a0e:	ba 36 00 00 00       	mov    edx,0x36
+ 1845a13:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1845a16:	e9 6e 02 00 00       	jmp    0x1845c89
+ 1845a1b:	50                   	push   eax
+ 1845a1c:	68 01 00 00 00       	push   0x1
+ 1845a21:	68 98 2b 3d 02       	push   0x23d2b98 STRING b'6'
+ 1845a26:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845a29:	e8 75 52 ed ff       	call   0x171aca3
+ 1845a2e:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845a34:	89 85 18 fd ff ff    	mov    DWORD PTR [ebp-0x2e8],eax
+ 1845a3a:	33 c9                	xor    ecx,ecx
+ 1845a3c:	3b c1                	cmp    eax,ecx
+ 1845a3e:	0f 94 c2             	sete   dl
+ 1845a41:	83 e2 01             	and    edx,0x1
+ 1845a44:	88 95 16 fd ff ff    	mov    BYTE PTR [ebp-0x2ea],dl
+ 1845a4a:	33 db                	xor    ebx,ebx
+ 1845a4c:	3b d3                	cmp    edx,ebx
+ 1845a4e:	0f 84 0d 00 00 00    	je     0x1845a61
+ 1845a54:	be 35 00 00 00       	mov    esi,0x35
+ 1845a59:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845a5c:	e9 28 02 00 00       	jmp    0x1845c89
+ 1845a61:	50                   	push   eax
+ 1845a62:	68 01 00 00 00       	push   0x1
+ 1845a67:	68 04 e5 3c 02       	push   0x23ce504 STRING b'5'
+ 1845a6c:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845a6f:	e8 2f 52 ed ff       	call   0x171aca3
+ 1845a74:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845a7a:	89 85 0c fd ff ff    	mov    DWORD PTR [ebp-0x2f4],eax
+ 1845a80:	33 c9                	xor    ecx,ecx
+ 1845a82:	3b c1                	cmp    eax,ecx
+ 1845a84:	0f 94 c2             	sete   dl
+ 1845a87:	83 e2 01             	and    edx,0x1
+ 1845a8a:	88 95 0a fd ff ff    	mov    BYTE PTR [ebp-0x2f6],dl
+ 1845a90:	33 db                	xor    ebx,ebx
+ 1845a92:	3b d3                	cmp    edx,ebx
+ 1845a94:	0f 84 0d 00 00 00    	je     0x1845aa7
+ 1845a9a:	be 34 00 00 00       	mov    esi,0x34
+ 1845a9f:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845aa2:	e9 e2 01 00 00       	jmp    0x1845c89
+ 1845aa7:	50                   	push   eax
+ 1845aa8:	68 01 00 00 00       	push   0x1
+ 1845aad:	68 b4 2b 3d 02       	push   0x23d2bb4 STRING b'4#'
+ 1845ab2:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845ab5:	e8 e9 51 ed ff       	call   0x171aca3
+ 1845aba:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845ac0:	89 85 00 fd ff ff    	mov    DWORD PTR [ebp-0x300],eax
+ 1845ac6:	33 c9                	xor    ecx,ecx
+ 1845ac8:	3b c1                	cmp    eax,ecx
+ 1845aca:	0f 94 c2             	sete   dl
+ 1845acd:	83 e2 01             	and    edx,0x1
+ 1845ad0:	88 95 fe fc ff ff    	mov    BYTE PTR [ebp-0x302],dl
+ 1845ad6:	33 db                	xor    ebx,ebx
+ 1845ad8:	3b d3                	cmp    edx,ebx
+ 1845ada:	0f 85 44 00 00 00    	jne    0x1845b24
+ 1845ae0:	50                   	push   eax
+ 1845ae1:	68 01 00 00 00       	push   0x1
+ 1845ae6:	68 d0 2b 3d 02       	push   0x23d2bd0 STRING b'5b'
+ 1845aeb:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845aee:	e8 b0 51 ed ff       	call   0x171aca3
+ 1845af3:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845af9:	89 85 f4 fc ff ff    	mov    DWORD PTR [ebp-0x30c],eax
+ 1845aff:	33 c9                	xor    ecx,ecx
+ 1845b01:	3b c1                	cmp    eax,ecx
+ 1845b03:	0f 94 c2             	sete   dl
+ 1845b06:	83 e2 01             	and    edx,0x1
+ 1845b09:	88 95 f2 fc ff ff    	mov    BYTE PTR [ebp-0x30e],dl
+ 1845b0f:	33 db                	xor    ebx,ebx
+ 1845b11:	3b d3                	cmp    edx,ebx
+ 1845b13:	0f 85 0b 00 00 00    	jne    0x1845b24
+ 1845b19:	88 9d f0 fc ff ff    	mov    BYTE PTR [ebp-0x310],bl
+ 1845b1f:	e9 0b 00 00 00       	jmp    0x1845b2f
+ 1845b24:	b8 01 00 00 00       	mov    eax,0x1
+ 1845b29:	88 85 f0 fc ff ff    	mov    BYTE PTR [ebp-0x310],al
+ 1845b2f:	8a 85 f0 fc ff ff    	mov    al,BYTE PTR [ebp-0x310]
+ 1845b35:	83 f8 00             	cmp    eax,0x0
+ 1845b38:	83 e0 01             	and    eax,0x1
+ 1845b3b:	33 c9                	xor    ecx,ecx
+ 1845b3d:	3b c1                	cmp    eax,ecx
+ 1845b3f:	0f 84 0d 00 00 00    	je     0x1845b52
+ 1845b45:	ba 33 00 00 00       	mov    edx,0x33
+ 1845b4a:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1845b4d:	e9 37 01 00 00       	jmp    0x1845c89
+ 1845b52:	50                   	push   eax
+ 1845b53:	68 01 00 00 00       	push   0x1
+ 1845b58:	68 ec 2b 3d 02       	push   0x23d2bec STRING b'4'
+ 1845b5d:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845b60:	e8 3e 51 ed ff       	call   0x171aca3
+ 1845b65:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845b6b:	89 85 e8 fc ff ff    	mov    DWORD PTR [ebp-0x318],eax
+ 1845b71:	33 c9                	xor    ecx,ecx
+ 1845b73:	3b c1                	cmp    eax,ecx
+ 1845b75:	0f 94 c2             	sete   dl
+ 1845b78:	83 e2 01             	and    edx,0x1
+ 1845b7b:	88 95 e6 fc ff ff    	mov    BYTE PTR [ebp-0x31a],dl
+ 1845b81:	33 db                	xor    ebx,ebx
+ 1845b83:	3b d3                	cmp    edx,ebx
+ 1845b85:	0f 84 0d 00 00 00    	je     0x1845b98
+ 1845b8b:	be 32 00 00 00       	mov    esi,0x32
+ 1845b90:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845b93:	e9 f1 00 00 00       	jmp    0x1845c89
+ 1845b98:	50                   	push   eax
+ 1845b99:	68 01 00 00 00       	push   0x1
+ 1845b9e:	68 08 2c 3d 02       	push   0x23d2c08 STRING b'3#'
+ 1845ba3:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845ba6:	e8 f8 50 ed ff       	call   0x171aca3
+ 1845bab:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845bb1:	89 85 dc fc ff ff    	mov    DWORD PTR [ebp-0x324],eax
+ 1845bb7:	33 c9                	xor    ecx,ecx
+ 1845bb9:	3b c1                	cmp    eax,ecx
+ 1845bbb:	0f 94 c2             	sete   dl
+ 1845bbe:	83 e2 01             	and    edx,0x1
+ 1845bc1:	88 95 da fc ff ff    	mov    BYTE PTR [ebp-0x326],dl
+ 1845bc7:	33 db                	xor    ebx,ebx
+ 1845bc9:	3b d3                	cmp    edx,ebx
+ 1845bcb:	0f 85 44 00 00 00    	jne    0x1845c15
+ 1845bd1:	50                   	push   eax
+ 1845bd2:	68 01 00 00 00       	push   0x1
+ 1845bd7:	68 24 2c 3d 02       	push   0x23d2c24 STRING b'4b'
+ 1845bdc:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845bdf:	e8 bf 50 ed ff       	call   0x171aca3
+ 1845be4:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845bea:	89 85 d0 fc ff ff    	mov    DWORD PTR [ebp-0x330],eax
+ 1845bf0:	33 c9                	xor    ecx,ecx
+ 1845bf2:	3b c1                	cmp    eax,ecx
+ 1845bf4:	0f 94 c2             	sete   dl
+ 1845bf7:	83 e2 01             	and    edx,0x1
+ 1845bfa:	88 95 ce fc ff ff    	mov    BYTE PTR [ebp-0x332],dl
+ 1845c00:	33 db                	xor    ebx,ebx
+ 1845c02:	3b d3                	cmp    edx,ebx
+ 1845c04:	0f 85 0b 00 00 00    	jne    0x1845c15
+ 1845c0a:	88 9d cc fc ff ff    	mov    BYTE PTR [ebp-0x334],bl
+ 1845c10:	e9 0b 00 00 00       	jmp    0x1845c20
+ 1845c15:	b8 01 00 00 00       	mov    eax,0x1
+ 1845c1a:	88 85 cc fc ff ff    	mov    BYTE PTR [ebp-0x334],al
+ 1845c20:	8a 85 cc fc ff ff    	mov    al,BYTE PTR [ebp-0x334]
+ 1845c26:	83 f8 00             	cmp    eax,0x0
+ 1845c29:	83 e0 01             	and    eax,0x1
+ 1845c2c:	33 c9                	xor    ecx,ecx
+ 1845c2e:	3b c1                	cmp    eax,ecx
+ 1845c30:	0f 84 0d 00 00 00    	je     0x1845c43
+ 1845c36:	ba 31 00 00 00       	mov    edx,0x31
+ 1845c3b:	89 55 d8             	mov    DWORD PTR [ebp-0x28],edx
+ 1845c3e:	e9 46 00 00 00       	jmp    0x1845c89
+ 1845c43:	50                   	push   eax
+ 1845c44:	68 01 00 00 00       	push   0x1
+ 1845c49:	68 40 2c 3d 02       	push   0x23d2c40 STRING b'3'
+ 1845c4e:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845c51:	e8 4d 50 ed ff       	call   0x171aca3
+ 1845c56:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845c5c:	89 85 c4 fc ff ff    	mov    DWORD PTR [ebp-0x33c],eax
+ 1845c62:	33 c9                	xor    ecx,ecx
+ 1845c64:	3b c1                	cmp    eax,ecx
+ 1845c66:	0f 94 c2             	sete   dl
+ 1845c69:	83 e2 01             	and    edx,0x1
+ 1845c6c:	88 95 c2 fc ff ff    	mov    BYTE PTR [ebp-0x33e],dl
+ 1845c72:	33 db                	xor    ebx,ebx
+ 1845c74:	3b d3                	cmp    edx,ebx
+ 1845c76:	0f 84 0d 00 00 00    	je     0x1845c89
+ 1845c7c:	be 30 00 00 00       	mov    esi,0x30
+ 1845c81:	89 75 d8             	mov    DWORD PTR [ebp-0x28],esi
+ 1845c84:	e9 00 00 00 00       	jmp    0x1845c89
+ 1845c89:	8b 45 d8             	mov    eax,DWORD PTR [ebp-0x28]
+ 1845c8c:	b9 00 01 00 00       	mov    ecx,0x100
+ 1845c91:	0f af c1             	imul   eax,ecx
+ 1845c94:	89 85 b8 fc ff ff    	mov    DWORD PTR [ebp-0x348],eax
+ 1845c9a:	8b 4d e0             	mov    ecx,DWORD PTR [ebp-0x20]
+ 1845c9d:	03 c1                	add    eax,ecx
+ 1845c9f:	89 85 b0 fc ff ff    	mov    DWORD PTR [ebp-0x350],eax
+ 1845ca5:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 1845ca8:	e9 00 00 00 00       	jmp    0x1845cad
+ 1845cad:	33 c0                	xor    eax,eax
+ 1845caf:	89 85 a8 fc ff ff    	mov    DWORD PTR [ebp-0x358],eax
+ 1845cb5:	e9 0e 00 00 00       	jmp    0x1845cc8
+ 1845cba:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 1845cbd:	00 a8 fc ff ff 8b    	add    BYTE PTR [eax-0x74000004],ch
+ 1845cc3:	a5                   	movs   DWORD PTR es:[edi],DWORD PTR ds:[esi]
+ 1845cc4:	a4                   	movs   BYTE PTR es:[edi],BYTE PTR ds:[esi]
+ 1845cc5:	fc                   	cld
+ 1845cc6:	ff                   	(bad)
+ 1845cc7:	ff 50 50             	call   DWORD PTR [eax+0x50]
+ 1845cca:	50                   	push   eax
+ 1845ccb:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 1845cce:	e8 5d fd 46 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 1845cd3:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845cd9:	33 c0                	xor    eax,eax
+ 1845cdb:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 1845cde:	50                   	push   eax
+ 1845cdf:	50                   	push   eax
+ 1845ce0:	50                   	push   eax
+ 1845ce1:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 1845ce4:	e8 97 fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845ce9:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845cef:	33 c0                	xor    eax,eax
+ 1845cf1:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 1845cf4:	50                   	push   eax
+ 1845cf5:	50                   	push   eax
+ 1845cf6:	50                   	push   eax
+ 1845cf7:	ff 75 d0             	push   DWORD PTR [ebp-0x30]
+ 1845cfa:	e8 81 fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845cff:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d05:	33 c0                	xor    eax,eax
+ 1845d07:	89 45 d0             	mov    DWORD PTR [ebp-0x30],eax
+ 1845d0a:	50                   	push   eax
+ 1845d0b:	50                   	push   eax
+ 1845d0c:	50                   	push   eax
+ 1845d0d:	ff 75 bc             	push   DWORD PTR [ebp-0x44]
+ 1845d10:	e8 6b fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d15:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d1b:	33 c0                	xor    eax,eax
+ 1845d1d:	89 45 bc             	mov    DWORD PTR [ebp-0x44],eax
+ 1845d20:	50                   	push   eax
+ 1845d21:	50                   	push   eax
+ 1845d22:	50                   	push   eax
+ 1845d23:	ff 75 94             	push   DWORD PTR [ebp-0x6c]
+ 1845d26:	e8 55 fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d2b:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d31:	33 c0                	xor    eax,eax
+ 1845d33:	89 45 94             	mov    DWORD PTR [ebp-0x6c],eax
+ 1845d36:	50                   	push   eax
+ 1845d37:	50                   	push   eax
+ 1845d38:	50                   	push   eax
+ 1845d39:	ff 75 8c             	push   DWORD PTR [ebp-0x74]
+ 1845d3c:	e8 3f fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d41:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d47:	33 c0                	xor    eax,eax
+ 1845d49:	89 45 8c             	mov    DWORD PTR [ebp-0x74],eax
+ 1845d4c:	50                   	push   eax
+ 1845d4d:	50                   	push   eax
+ 1845d4e:	50                   	push   eax
+ 1845d4f:	ff b5 78 ff ff ff    	push   DWORD PTR [ebp-0x88]
+ 1845d55:	e8 26 fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d5a:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d60:	33 c0                	xor    eax,eax
+ 1845d62:	89 85 78 ff ff ff    	mov    DWORD PTR [ebp-0x88],eax
+ 1845d68:	50                   	push   eax
+ 1845d69:	50                   	push   eax
+ 1845d6a:	50                   	push   eax
+ 1845d6b:	ff b5 50 ff ff ff    	push   DWORD PTR [ebp-0xb0]
+ 1845d71:	e8 0a fd 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d76:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d7c:	33 c0                	xor    eax,eax
+ 1845d7e:	89 85 50 ff ff ff    	mov    DWORD PTR [ebp-0xb0],eax
+ 1845d84:	50                   	push   eax
+ 1845d85:	50                   	push   eax
+ 1845d86:	50                   	push   eax
+ 1845d87:	ff b5 48 ff ff ff    	push   DWORD PTR [ebp-0xb8]
+ 1845d8d:	e8 ee fc 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845d92:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845d98:	33 c0                	xor    eax,eax
+ 1845d9a:	89 85 48 ff ff ff    	mov    DWORD PTR [ebp-0xb8],eax
+ 1845da0:	50                   	push   eax
+ 1845da1:	50                   	push   eax
+ 1845da2:	50                   	push   eax
+ 1845da3:	ff b5 24 ff ff ff    	push   DWORD PTR [ebp-0xdc]
+ 1845da9:	e8 d2 fc 46 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 1845dae:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845db4:	33 c0                	xor    eax,eax
+ 1845db6:	89 85 24 ff ff ff    	mov    DWORD PTR [ebp-0xdc],eax
+ 1845dbc:	8b 8d a8 fc ff ff    	mov    ecx,DWORD PTR [ebp-0x358]
+ 1845dc2:	3b c8                	cmp    ecx,eax
+ 1845dc4:	0f 84 2b 00 00 00    	je     0x1845df5
+ 1845dca:	50                   	push   eax
+ 1845dcb:	50                   	push   eax
+ 1845dcc:	50                   	push   eax
+ 1845dcd:	51                   	push   ecx
+ 1845dce:	e8 3d 4e 64 74       	call   0x75e8ac10 <RuntimeReraiseException>
+ 1845dd3:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845dd9:	50                   	push   eax
+ 1845dda:	50                   	push   eax
+ 1845ddb:	50                   	push   eax
+ 1845ddc:	ff b5 a8 fc ff ff    	push   DWORD PTR [ebp-0x358]
+ 1845de2:	e8 49 fc 46 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 1845de7:	8b a5 a4 fc ff ff    	mov    esp,DWORD PTR [ebp-0x35c]
+ 1845ded:	33 c0                	xor    eax,eax
+ 1845def:	89 85 a8 fc ff ff    	mov    DWORD PTR [ebp-0x358],eax
+ 1845df5:	8b 45 e8             	mov    eax,DWORD PTR [ebp-0x18]
+ 1845df8:	5e                   	pop    esi
+ 1845df9:	5b                   	pop    ebx
+ 1845dfa:	81 c4 60 03 00 00    	add    esp,0x360
+ 1845e00:	5d                   	pop    ebp
+ 1845e01:	c3                   	ret

@@ -1,0 +1,191 @@
+
+re-workspace/dump_overlay_a.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0183bf08 <.data+0x25bf08>:
+ 183bf08:	55                   	push   ebp
+ 183bf09:	8b ec                	mov    ebp,esp
+ 183bf0b:	81 ec f8 00 00 00    	sub    esp,0xf8
+ 183bf11:	89 a5 14 ff ff ff    	mov    DWORD PTR [ebp-0xec],esp
+ 183bf17:	8b c5                	mov    eax,ebp
+ 183bf19:	8b 40 08             	mov    eax,DWORD PTR [eax+0x8]
+ 183bf1c:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 183bf1f:	8b c5                	mov    eax,ebp
+ 183bf21:	8b 40 0c             	mov    eax,DWORD PTR [eax+0xc]
+ 183bf24:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 183bf27:	8b c5                	mov    eax,ebp
+ 183bf29:	8b 40 10             	mov    eax,DWORD PTR [eax+0x10]
+ 183bf2c:	89 45 e8             	mov    DWORD PTR [ebp-0x18],eax
+ 183bf2f:	8b c5                	mov    eax,ebp
+ 183bf31:	8b 40 14             	mov    eax,DWORD PTR [eax+0x14]
+ 183bf34:	89 45 e0             	mov    DWORD PTR [ebp-0x20],eax
+ 183bf37:	33 c0                	xor    eax,eax
+ 183bf39:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 183bf3c:	68 00 00 00 00       	push   0x0
+ 183bf41:	68 00 00 00 00       	push   0x0
+ 183bf46:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bf49:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bf4f:	d9 5d d0             	fstp   DWORD PTR [ebp-0x30]
+ 183bf52:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 183bf55:	68 00 00 00 00       	push   0x0
+ 183bf5a:	68 00 00 00 00       	push   0x0
+ 183bf5f:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bf62:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bf68:	d9 5d c0             	fstp   DWORD PTR [ebp-0x40]
+ 183bf6b:	68 00 00 00 00       	push   0x0
+ 183bf70:	68 00 00 00 00       	push   0x0
+ 183bf75:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bf78:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bf7e:	dd 5d b0             	fstp   QWORD PTR [ebp-0x50]
+ 183bf81:	68 00 00 00 00       	push   0x0
+ 183bf86:	68 00 00 00 00       	push   0x0
+ 183bf8b:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bf8e:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bf94:	dd 9d 78 ff ff ff    	fstp   QWORD PTR [ebp-0x88]
+ 183bf9a:	68 00 00 00 00       	push   0x0
+ 183bf9f:	68 00 00 00 00       	push   0x0
+ 183bfa4:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bfa7:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bfad:	dd 9d 58 ff ff ff    	fstp   QWORD PTR [ebp-0xa8]
+ 183bfb3:	68 00 00 00 00       	push   0x0
+ 183bfb8:	68 00 00 00 00       	push   0x0
+ 183bfbd:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bfc0:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bfc6:	dd 9d 38 ff ff ff    	fstp   QWORD PTR [ebp-0xc8]
+ 183bfcc:	68 00 00 00 00       	push   0x0
+ 183bfd1:	68 00 00 00 00       	push   0x0
+ 183bfd6:	dd 04 24             	fld    QWORD PTR [esp]
+ 183bfd9:	81 c4 08 00 00 00    	add    esp,0x8
+ 183bfdf:	dd 9d 28 ff ff ff    	fstp   QWORD PTR [ebp-0xd8]
+ 183bfe5:	50                   	push   eax
+ 183bfe6:	50                   	push   eax
+ 183bfe7:	50                   	push   eax
+ 183bfe8:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 183bfeb:	e8 20 9a 47 74       	call   0x75cb5a10 <RuntimeLockArray,RuntimeLockObject>
+ 183bff0:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183bff6:	50                   	push   eax
+ 183bff7:	50                   	push   eax
+ 183bff8:	50                   	push   eax
+ 183bff9:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 183bffc:	e8 5f 9a 47 74       	call   0x75cb5a60 <RuntimeLockString>
+ 183c001:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c007:	e8 d4 5a 57 74       	call   0x75db1ae0 <RuntimeStackCheck>
+ 183c00c:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c012:	50                   	push   eax
+ 183c013:	50                   	push   eax
+ 183c014:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 183c017:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 183c01a:	8b 45 f8             	mov    eax,DWORD PTR [ebp-0x8]
+ 183c01d:	8b 00                	mov    eax,DWORD PTR [eax]
+ 183c01f:	ff 90 7c 01 00 00    	call   DWORD PTR [eax+0x17c]
+ 183c025:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c02b:	d9 5d c0             	fstp   DWORD PTR [ebp-0x40]
+ 183c02e:	d9 45 c0             	fld    DWORD PTR [ebp-0x40]
+ 183c031:	dd 5d a0             	fstp   QWORD PTR [ebp-0x60]
+ 183c034:	50                   	push   eax
+ 183c035:	50                   	push   eax
+ 183c036:	50                   	push   eax
+ 183c037:	ff 75 e0             	push   DWORD PTR [ebp-0x20]
+ 183c03a:	e8 d1 c4 56 74       	call   0x75da8510 <IntToFP,RuntimeCvtSInt32ToReal64>
+ 183c03f:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c045:	dd 5d 90             	fstp   QWORD PTR [ebp-0x70]
+ 183c048:	dd 45 a0             	fld    QWORD PTR [ebp-0x60]
+ 183c04b:	dd 45 90             	fld    QWORD PTR [ebp-0x70]
+ 183c04e:	de c9                	fmulp  st(1),st
+ 183c050:	dd 5d b0             	fstp   QWORD PTR [ebp-0x50]
+ 183c053:	dd 45 b0             	fld    QWORD PTR [ebp-0x50]
+ 183c056:	d9 5d 88             	fstp   DWORD PTR [ebp-0x78]
+ 183c059:	d9 45 88             	fld    DWORD PTR [ebp-0x78]
+ 183c05c:	d9 5d d0             	fstp   DWORD PTR [ebp-0x30]
+ 183c05f:	50                   	push   eax
+ 183c060:	50                   	push   eax
+ 183c061:	50                   	push   eax
+ 183c062:	ff 75 e8             	push   DWORD PTR [ebp-0x18]
+ 183c065:	e8 a6 c4 56 74       	call   0x75da8510 <IntToFP,RuntimeCvtSInt32ToReal64>
+ 183c06a:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c070:	dd 9d 68 ff ff ff    	fstp   QWORD PTR [ebp-0x98]
+ 183c076:	68 00 00 4e 40       	push   0x404e0000
+ 183c07b:	68 00 00 00 00       	push   0x0
+ 183c080:	dd 04 24             	fld    QWORD PTR [esp]
+ 183c083:	81 c4 08 00 00 00    	add    esp,0x8
+ 183c089:	dd 85 68 ff ff ff    	fld    QWORD PTR [ebp-0x98]
+ 183c08f:	de f9                	fdivp  st(1),st
+ 183c091:	dd 9d 78 ff ff ff    	fstp   QWORD PTR [ebp-0x88]
+ 183c097:	d9 45 d0             	fld    DWORD PTR [ebp-0x30]
+ 183c09a:	dd 9d 48 ff ff ff    	fstp   QWORD PTR [ebp-0xb8]
+ 183c0a0:	dd 85 78 ff ff ff    	fld    QWORD PTR [ebp-0x88]
+ 183c0a6:	dd 85 48 ff ff ff    	fld    QWORD PTR [ebp-0xb8]
+ 183c0ac:	de c9                	fmulp  st(1),st
+ 183c0ae:	dd 9d 58 ff ff ff    	fstp   QWORD PTR [ebp-0xa8]
+ 183c0b4:	dd 85 58 ff ff ff    	fld    QWORD PTR [ebp-0xa8]
+ 183c0ba:	68 00 40 8f 40       	push   0x408f4000
+ 183c0bf:	68 00 00 00 00       	push   0x0
+ 183c0c4:	dd 04 24             	fld    QWORD PTR [esp]
+ 183c0c7:	81 c4 08 00 00 00    	add    esp,0x8
+ 183c0cd:	de c9                	fmulp  st(1),st
+ 183c0cf:	dd 9d 38 ff ff ff    	fstp   QWORD PTR [ebp-0xc8]
+ 183c0d5:	50                   	push   eax
+ 183c0d6:	50                   	push   eax
+ 183c0d7:	dd 85 38 ff ff ff    	fld    QWORD PTR [ebp-0xc8]
+ 183c0dd:	81 ec 08 00 00 00    	sub    esp,0x8
+ 183c0e3:	dd 1c 24             	fstp   QWORD PTR [esp]
+ 183c0e6:	e8 de df ed ff       	call   0x171a0c9
+ 183c0eb:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c0f1:	dd 9d 28 ff ff ff    	fstp   QWORD PTR [ebp-0xd8]
+ 183c0f7:	50                   	push   eax
+ 183c0f8:	50                   	push   eax
+ 183c0f9:	dd 85 28 ff ff ff    	fld    QWORD PTR [ebp-0xd8]
+ 183c0ff:	81 ec 08 00 00 00    	sub    esp,0x8
+ 183c105:	dd 1c 24             	fstp   QWORD PTR [esp]
+ 183c108:	e8 e3 c3 56 74       	call   0x75da84f0 <FPToInt,RuntimeCvtReal64ToSInt32>
+ 183c10d:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c113:	89 85 20 ff ff ff    	mov    DWORD PTR [ebp-0xe0],eax
+ 183c119:	89 45 c8             	mov    DWORD PTR [ebp-0x38],eax
+ 183c11c:	89 45 d8             	mov    DWORD PTR [ebp-0x28],eax
+ 183c11f:	e9 00 00 00 00       	jmp    0x183c124
+ 183c124:	33 c0                	xor    eax,eax
+ 183c126:	89 85 18 ff ff ff    	mov    DWORD PTR [ebp-0xe8],eax
+ 183c12c:	e9 0e 00 00 00       	jmp    0x183c13f
+ 183c131:	11 04 00             	adc    DWORD PTR [eax+eax*1],eax
+ 183c134:	00 18                	add    BYTE PTR [eax],bl
+ 183c136:	ff                   	(bad)
+ 183c137:	ff                   	(bad)
+ 183c138:	ff 8b a5 14 ff ff    	dec    DWORD PTR [ebx-0xeb5b]
+ 183c13e:	ff 50 50             	call   DWORD PTR [eax+0x50]
+ 183c141:	50                   	push   eax
+ 183c142:	ff 75 f8             	push   DWORD PTR [ebp-0x8]
+ 183c145:	e8 e6 98 47 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 183c14a:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c150:	33 c0                	xor    eax,eax
+ 183c152:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+ 183c155:	50                   	push   eax
+ 183c156:	50                   	push   eax
+ 183c157:	50                   	push   eax
+ 183c158:	ff 75 f0             	push   DWORD PTR [ebp-0x10]
+ 183c15b:	e8 20 99 47 74       	call   0x75cb5a80 <RuntimeUnlockString>
+ 183c160:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c166:	33 c0                	xor    eax,eax
+ 183c168:	89 45 f0             	mov    DWORD PTR [ebp-0x10],eax
+ 183c16b:	8b 8d 18 ff ff ff    	mov    ecx,DWORD PTR [ebp-0xe8]
+ 183c171:	3b c8                	cmp    ecx,eax
+ 183c173:	0f 84 2b 00 00 00    	je     0x183c1a4
+ 183c179:	50                   	push   eax
+ 183c17a:	50                   	push   eax
+ 183c17b:	50                   	push   eax
+ 183c17c:	51                   	push   ecx
+ 183c17d:	e8 8e ea 64 74       	call   0x75e8ac10 <RuntimeReraiseException>
+ 183c182:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c188:	50                   	push   eax
+ 183c189:	50                   	push   eax
+ 183c18a:	50                   	push   eax
+ 183c18b:	ff b5 18 ff ff ff    	push   DWORD PTR [ebp-0xe8]
+ 183c191:	e8 9a 98 47 74       	call   0x75cb5a30 <RuntimeUnlockObject>
+ 183c196:	8b a5 14 ff ff ff    	mov    esp,DWORD PTR [ebp-0xec]
+ 183c19c:	33 c0                	xor    eax,eax
+ 183c19e:	89 85 18 ff ff ff    	mov    DWORD PTR [ebp-0xe8],eax
+ 183c1a4:	8b 45 d8             	mov    eax,DWORD PTR [ebp-0x28]
+ 183c1a7:	81 c4 f8 00 00 00    	add    esp,0xf8
+ 183c1ad:	5d                   	pop    ebp
+ 183c1ae:	c3                   	ret
