@@ -523,3 +523,111 @@ acknowledgement would not itself send an email or deliver the reading.
 Only this command/path was identified; this does not establish the complete
 historical capabilities of the server. These findings were sent to Claude;
 live empty-URL testing and server integration are being handled there.
+
+## US004 content database and DECtalk synthesis (2026-11-23)
+
+These are static findings from the saved v6 overlay, not a completed database
+extraction or standalone speech playback test. Addresses use the saved overlay
+layout; DLL offsets below are RVAs.
+
+### Content database key and schema candidates
+
+The `US004.ttt` filename handle is `023f029c`, used at `01ba7a28`.
+The database-file setter `016c887c` is called at `01ba7a69`.
+At `01ba7b1c..01ba7b52`, the application constructs
+`"DaLifneiMi" + UCase("a") + "tt"`, then calls the same EncryptionKey
+setter (`016c8ea4`) used for KinnorP at `01ba7b71`.
+Thus the key is **`DaLifneiMiAtt`**, case sensitive. This does not establish
+the codec mode, page size, or reserved-byte layout; use the installed database
+plugin to open a copy before attempting a standalone decryptor.
+
+App-resident SQL provides useful schema candidates, but multiple formats exist.
+It is not yet established which CREATE statement describes the shipped US004:
+
+- At `024737ad`, `Readings` has `Reading_IDX` (integer primary key
+  autoincrement), `Reading_Book`, `Reading_Chapter`, `Reading_Verse`, and blob
+  columns `Reading_Attribs`, `Reading_WordDescs`, `Reading_WordTropes`,
+  `Reading_WordPhonemes`, `Reading_DText`, `Reading_XLat`.
+- At `02473be5`, another `Readings` definition has `Reading_IDX`,
+  `Reading_Alt_IDX`, `Reading_Alt_Tag`, `Reading_Book`, `Reading_Chapter`,
+  `Reading_Verse`, `Reading_Length`, `Reading_Text`, `Reading_XLat_Length`,
+  `Reading_XLat`.
+- At `02473d3d`, `Tutorials` has `Tutorial_IDX`, `Tutorial_Name`,
+  `Tutorial_Length`, `Tutorial_Text`, `Tutorial_XLat_Length`, `Tutorial_XLat`.
+
+Read `sqlite_master` and column metadata after opening the actual database.
+Other app SQL mentions Prayers and Services, but that alone does not place them
+in US004.
+
+### Speech DLL and native boundary
+
+`TropeTrainer6 Libs/US002.ttt` is a PE32 DLL with internal export name
+`dtUS.dll`, despite its filename extension. The application dynamically loads
+its obfuscated exports. `dtalk_hb.dll` and `dtalk_hb.dic` are also installed;
+their mere presence does not establish the precise native dependency chain.
+
+| Export | RVA | App-side meaning |
+| --- | --- | --- |
+| L15 | 10f0 | TextToSpeechStartup |
+| L2 | 1030 | SetSpeaker |
+| L3 | 1050 | Shutdown |
+| L4 | 1060 | TextToSpeechSpeak |
+| L7 | 10a0 | Reset |
+| L8 | 10c0 | OpenWaveOutFile |
+| L9 | 10e0 | CloseWaveOutFile |
+| L10 | 1110 | GetStatusEx |
+| L0 | 1130 | SetConfFileInfo |
+
+The Xojo wrappers include `DT_TextToSpeechStartup` at `01f48be2`,
+`DT_TextToSpeechSpeak` at `01f4a2d2`, and `DT_SpeakToWavFile` at `01f4bfd2`.
+The speak wrapper resolves L4 at `01f4a5a0`, converts the string to a C string,
+and calls it at `01f4a661` with `(handle, char_pointer, 1)`; handle comes from
+`self-68`. At the native L4 entry, stack arguments are handle `[esp+4]`,
+C-string pointer `[esp+8]`, flags `[esp+12]`. Immediately before the call in
+the app, the C-string pointer is `[esp+4]` (no return address pushed yet).
+Capture that string to obtain a replay fixture without reconstructing all
+melody rules first. Startup/configuration and wave-output signatures still
+need a full trace before a standalone harness is reliable.
+
+### Phonemes, duration, and pitch
+
+The strings passed toward speech include explicit DECtalk controls:
+`[:phon arpa on] [:volume set 99]`, `[:lang he]`, `[:rate ...]`, voice profiles
+using `[:name ...]` / `[:dv ...]`, and `[:index mark ...]`. This is a phoneme
+and control-string path, rather than simply passing Hebrew prose to a TTS API.
+
+| App method | Address | Vtable slot |
+| --- | --- | --- |
+| Calc_DT_String | 0181a9c4 | 124 |
+| Dur2ms | 0183bf08 | 13c |
+| GetElementDTString | 0183c1af | 140 |
+| GetPitchNumber | 018444ae | 144 |
+| GetPitchString | 01845e02 | 148 |
+
+`Calc_DT_String` has metadata signature `%s%si4i4bbbbsb`. Counting explicit
+arguments after self, arg1 is the phoneme string, arg2 pitch, arg3 duration.
+Its formatting block appends `<` at `0181df19`, arg3 at `0181df6b`, comma at
+`0181dfb0`, arg2 at `0181e002`, and `>` at `0181e047`: the emitted component
+is **`phoneme<duration_ms,pitch>`**. At caller `01840bf8`, the corresponding
+locals are `-3c`, `-74`, and `-6c`. The duration comes from the registered
+`Dur2ms` method at `01840183`, ultimately stored in `-6c` at `018401ee`.
+Pitch includes the integer global `0247d32f`, added at `0183fc4d`; its units
+and full conversion are not yet established. Do not assume the number is Hz.
+
+`GetElementDTString` also builds bracketed rest strings and index markers and
+branches on named tropes including ETNACHTA/ATNACH, SILLUQ/SOF PASUK,
+REVII/REVIA, TELISHA GEDOLAH, ZAKEF KATON, SHALSHELET, and ZAKEF GADOL.
+The chant rules are contextual, not yet reducible to a proven one-value table.
+`GetPitchString` contains note-name strings such as B, Bb, A+, A, Ab, G+;
+it should not be assumed to implement the numeric synth pitch conversion.
+
+An XML path reads `PITCHBEND` at `0225b671`, parses it through Val and integer
+conversion, and passes it to `0227fd9d` at `0225b71d`, together with the XML
+object and value `4c`. This is not yet a complete trace from the XML attribute
+to the emitted speech pitch. KEY/AUDIOPITCHBEND handling remains to be mapped.
+
+Follow-up handoff: Claude owns live database extraction and the Wine process.
+Requested one Genesis L4 C-string capture for standalone replay; actual US004
+schema, blob decoding, native startup/wave signatures, pitch units, and the
+complete trope-to-contour mapping remain open. No live container changes were
+made in this static pass.
