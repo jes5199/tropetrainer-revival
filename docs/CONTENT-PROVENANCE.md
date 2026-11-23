@@ -12,6 +12,35 @@ and what needs clearance.
 
 ---
 
+## Build stance: proceeding on the assumption of obtaining permission
+
+**Decision (jes):** build the reimplementation assuming we can clear the rights to all the third-party
+content, i.e. **reuse the original extracted data directly** (Kinnor's BHS-based Hebrew, the
+English translation, the trope melodies, the prayers, the Simanei Nusach symbols) rather than swapping
+in public-domain substitutes. This simplifies the build; the trade-off is that shipping/publishing
+**must wait on the clearances below**. (Internal development/RE on lawfully-owned copies is fine now;
+these clearances gate *distribution*.) Note the app registers as **"Kinnor Revival"** — if this project
+is reviving Kinnor itself, Kinnor's *own* rights (and quite possibly the original contributor
+agreements) may already sit with it.
+
+### Clearance checklist (what to secure, from whom)
+
+| Item | Rights holder | Likely path / notes |
+|---|---|---|
+| **Hebrew biblical text (BHS)** | **Deutsche Bibelgesellschaft** (die-bibel.de) | They license the electronic BHS commercially — get a redistribution license. (Or substitute PD **WLC** if a license proves costly.) |
+| **Talmud (Bavli/Yerushalmi)** | **Mechon Mamre** (mechon-mamre.org) | Confirm their reuse terms cover this use (they permit attributed reuse). |
+| **SoX** | SoX authors — **GPL** | No permission to ask; just meet GPL terms. In a *browser* rebuild you likely won't ship SoX at all (use Web Audio), avoiding copyleft entirely. |
+| **Trope transcriptions** (Jacobson, Rosowsky, Binder, + contributing cantors) | the authors/estates & cantors | Kinnor almost certainly had contributor agreements — **check whether the revival inherits them**; otherwise re-clear with Jacobson / the Rosowsky & Binder estates / each hazzan. |
+| **"Simanei Nusach" symbols** | **Neil L. Schwartz & Thomas G. Buchler** (personally) | Buchler is a Kinnor developer — likely clearable within the revival. |
+| **Hebrew fonts** | font foundries (TBD) | Identify each; license, or swap for OFL fonts (SIL Ezra/Taamey) with no licensing needed. |
+| **Kinnor's own content** (tutorials, encoding, English translation, Intro.mas, software) | **Kinnor Software, Inc.** (defunct) | If the revival holds/acquires Kinnor's assets, this is already yours; otherwise trace the successor rights-holder. |
+| **DECtalk engine** | **Fonix / SpeechFX** | *Separate track:* either an OEM license, or the browser **emulator** already underway (`tropetrainer-revival-js`) — not a content clearance. |
+
+Until each row is cleared, the repo stays interoperability/preservation-only; the sections below give
+the per-item detail behind this checklist.
+
+---
+
 ## What the app's About screen credits (verbatim, the shipped notices)
 
 - `© Copyright 2000–2017 Kinnor Software, Inc. All rights reserved.`
