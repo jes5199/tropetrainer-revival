@@ -31,8 +31,10 @@ Across all **1,940** prayers (`align-lyrics-notes.py stats`):
   the counterexamples — e.g. *Avinu Malkeinu Tshuva*, indices 803–815 each sung twice — are documented
   in `docs/TROPE-TO-VOICE.md` §9.)
 
-This gives a **falsifiable target** for any candidate Heb→syllable tokenizer: for a song with no
-repeats, it must produce exactly `distinct Lyr_Idx` syllables.
+This gives a **necessary check** for any candidate Heb→syllable tokenizer: for a song with no repeats,
+it must produce exactly `distinct Lyr_Idx` syllables. It is **not sufficient** — a matching count does
+not prove the boundaries fall in the right places (two different tokenizations can share a count). The
+boundary *positions* must be validated by the per-syllable `<Elem>` alignment, not by totals alone.
 
 ### Special `Lyr_Idx` (negative) — not yet fully pinned
 - `-2` (1,820 songs): overwhelmingly `Pitch="-"`, `Dur` in `l/k`, `Syl_Start=FALSE` → a **rest /
@@ -62,32 +64,38 @@ from the `Heb` string to "18 syllables, split here" is exactly the tokenizer tha
 
 ## Digit-runs in the notation: known tropes vs. unknown numeric markers
 
-Two-digit numeric runs are embedded in words. The executable's dispatch (`docs/US004-FORMAT.md`)
-confirms **eight** as trope codes. Splitting even-length maximal digit-runs into 2-digit chunks (the
-dispatch reads 2-char codes — a reasonable but not independently proven segmentation) across the whole
-prayer corpus, the **known trope codes account for ~75,990 chunks and ~24,899 are something else:**
+Numeric runs are embedded in words. The executable's dispatch classifies them as **cantillation
+trope codes**. The eight most common were confirmed earlier (`docs/US004-FORMAT.md`); the remaining
+frequent codes — which this doc previously listed as "unknown" — have now been identified from the
+same dispatch trace by `codex-tropetrainer-revival` as the rest of the standard trope set, e.g. `81`
+REVIA, `13` DECHI, `80` ZAKEF KATON, `03` PASHTA, `33` DOUBLE PASHTA, `91` TEVIR, `94` DARGA, `11`
+MUGRASH, `60` OLEH, `83` PAZER, with context-dependent ones (`70` MAPACH, `63` KADMA, `82`
+TZINNORIT/ZARKA, `61` AZLA/GERESH). The authoritative, evidenced code→trope map (with comparison
+addresses and the exact context rules — e.g. `82`: non-Tehillim→ZARKA, Tehillim→TZINNORIT) is the
+dispatch table in `docs/TROPE-TO-VOICE.md` §2; this doc defers to it rather than restating it. **Takeaway for the
+notation grammar: these digit-runs are tropes, so the earlier "unknown numeric marker" question is
+largely resolved.** One code still genuinely outside the dispatch: `25` (6,443× in the prayer corpus) —
+keep it flagged as unidentified.
 
-| 2-digit | corpus count | status |
-|---|---:|---|
-| `35` / `95` | 22,172 / 251 | **METEG** (known) |
-| `00` | 16,113 | **SOF_PASUK** (known) |
-| `75` | 10,604 | **SILLUQ** (known) |
-| `74` | 9,112 | **MUNACH** (known) |
-| `71` | 7,440 | **MERCHA** (known) |
-| `92` | 5,631 | **ETNACHTA** (known) |
-| `73` | 4,643 | **TIPCHA** (known) |
-| `81` `11` `13` `70` `25` `80` `03` `05` `63` `91` `60` `94` `02` `82` `33` `83` `93` `61` `64` `62` `01` … | 4,776 … down | **UNKNOWN** — not in the confirmed trope set |
+### Correction: digit-runs are NOT uniformly 2-digit
+The earlier "split into 2-digit chunks" inventory was only a heuristic, and the data disproves it as a
+grammar rule:
+- **3-digit runs are common** in the notation (≈570k across prayers+readings vs ≈607k 2-digit), so a
+  tokenizer cannot assume codes are two characters.
+- A literal **`1462`** occurs (×2 in the corpus) and is matched *whole* by the dispatch
+  (→ TELISHA_GEDOLA_AND_GERSHAYIM, per Codex), proving multi-code literals exist.
 
-The unknown codes (led by `81`, `11`, `13`, `70`, `25`, `80`) are frequent enough to be structural, not
-noise. They are candidates for **vowel/stress/secondary-cantillation markers** or additional tropes not
-yet in the confirmed dispatch set. They are **not** classified here — doing so requires correlating
-each code's position against the aligned `<Elem>` stream (which syllable it attaches to, whether it
-coincides with a phrase boundary `EOP`, upbeat, etc.), which the harness now makes possible.
+(The very long all-`0` runs seen when scanning raw XML are the `O1..O7`/`NO1..NO7` option-mask
+attributes, **not** lyric notation — the harness inventories only `Verse/@Heb`, which avoids them.)
+So the open problem is not "classify the codes" but **segment the notation correctly** (where does one
+code/vowel/consonant end and the next begin) — which is the tokenizer below.
 
 ## Open items (in priority order)
-1. **Build the Heb→syllable tokenizer** and validate it against the no-repeat songs' `distinct Lyr_Idx`
-   counts (self-verifying). This is the core deliverable.
-2. **Classify the unknown 2-digit codes** by positional alignment with the `<Elem>` stream.
+1. **Build the Heb→syllable tokenizer** and validate it against the no-repeat songs — count match
+   (necessary) *and* per-syllable boundary positions against the `<Elem>` stream (sufficient). This is
+   the core deliverable.
+2. **Resolve `25`** (the one frequent code still outside the dispatch) and confirm segmentation of
+   multi-code literals like `1462` by positional alignment with the `<Elem>` stream.
 3. Confirm `Lyr_Idx = -1` semantics (melisma?) vs `-2` (rest).
 4. Separate the vowel/consonant/stress alphabet within a syllable (needed for the phoneme stage,
    `docs/TROPE-TO-VOICE.md` §6).
