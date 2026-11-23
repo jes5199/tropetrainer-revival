@@ -1,0 +1,512 @@
+  <COMMENT>--------------------------------------------------------------------------</COMMENT>
+  <TROPEDEF NAME="Sephardic - Syrian" TYPE="Tehillim" ENCODING="TAAMEI_EMET" TRUNCATE_EXTRA_UPBEATS="TRUE" PITCHBEND="0" KEY="E MINOR" ASSIMILATE_PITCH="False" ASSIMILATE_RHYTHM="True" DESCRIPTION="The standard melody of Spanish-Portuguese synagogues.">
+    <LESSON_NOTES NAME="LESSON_NOTES">
+      <NOTE NAME="TELISHA_GEDOLA">Other than this difference, both tropes are sung with the same melody.</NOTE>
+      <NOTE NAME="AZLA_AND_GERESH">The only way to tell them apart is by the syllable over which they appear. Sephardim do not differentiate between them, singing them with the same melody. %GERESH% is sometimes found by itself, and sometimes is preceded by %KADMA%, which is, in turn, sometimes preceded by %TELISHA_KETANA% and %MUNACH%:</NOTE>
+      <NOTE NAME="DOUBLE_PASHTA_IN_TEVIR">%DOUBLE_PASHTA% has a special and different melody for each of the last two syllables -- the ones with the tropes.</NOTE>
+      <NOTE NAME="SEGOL_PHRASES">%MUNACH% has a special melody in %SEGOL% phrases. When %MUNACH% comes before %SEGOL%, it has a one note melody that is the same as the first note of the %SEGOL% melody. When %MUNACH% appears before %ZARKA%, it has its a different melody.</NOTE>
+      <NOTE NAME="MUNACH_IN_REVIA_PHRASES">In niggun style taught by Moses Gaster for Haftarot, the %MUNACH% has a different melody than the melody you learned for %MUNACH% before %ETNACHTA% and %ZAKEF_KATON%. The melody of %MUNACH_LEGARMEH% is different than the melody for %MUNACH% before a %REVIA%. When two %MUNACH_LEGARMEH%s appear next to one another, both are chanted the same way.</NOTE>
+      <NOTE NAME="BASIC_ZAKEF_KATON_MELODY">Note that the %ZAKEF% trope looks just like the %MUNACH% which we learned in the %ETNACHTA% phrase lesson. The %ZAKEF% before a %ZAKEF_KATON% has a different melody than the %MUNACH% before an %ETNACHTA%.</NOTE>
+      <NOTE NAME="DOUBLE_PASHTA">This doubled %PASHTA% has the name %DOUBLE_PASHTA%. A special and different melody is used for each of the last two syllables -- the ones with the tropes. When you are listening to the phrase on the right, notice the difference between the %DOUBLE_PASHTA% and the %PASHTA%.</NOTE>
+      <NOTE NAME="SOF_PASUK_MELODY">A very important fact about tropes is that several tropes have a different melody when sung in different places. %MERCHA% is one of a couple of tropes whose melody changes in this way. In this case, notice that the first %MERCHA% in the phrase sounds just like the %MERCHA% you learned from the %ETNACHTA% phrase. The second %MERCHA% -- the one that is followed by the %SOF_PASUK% has a different melody. When %MERCHA% is followed by %TIPCHA% it is sung one way; when it is followed by %SOF_PASUK%, it is sung differently.</NOTE>
+    </LESSON_NOTES>
+    <TROPE NAME="SILLUQ" DISP="SILLUQ">
+      <CONTEXT DEFAULT="TRUE" is="not by itself and after any conjunctive other than tarcha munach">
+        <NOTES>
+          <NOTE PITCH="e" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="DISJUNCTIVE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="MUNACH" AFTER_AFTER="TIPCHA">
+        <NOTES>
+          <NOTE PITCH="g" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="4"/>
+          <NOTE PITCH="e" DURATION="12"/>
+          <NOTE PITCH="d" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="MERCHA" DISP="Mercha">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="OLEH" is="Yored">
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT TROPE_GROUP="REVIA">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT TROPE_GROUP="xSOF_PASUK">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="4" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="2"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="SILLUQ">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="OLEH">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="e" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="MUNACH">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="ETNACHTA" >
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT TROPE_GROUP="ETNACHTA">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="DECHI" >
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="TIPCHA" BEFORE="SILLUQ" >
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="TIPCHA" DISP="Tarcha">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT TROPE_GROUP="SOF_PASUK">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="4" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="ETNACHTA" DISP="ATNACH">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+          <NOTE PITCH="g" DURATION="8"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="DECHI">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="5"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="MUNACH">
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="5"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="REVIA">
+      <CONTEXT DEFAULT="TRUE" IS="REVIA GADOL">
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8"/>
+          <NOTE PITCH="e" DURATION="12"/>
+          <NOTE PITCH="d" DURATION="12"/>
+          <NOTE PITCH="c" DURATION="12"/>
+          <NOTE PITCH="d" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="MUGRASH" IS="REVIA MUGRASH">
+        <NOTES>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="e" DURATION="4"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="OLEH" IS="REVIA KATON">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="9"/>
+          <NOTE PITCH="e" DURATION="9"/>
+          <NOTE PITCH="f" DURATION="9"/>
+          <NOTE PITCH="g" DURATION="4"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="YERACH_BEN-YOMO" IS="GALGAL">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="9"/>
+          <NOTE PITCH="e" DURATION="9"/>
+          <NOTE PITCH="f" DURATION="9"/>
+          <NOTE PITCH="g" DURATION="4"/>
+          <NOTE PITCH="f" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="PAZER">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="MAPACH" DISP="Mehupach">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="9"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="PESIK">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="3"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="ZARKA">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="e" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="f" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="g" DURATION="4"/>
+          <NOTE PITCH="f" DURATION="8"/>
+          <NOTE PITCH="g" DURATION="8"/>
+          <NOTE PITCH="f" DURATION="5"/>
+          <NOTE PITCH="e" DURATION="12"/>
+          <NOTE PITCH="d" DURATION="7"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="TZINNORIT">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="PAZER" DISP="Pazer gadol">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="3"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="SHALSHELET">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="PESIK">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="3"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="KADMA" DISP="Azla">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="PESIK">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="3"/>
+          <NOTE PITCH="e" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="ILLUY">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="d" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="d" DURATION="8"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="SEGOL" DISP="Segolta">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="C" DURATION="6" UPBEAT="TRUE"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="TELISHA_KETANA" DISP="Talsha">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="C" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="E" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <COMMENT>Sephardim don't destinguish Telisha Ketana from Telisha Gedola</COMMENT>
+    <TROPE NAME="TELISHA_GEDOLA" DISP="Talsha">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="C" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="E" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="AZLA" DISP="Gereesh">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="D" DURATION="9" UPBEAT="TRUE"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="GERESH" DISP="Gereesh">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="D" DURATION="9" UPBEAT="TRUE"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>    
+    <COMMENT>When a Pashta appears on the next-to-last syllable, two Pashtas are put on the word, one on the last syllable, and one on the next-to last syllable. Ashenazim ignore the left Pashta and sing the melody on the right Pashta. Sephardim call this combination Trei-Kadmin, and sing a melody on each Pashta. In this file, the left Pashta is called Pashta and the right Pashta is called DOUBLE_PASHTA. To make this sound right for Ashkenazim, be sure to add a DOUBLE_PASHTA trope name entry with the melody to be sung on the first Pashta (for ashkenazim all but the last note) and an 'AFTER="DOUBLE_PASHTA"' context to PASHTA with the melody to be sung on the second Pashta (for ashkenazim, the last note).</COMMENT>
+    <TROPE NAME="PASHTA" DISP="KADMA">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="E" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="E" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="DOUBLE_PASHTA">
+        <NOTES>
+          <NOTE PITCH="E" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="D" DURATION="8"/>
+          <NOTE PITCH="F" DURATION="8"/>
+          <NOTE PITCH="E" DURATION="8"/>
+          <NOTE PITCH="b" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="DOUBLE_PASHTA">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="MAPACH">
+        <NOTES>
+          <NOTE PITCH="E" DURATION="8"/>
+          <NOTE PITCH="F" DURATION="8"/>
+          <NOTE PITCH="E" DURATION="8"/>
+          <NOTE PITCH="D" DURATION="8"/>
+          <NOTE PITCH="F" DURATION="8"/>
+          <NOTE PITCH="E" DURATION="8"/>
+          <NOTE PITCH="b" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="MUNACH_LEGARMEH" DISP="Shofar Holech Pasek">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="C" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="C" DURATION="8"/>
+          <NOTE PITCH="E" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="ZAKEF_KATON">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="a" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="C" DURATION="6"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT AFTER="MUNACH">
+        <NOTES>
+          <NOTE PITCH="b" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="C" DURATION="6"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="ZAKEF_GADOL">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="D" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="E" DURATION="6" UPBEAT="TRUE"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="GERSHAYIM" DISP="Shenei Gereesheen">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="D" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="E" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="DARGA">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="a" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="a" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="9"/>
+          <NOTE PITCH="g" DURATION="9"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="MUNACH" TROPE_GROUP="REVIA">
+        <NOTES>
+          <NOTE PITCH="b" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="C" DURATION="8"/>
+          <NOTE PITCH="D" DURATION="8"/>
+          <NOTE PITCH="E" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+      <CONTEXT BEFORE="TEVIR">
+        <NOTES>
+          <NOTE PITCH="a" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="a" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="9"/>
+          <NOTE PITCH="g" DURATION="9"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="TEVIR">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="f#" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="g" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="a" DURATION="6"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="YETIV">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="E" DURATION="4" UPBEAT="TRUE"/>
+          <NOTE PITCH="E" DURATION="4"/>
+          <NOTE PITCH="b" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="PESIK">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="" DURATION=""/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="MERCHA_CHEFULAH">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="b" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="C" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="a" DURATION="4"/>
+          <NOTE PITCH="g" DURATION="4"/>
+          <NOTE PITCH="f" DURATION="4"/>
+          <NOTE PITCH="g" DURATION="4"/>
+          <NOTE PITCH="a" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+    <TROPE NAME="KARNEI_FARAH">
+      <CONTEXT DEFAULT="TRUE">
+        <NOTES>
+          <NOTE PITCH="g" DURATION="8" UPBEAT="TRUE"/>
+          <NOTE PITCH="a" DURATION="4"/>
+          <NOTE PITCH="b" DURATION="4"/>
+          <NOTE PITCH="C" DURATION="4"/>
+          <NOTE PITCH="E" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="b" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="9"/>
+          <NOTE PITCH="D" DURATION="9"/>
+          <NOTE PITCH="C" DURATION="4"/>
+        </NOTES>
+      </CONTEXT>
+    </TROPE>
+  </TROPEDEF>
