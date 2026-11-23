@@ -360,3 +360,41 @@ formula. This is a reproducible test vector, not a live-verified activation.
 The application's separate serial validation and acceptance of a one-word name
 have not been established; its instructions request a first and last name.
 This example does not establish PRO or unlimited-export entitlements.
+
+## V6 update window: version record and release-note display
+
+Static trace in `FUN_01bf3790`, using the saved v6 runtime addresses:
+
+- `Version6.txt` is fetched at `01bf4077..01bf4084` with timeout 10.
+  The response is split on **commas** at `01bf4b9f..01bf4ba7`.
+  A dotted string such as `6.0.999` does not supply the required array fields.
+- Zero-based field 0 is converted with `Val` and compared against the app's
+  version getter selector 0 (`0164cd41 -> AppIntegerVersionStuffGetter`).
+  Field 2 is compared against getter selector 2 (`0164c7f3`). These correspond
+  to the first and third numeric version components; field 1 is not read by
+  this handler. Field 3 is trimmed and used as the installer download URL
+  after the user accepts the download prompt (`01bf5cc7..01bf5cdf`).
+- The first comparison path reports no update when both remote components
+  0 and 2 are less than or equal to their installed counterparts. The free
+  update path requires equal component 0 and strictly greater component 2
+  (`01bf56dd..01bf58e9`). Remaining cases reach the new-major-release message.
+- `TT6RelNotes.txt` is fetched as a response **body**, with timeout 30, at
+  `01bf4ca6..01bf4cb9`, before the version comparisons. It is held in local
+  `-30`. Fetching it does not itself populate the window.
+- On the free-update path, a nonempty release-note body is assigned to the
+  control returned by the form's vtable slot `+b0`, at `01bf5a75`.
+  Its setter `0167be79` calls framework **`editTextSetter`** at `0167beb4`.
+  This is plain text, not HTML loaded in an HTMLViewer. Adjacent controls are
+  made visible via `0165a809 -> ControlVisibleSetter`.
+
+A candidate display test for build 6.0.422 is a four-field record such as
+`6,0,999,http://www.kinnor.com/disabled-update` and a nonempty plain-text notes
+body. Decline the download prompt: selecting a newer version to show news also
+exposes the installer-download workflow; this trace does not identify a
+news-only response flag. HTML markup would be passed to the text setter.
+An equal-version record avoids the update offer but does not show these notes
+through this branch. No special delimiter or HTML parsing is applied to the
+notes body in this path.
+
+These are static findings, sent to Claude for live verification and integration
+in the server. Annotated listing: `/tmp/codex-trope-analysis/updates.txt`.
