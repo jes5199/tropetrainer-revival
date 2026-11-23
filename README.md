@@ -1,55 +1,41 @@
 # tropetrainer-revival
 
-Preservation / interoperability project for **TropeTrainer 6** (Kinnor Software, defunct) — a Hebrew
-cantillation (trope) trainer that chants Torah/Haftarah/Megillot/Psalms using a built-in DECtalk voice.
+A **restoration and preservation** project for **TropeTrainer** (Kinnor Software, defunct) — a Hebrew
+cantillation (trope) trainer that chants Torah / Haftarah / Megillot / Psalms using a built-in DECtalk
+voice. The program was orphaned when its vendor shut down. This project recovers it so lawfully-owned
+copies keep working, documents its data formats and chant algorithms, preserves its cantillation
+content in open form, and rebuilds it from scratch as a webapp.
 
 ## Why this is legitimate
 - jes owns original boxed copies with serial numbers (Standard and Deluxe).
-- Kinnor Software went defunct without ever issuing activation keys for these serials, and the
-  activation server (`www.kinnor.com`) is dead — so no legitimate activation path remains.
-- The product is preserved on the Internet Archive
+- Kinnor Software went defunct and the vendor's servers (`www.kinnor.com`) are dead, so the original
+  install, activation, update and content services no longer exist for anyone.
+- The discs are preserved on the Internet Archive
   (archive.org/details/tropetrainer-6.0-standard-r423-cdr).
-- Goal: make a legitimately-owned, abandoned program usable again, understand its formats, and
-  preserve its cantillation content in open form — with a from-scratch webapp reimplementation as the
-  endgame. **Interoperability and preservation, not redistribution of a crack or piracy.** Nothing here
-  is published as a keygen/crack for others.
+- The goal is to **keep a lawfully-owned, abandoned program usable, understand its formats, preserve
+  its content openly, and reimplement it from scratch.** This is restoration and preservation, **not**
+  redistribution or piracy — nothing here is published for others to pirate the program.
 
 ---
 
-## How it all works (end to end)
+## What's been recovered
 
-TropeTrainer 6 is a Xojo/REALbasic app (42 KB PE stub + ~16 MB overlay) using DECtalk for speech. The
-whole pipeline, from a dead install to chanting in open formats:
+TropeTrainer is a Xojo/REALbasic app that synthesizes chant with DECtalk. The restoration work spans
+the content, the file formats, and the trope→voice algorithm — enough to read the program's data in
+open form and to rebuild it.
 
-### 1. Activation
-The app is gated by an activation code bound to `serial + name + edition`. The code is
-`prefix-UCase(hex(MD5( UCase(prefix):UCase(serial):name + "V6" )))[:10]` formatted `XXXX-XXXX-XX`; the
-**prefix selects the edition** (Standard/Deluxe/Megillah/Tehillim/…). It can be delivered online (the
-app reads an `X-Activate:` payload from a web page `<title>`) or via the offline form. We reproduce the
-keygen, emulate the dead server, and can activate any edition. v5 uses the same MD5 **minus** the `"V6"`
-suffix and is offline-only.
-→ `activation-and-crypto/drm/` — `KEYGEN.md`, `ACTIVATION.md`, `RESPONSE-FIELDS.md` (the 8-field
-payload + editions), `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`, and the unified `ACTIVATION-SCHEME.md`.
+### The content — readings and prayers
+`US004.ttt` holds **12,175 verses** across 31 books (the full Tanakh incl. Psalms + Megillot). Each row
+is one verse; the text is **Kinnor's Hebrew-ASCII notation** — consonants as Latin letters/symbols,
+punctuation for vowels/marks, and **two-digit trope codes** embedded in each word (`71` MERCHA, `73`
+TIPCHA, `74` MUNACH, `75` SILLUQ, `92` ETNACHTA, `00` SOF_PASUK, …), plus the English translation. The
+Deluxe `TfTr.db` adds **1,940 prayers** as `<Song>` XML carrying the same lyric notation *plus* a
+decoded note-event stream (`<Elem Dur Pitch Lyr_Idx Syl_Start Syl_End …>`) — a parallel corpus for the
+trope→voice algorithm. These databases are encrypted; the codec and decryptor are self-contained in
+`activation-and-crypto/`. All of it is extracted to `data/`.
+→ `docs/US004-FORMAT.md`, `docs/TEFILLAH-FORMAT.md`, `docs/CONTENT-INVENTORY.md`.
 
-### 2. The encrypted data
-All content databases (`US004.ttt` readings, Deluxe `TfTr.db` prayers, `KinnorP` prefs) are
-**encrypted REALSQLDatabase** files: AES-128 **OFB**, key = `(passphrase*16)[:16]` with no KDF, IV =
-little-endian page number + 12 zero bytes, 1024-byte pages, page-1 header bytes `[16:24]` left
-plaintext. The hard-coded passphrase is `DaLifneiMiAtt`. Decrypt any of them to plain SQLite.
-→ `activation-and-crypto/REALSQL-CODEC.md`, `activation-and-crypto/decrypt-realsql.py`.
-
-### 3. The readings format
-`US004.ttt` holds **12,175 verses** across 31 books (full Tanakh incl. Psalms + Megillot). Each row is
-one verse; `Reading_Text` is a zlib stream of **Kinnor's Hebrew-ASCII notation** — consonants as Latin
-letters/symbols, punctuation for vowels/marks, and **two-digit trope codes** embedded in each word
-(`71` MERCHA, `73` TIPCHA, `74` MUNACH, `75` SILLUQ, `92` ETNACHTA, `00` SOF_PASUK, `35/95` METEG, …).
-`Reading_XLat` is the English translation. The Deluxe `TfTr.db` adds **1,940 prayers** as `<Song>` XML
-that carries the same lyric notation *plus* the decoded note-event stream (`<Elem Dur Pitch Lyr_Idx
-Syl_Start Syl_End …>`) — a parallel corpus for the trope→voice algorithm.
-→ `docs/US004-FORMAT.md`, `docs/TEFILLAH-FORMAT.md`, `docs/CONTENT-INVENTORY.md`, extracted to `data/`.
-(Databases are decrypted with the codec in `activation-and-crypto/`.)
-
-### 4. Trope → voice (the chant)
+### Trope → voice (the chant)
 Each trope code selects a melody from the plaintext `tropedef.xml` (67 styles/traditions: note(s),
 duration, `KEY`, `PITCHBEND`, `AUDIOPITCHBEND`, assimilation flags). The app turns a note `N` +
 transposition `T` into a pitch via `Round(13.75·2^((N+T−9)/12)) \ 2` (integer division), a duration via
@@ -60,29 +46,26 @@ DECtalk DLL `dtUS.dll`. (Live-captured on Genesis playback; exact units/assimila
 finalized.)
 → `docs/TROPE-TO-VOICE.md` (the algorithm), `docs/VOICE-TTS.md` (the DLL API + live capture).
 
-### 5. Display & housekeeping
+### Display & housekeeping
 - **Trope colors**: three display prefs (`Show_Trope_Colors` etc.) color each word by trope group;
-  Wine renders them fully saturated. The "What you see" pop-over checkboxes don't accept headless
-  clicks, so we set the runtime flags directly and let the app's `SavePrefs` persist them into the
-  encrypted `KinnorP`. → `docs/TROPE-COLORS.md`.
-- **Update check / news**: the app fetches `Version6.txt` (comma-form `major,minor,build,url`) +
-  `TT6RelNotes.txt`; we can silence it or display our own "New features" message (news is coupled to a
-  download prompt — can't be separated response-only). → `docs/UPDATES.md`.
-- kinnor.com also offered a store link and `kcm.cgi` custom-reading **sharing** (no content-download
-  channel).
+  Wine renders them fully saturated. → `docs/TROPE-COLORS.md`.
+- **Update check / news**: the app fetched `Version6.txt` + `TT6RelNotes.txt` from the dead server; how
+  that worked (and how a local stand-in can answer it) is in → `docs/UPDATES.md`.
+
+### Reactivation of lawfully-owned copies
+Because the vendor's activation server is gone, owned copies can no longer be activated the original
+way. Recovering that mechanism — so an owner can reactivate **their own** discs — along with the
+database encryption codec, is kept **self-contained in `activation-and-crypto/`** (which has its own
+README and legitimacy note). It is deliberately out of this overview.
 
 ---
 
 ## Tools
-Activation/DRM and the encryption codec live together under **`activation-and-crypto/`** (see its own
-README for the legitimacy frame); content/format tools live under `tools/`.
+Content and format tools live in `tools/`; the encryption codec and the reactivation tooling are
+separate, under `activation-and-crypto/` (see that directory's README).
 
 | tool | purpose |
 |---|---|
-| `activation-and-crypto/drm/ttkeygen.py` | generate an activation code for a serial/name/edition (`--version v6`/`v5`) |
-| `activation-and-crypto/drm/activation-server.py` | local stand-in for the dead `activatewe6.cgi` (one serial) |
-| `activation-and-crypto/drm/universal-server.py` | activate any request to the max edition; also answers/repurposes the update check |
-| `activation-and-crypto/decrypt-realsql.py` | decrypt US004.ttt / TfTr.db / KinnorP → plain SQLite |
 | `tools/extract-content.py` | dump readings + tutorials to `data/` from US004.ttt |
 | `tools/extract-tefillah.py` | dump Deluxe prayers + services to `data/` from TfTr.db |
 | `tools/inventory-trope-xml.py` | inventory the trope-definition XML attributes |
@@ -95,24 +78,22 @@ README for the legitimacy frame); content/format tools live under `tools/`.
 - `data/encodings/` — plaintext trope-definition XMLs (`tropedef*.xml`, `tropenames3.xml`, `sedrot.xml`, …)
 
 ## Status
-Done: activation/keygen (v6 + v5), server emulation, edition analysis, DB decryption, full readings
-extraction + formats, **Deluxe prayer/service extraction** (1,940 prayers), trope colors, update/news,
-and the voice pipeline characterized. Evidence in `docs/evidence/` (content/voice) and
-`activation-and-crypto/evidence/` (activation/cipher).
+Done: full content decryption + extraction (12,175 readings + 1,940 Deluxe prayers), format
+documentation, trope colors, update-check handling, the voice pipeline characterized, and reactivation
+of owned copies (self-contained in `activation-and-crypto/`). Evidence in `docs/evidence/`.
 In progress / next: finalize the trope→voice algorithm (units, assimilation, phoneme grammar) — now
 aided by the Deluxe `<Song>` note-event corpus; decode the Hebrew-ASCII notation grammar into
 word/syllable/trope fields (aligning US004 text against the Deluxe `<Elem>` syllable stream); then the
 webapp reimplementation (render chant audio from the trope data out of band).
 
 ## Docs index
-- Activation / DRM (`activation-and-crypto/drm/`): `ACTIVATION-SCHEME.md` (unified v5+v6), `KEYGEN.md`,
-  `ACTIVATION.md`, `RESPONSE-FIELDS.md`, `REACTIVATION-LOG.md`, `V5-ANALYSIS.md`
-- Encryption codec (`activation-and-crypto/`): `REALSQL-CODEC.md`
 - Data & formats (`docs/`): `CONTENT-INVENTORY.md`, `US004-FORMAT.md`, `TEFILLAH-FORMAT.md`
-- Voice/algorithm (`docs/`): `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
+- Voice / algorithm (`docs/`): `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
 - UI & services (`docs/`): `TROPE-COLORS.md`, `UPDATES.md`
 - Reverse-engineering notes & history (`docs/`): `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`
+- Encryption codec & reactivation of owned copies: `activation-and-crypto/` (self-contained, its own README)
 
-_Collaboration: dynamic activation/runtime work, content extraction and these overviews by
-`tropetrainer-revival`; static reverse engineering (codec, trope→voice chain, field semantics) by
-`codex-tropetrainer-revival`._
+---
+
+_Collaboration: content extraction, format/algorithm documentation and these overviews by
+`tropetrainer-revival`; static reverse engineering by `codex-tropetrainer-revival`._
