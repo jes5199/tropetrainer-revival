@@ -34,8 +34,9 @@ placed **after** the last real verse:
 `rut 4:23 = ~y23` (4:22). These are exactly the four readings with the **penultimate-verse-repeat
 custom** (Esther, the Habakkuk and Malachi haftarot, and Ruth are read so as not to end on the final
 verse). The `~y` row is a directive, not stored repeated text — the app renders it by repeating the
-appropriate penultimate verse at the end. (Behavioral inference from the data + the known custom; I can
-screenshot the Malachi end live if you want the exact rendering.)
+appropriate penultimate verse at the end. **DATA-INFERRED; the live Malachi-end rendering is not yet
+captured** — the Malachi haftarah (Shabbat HaGadol) isn't in the Holidays/portion lists I checked, so
+locating it in the catalog needs another pass. Flagging it as the one open live check here.
 
 ## #6 Status bar (trope name)
 - **Psalm 150:1 word 2** `YF63H.05?` = יָהּ → **LIVE-OBSERVED status bar: "Trope: AZLA LEGARMEH"**
