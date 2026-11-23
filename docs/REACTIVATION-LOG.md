@@ -1,0 +1,134 @@
+# TropeTrainer 6 Reactivation — Research Lab Notebook
+
+**Purpose.** A reproducible research record of how an owner of legitimately-purchased, now-orphaned
+TropeTrainer copies can run and activate them after Kinnor Software's shutdown. The owner holds
+**several serials across several versions**, so the goal is a **reproducible, parameterized
+procedure** — given one of the owner's serials for a given version, derive a genuine activation — not
+a single hand-done unlock. This is abandonware interoperability/preservation for the lawful owner's
+own serials — not a crack or keygen for distribution. The owner's serials and any third-party codes
+are treated as private and are **not** written into this log; derivation tooling takes the serial as
+an input at run time.
+
+**Per-version scheme matrix** (to be confirmed as we go; see §5a):
+
+| Version | Voice engine | Activation scheme (expected) | Server needed? |
+|---------|--------------|------------------------------|----------------|
+| 3.2 (2005) | Dynatek TTS | static `XXXX-XXXX-XXXX` code checked client-side | no |
+| 5.0 (.356) | DECtalk | serial + full name; emailed code; 2-week grace | yes (dead) |
+| 6.0 (.422/.428) | DECtalk (HB) | serial + computer-name binding; emailed code / TinyActivation | yes (dead) |
+
+A reproducible solution documents each scheme and provides a per-version derivation that runs against
+the owner's own serials offline.
+
+**Status:** IN PROGRESS. Sections are filled as each step is executed and verified; every claim is
+backed by captured evidence (logs, screenshots, hashes) stored alongside.
+
+See `docs/FEASIBILITY.md` (formats/scope) and `docs/ACTIVATION.md` (static determination + OSINT) for
+the analysis this builds on.
+
+---
+
+## 0. What we already know (going in)
+
+- The app (`TropeTrainer6.exe`, Xojo/REALbasic) validates a **`LicenseKey`** read from an encrypted
+  prefs DB `KinnorP`; states `ActivationV6`/`Activation0`/`Activation1`; error path
+  `"Failed on LicenseKey"`. No startup registry activation value; the registry keys are empty.
+- Two dead-server calls: activation `http://www.kinnor.com/apps/activatewe6.cgi/` and an update check
+  `http://www.kinnor.com/KinnorCommon/Version6.txt`. Both must be neutralized to run offline.
+- Per-machine binding is to the **Windows computer name** (Kinnor v6 changelog; community XP-VM
+  guide), which we control.
+- App crypto surface is symmetric/hash only (MD5, Blowfish, Base64, Hex) — no public-key signature
+  verification in the app. So a valid activation state is client-reproducible in principle.
+- Offline input exists: a 6–7 digit **TinyActivation** "Key Code" (`frmQuickActivate`), too small to
+  be a signature.
+
+## 1. Environment (host-isolated)
+
+- Host: shared box (also runs live trading); **no host changes** — no host Wine, no host i386
+  multiarch. All execution is inside a Docker container.
+- Image `tropewine:1`: `ubuntu:24.04` + `wine`/`wine32:i386`/`wine64` (9.0) + Xvfb + xdotool + scrot +
+  imagemagick + python3. (Build: `scratchpad/winebox/Dockerfile`.)
+- `WINEPREFIX=/wine/prefix`, `WINEARCH=win32`, bind-mounted to the host so the generated `KinnorP`
+  and logs can be inspected after runs.
+- Network: container has outbound for installation, but `www.kinnor.com` is pinned to `127.0.0.1`
+  (`--add-host`) so the owner's serial can only ever reach the local logger — never the parked
+  domain. Activation/update traffic is captured by `scratchpad/winebox/harness/actsrv.py`.
+- Disc installer used: `TropeTrainerWinSetup.422.exe` (the owner's CD, build .422), mounted read-only.
+
+_Method guards: start with a **dummy serial** to learn the protocol with known-fake input; only after
+the local responder is built do we enter the owner's real serial (and only against localhost)._
+
+## 2. Clean install under Wine  ✅
+
+- Installer `TropeTrainerWinSetup.422.exe` (owner's CD) runs under Wine 9.0 (win32 prefix) with no
+  winetricks. Wizard: Read Me → Welcome → License (accept; license explicitly permits install on up to
+  two of the owner's computers) → Install → Finish. Evidence: `docs/evidence/install-complete.png`.
+- Installs to `C:\Program Files\Kinnor Software\TropeTrainer6\` (build 6.0.422), content to
+  `C:\ProgramData\Kinnor Software\…` (incl. the plaintext `Encodings\*.xml`), registry key
+  `HKLM\Software\Kinnor Software\TropeTrainer6\6.0.422` (empty values).
+- **One blocker + fix (reproducibility-critical):** on first launch the DECtalk voice (`US002.ttt`,
+  the engine+US-English voice) fails to *open* because the container has no sound card
+  (`ALSA: cannot find card '0'`). Wine loads the DLL fine (`+loaddll` confirms); the failure is the
+  TTS *open* (it opens a `winmm`/ALSA output). That cascades to a fatal
+  `NilObjectException → "The application must shut down."` **Fix:** give Wine a dummy ALSA sink —
+  `/etc/asound.conf` with `pcm.!default { type null }` / `ctl.!default { type null }`. After that the
+  app runs. (So: TTS is not optional for the app to start, even though we don't need real audio yet.)
+
+## 3. First launch & the dead-server calls  ✅
+
+- With `kinnor.com → 127.0.0.1` (local logger) the app starts to the activation dialog and, choosing
+  Demo, into the full main UI (toolbar: Recent/Readings/Tutor/Calendar/What you see/What you hear/
+  Print/Export/Play/…). No crash from the dead update server in this build/run — the redirect absorbs
+  the `Version6.txt` fetch. (The community-reported update-checker crash is on the .428 Deluxe build;
+  our .422 disc build reaches Demo cleanly.)
+- Note: the Demo grace-expiry date rendered as `1/1/1904` (Xojo date epoch = uninitialized first-run
+  timestamp) — cosmetic here.
+
+## 4. Activation UI & structure  ✅ (protocol capture: in progress)
+
+Two activation paths (evidence: `docs/evidence/activation-quickactivate.png`,
+`docs/evidence/activation-offline-form.png`):
+
+**A. Quick activation (online)** — `frmQuickActivate`: "Enter your seven digit Key Code" + **Activate**.
+Labeled *"requires your computer to be connected to the internet"* → POSTs to
+`http://www.kinnor.com/apps/activatewe6.cgi/`. Also offers "Continue without activation (Demo mode)",
+"Offline activation", "Help". _(Capturing the exact POST against the local stand-in is the next step.)_
+
+**B. Offline activation** — "Enter activation information" form, a **client-side challenge/response,
+no network**:
+- Inputs: **Full name**, **Serial number**. Displays **Computer name** (= Wine/host name) and a
+  128-bit **challenge `ID`**, shown as 8×16-bit groups, e.g. `9935-EEC8-C8EF-3EBE-FFFC-FE84-A24C-1AE9`.
+- You enter an **activation code** → **Continue (to activate)** → the client **verifies it locally**
+  and activates. No server is contacted on this path.
+- **Finding:** the displayed `ID` is **independent of the name and serial** (unchanged after entering
+  a dummy name + dummy serial) ⇒ `ID` is a function of the machine (computer name) only. So the
+  accepted activation code is `code = F(ID/computer-name, serial, name)`, and **F is evaluated inside
+  the client** — exactly the reproducible target. Cracking F yields a server-free activation for any
+  of the owner's serials.
+
+_All inputs used so far are throwaway (`Test User`, `AAAA-BBBB-CCCC`); the owner's real serials have
+not been entered. The `ID` shown is specific to this disposable container, not sensitive._
+
+## 5. The activation algorithm / LicenseKey derivation
+<!-- TODO: how serial (+ name + computer name) maps to the accepted code / LicenseKey; which
+     symmetric/hash primitive; where any embedded secret lives. Evidence-backed. -->
+_pending_
+
+### 5a. Generalization across serials/versions
+<!-- TODO: confirm the derivation is a pure function of (serial, name, computer-name, version-salt);
+     show it reproduces the accepted code for >1 of the owner's serials; note any per-version
+     differences (3.2 static vs 5.0/6.0). Deliverable: a small local tool `serial -> activation`. -->
+_pending_
+
+## 6. Reactivating the owner's serial (fresh KinnorP)
+<!-- TODO: performing a genuine activation of the owner's serial, producing a NEW KinnorP (not a
+     transplant); verifying the app reports activated and features unlock. -->
+_pending_
+
+## 7. Reproducible procedure (summary for an owner)
+<!-- TODO: the minimal, ordered steps an owner follows for their own serial. -->
+_pending_
+
+## 8. Open issues / limits
+<!-- e.g. DECtalk audio (rights + Wine), CEF help UI rendering, Mac path. -->
+_pending_

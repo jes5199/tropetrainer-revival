@@ -1,0 +1,8 @@
+# scratch / large binaries / untrusted downloads never belong in the repo
+*.iso
+*.bin
+*.exe
+*.dll
+*.ttt
+*.db
+*.zip
