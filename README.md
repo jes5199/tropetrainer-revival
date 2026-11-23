@@ -94,6 +94,7 @@ webapp reimplementation (render chant audio from the trope data out of band).
 - Voice / algorithm (`docs/`): `TROPE-TO-VOICE.md`, `VOICE-TTS.md`
 - UI & services (`docs/`): `TROPE-COLORS.md`, `UPDATES.md`
 - Status & backlog (`docs/`): `DECODING-STATUS.md` (done / partial / untouched, with leads)
+- Content provenance & licensing (`docs/`): `CONTENT-PROVENANCE.md` (what texts exist, their source + copyright status, reuse guidance)
 - Reverse-engineering notes & history (`docs/`): `RE-codex-notes.md`, `HANDOFF-RE.md`, `FEASIBILITY.md`
 - Encryption codec & reactivation of owned copies: `activation-and-crypto/` (self-contained, its own README)
 
