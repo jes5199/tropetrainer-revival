@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "title": "Hebrew (Kinnor ASCII notation) -> DECtalk ARPABET phoneme map",
+    "scope": "TropeTrainer 6 chant synthesis; mapping used by GetPhonemes/GetConsonantSound/GetVowelSound before the DECtalk speak() call.",
+    "evidence": [
+      "notation: data/readings.jsonl book=gen, Rishon = Gen 1:1-2:3 (34 verses)",
+      "resolved vowels/boundaries: docs/evidence/hebchar-syllabicate-capture.txt (VowelSound + StartOfSyllable per HebChar)",
+      "DECtalk command string: docs/evidence/dectalk-speak-breisheet-rishon-207.txt (7832 [:index mark N] syllable groups, [:phon arpa on][:lang he])"
+    ],
+    "method": "Aligned the three views by word/syllable order. Each [:index mark N] group is 'CONSONANT-phonemes VOWEL<dur,pitch>'; a \"'\" before a vowel is a stress/pitch marker; a trailing \"-\" means no following space; a bare 'JH<dur,>-' between groups is a word-separator/guttance glottal. VowelSound codes in the live capture are identical to the DECtalk vowel tokens (vowel mapping is identity).",
+    "examples_notation": "mN = [:index mark N] in the 207 command string; words quoted in Kinnor ASCII notation.",
+    "honesty": "Only letters/vowels that actually occur in the Genesis Rishon sample are directly evidenced. Samekh is absent (predicted, not evidenced). Some dagesh-forte geminates and the guttural 'AL'/'HHHHAL' variants are evidenced but their exact context rule is only partially pinned; see coverage."
+  },
+
+  "consonants": {
+    ")":  {"letter": "alef",  "dectalk": "JH|AL",  "sound": "glottal stop / silent", "note": "guttural: see gutturals block. Default JH; AL when intervocalic (after a vowel-final prefix or inside a word).", "example": "B.:R\")$IYT rei) -> R EY JH (m1); HF/)OWR -> AL O R (m112)"},
+    "B.": {"letter": "bet+dagesh", "dectalk": "B", "sound": "/b/", "example": "B.:R\")$IYT 'be' (m0); B.FRF) 'ba' (m5)"},
+    "B":  {"letter": "bet (rafe)", "dectalk": "V", "sound": "/v/ (spirantized)", "example": "WF/BOHW. 'vo' (m41); K.IY-+OWB 'tov' (m116)"},
+    "G":  {"letter": "gimel", "dectalk": "G", "sound": "/g/", "example": "BI/D:GAT 'gat' (m1289)"},
+    "G.": {"letter": "gimel+dagesh", "dectalk": "GG", "sound": "/g/ (geminate)", "example": "HA/G.:DOLIYM (m2198)"},
+    "D":  {"letter": "dalet", "dectalk": "D", "sound": "/d/", "example": "bare D syllables e.g. (m667)"},
+    "D.": {"letter": "dalet+dagesh", "dectalk": "DD", "sound": "/d/ (geminate)", "example": "WA/Y.AB:D.\"L 'del' (m120)"},
+    "H":  {"letter": "he", "dectalk": "H", "sound": "/h/", "example": "HA (m13); )ELOHIYM 'him' (m9)"},
+    "W":  {"letter": "vav (consonant)", "dectalk": "V", "sound": "/v/", "example": "W:/ 've' (m18); WF/ 'va' (m40)"},
+    "W.": {"letter": "vav+dagesh = shureq", "dectalk": "U", "sound": "vowel /u/ (mater, not a consonant)", "example": "TO33HW. 'hu' (m38)"},
+    "Z":  {"letter": "zayin", "dectalk": "ZZ", "sound": "/z/", "note": "no bare 'Z' token occurs in the sample; zayin is always spelled ZZ (even without dagesh).", "example": "ZE80RA( 'ze' (m471)"},
+    "X":  {"letter": "chet", "dectalk": "CH", "sound": "/x/ (velar/pharyngeal fricative)", "example": "W:/XO$EK: 'cho' (m45,138); RW.XA final chet 'ach' (m58)"},
+    "+":  {"letter": "tet", "dectalk": "T", "sound": "/t/", "example": "K.IY-+OWB 'tov' (m116)"},
+    "Y":  {"letter": "yod (consonant)", "dectalk": "Y", "sound": "/y/", "example": "HA/$.FMAYIM 'yim' (m16); Y:HIY 'ye' (m85)"},
+    "Y.": {"letter": "yod+dagesh", "dectalk": "YY", "sound": "/y/ (geminate)", "example": "WA/Y.O)MER 'yo' (m78); WA/Y.IQ:RF) 'yi' (m142)"},
+    "K.": {"letter": "kaf+dagesh (qal)", "dectalk": "K", "sound": "/k/", "example": "K.IY 'ki' (m115)"},
+    "K":  {"letter": "kaf (rafe)", "dectalk": "CZ", "sound": "/x/ (spirantized khaf)", "example": "W:/XO$EK: 'shech' (m46,139); B.:TOWK: (m200)"},
+    "K.forte": {"letter": "kaf+dagesh forte", "dectalk": "KK", "sound": "/k/ (geminate)", "example": "geminate kaf (m2110)"},
+    "L":  {"letter": "lamed", "dectalk": "L", "sound": "/l/", "example": ")ELOHIYM 'lo' (m8)"},
+    "M":  {"letter": "mem", "dectalk": "M", "sound": "/m/", "example": "...MER (m79)"},
+    "M.": {"letter": "mem+dagesh", "dectalk": "MM", "sound": "/m/ (geminate)", "example": "HA/M.FYIM 'ma' (m74)"},
+    "N":  {"letter": "nun", "dectalk": "N", "sound": "/n/", "example": "P.:N\"Y 'nei' (m50)"},
+    "N.": {"letter": "nun+dagesh", "dectalk": "NN", "sound": "/n/ (geminate)", "example": "geminate nun (m1494)"},
+    "S":  {"letter": "samekh", "dectalk": "S (predicted; NOT evidenced)", "sound": "/s/", "note": "DOES NOT occur anywhere in Genesis Rishon; S cannot be confirmed from this sample. Needs another reading.", "example": null},
+    "(":  {"letter": "ayin", "dectalk": "JH|AL", "sound": "glottal / silent (guttural, treated like alef)", "note": "see gutturals block. JH at a boundary; AL intervocalic.", "example": "(AL-P.:N\"Y -> JH- AH L (m68-69); WA/Y.A(A& -> AL AH S (m224)"},
+    "P.": {"letter": "pe+dagesh", "dectalk": "P", "sound": "/p/", "example": "P.:N\"Y 'pe' (m49,70)"},
+    "P":  {"letter": "pe (rafe)", "dectalk": "F", "sound": "/f/ (spirantized)", "example": "M:RAXE73PET 'fet' (m67)"},
+    "C":  {"letter": "tsadi", "dectalk": "T S", "sound": "/ts/ (affricate, two tokens)", "example": "HF/)FREC 'retz' -> R EH T S (m23,m32)"},
+    "Q":  {"letter": "qof", "dectalk": "K", "sound": "/k/", "example": "WA/Y.IQ:RF) 'yiq' (m142); ...QER (m174)"},
+    "R":  {"letter": "resh", "dectalk": "R", "sound": "/r/", "example": "B.:R\")$IYT 'rei' (m1)"},
+    "$":  {"letter": "shin", "dectalk": "SH", "sound": "/sh/", "example": "B.:R\")$IYT 'shi' (m2)"},
+    "&":  {"letter": "sin", "dectalk": "S", "sound": "/s/", "example": "WA/Y.A(A& 'as' (m224); (\"&EB"},
+    "T":  {"letter": "tav", "dectalk": "T", "sound": "/t/", "note": "no tav/thav spirant distinction observed; both plain and rafe render T.", "example": ")\"T 'et' (m12)"},
+    "T.forte": {"letter": "tav+dagesh forte", "dectalk": "TT", "sound": "/t/ (geminate)", "example": "geminate tav (m2081)"},
+    "W.forte": {"letter": "vav+dagesh forte (consonantal)", "dectalk": "VV", "sound": "/v/ (geminate)", "example": "(m4231)"}
+  },
+
+  "dagesh_gemination_rule": {
+    "begadkefat_qal": "dagesh qal on B G D K P T hardens the stop: B.->B, G.->G(/GG when forte), D.->D(/DD), K.->K, P.->P, T->T. Without dagesh (rafe), bet->V, kaf->CZ, pe->F are spirantized; gimel/dalet/tav show no spirant variant in this sample.",
+    "dagesh_forte": "gemination is rendered by DOUBLING the DECtalk consonant token: M.->MM, N.->NN, D.->DD, G.->GG, Y.->YY, Z(->ZZ always), K.->KK, T.->TT, W.->VV, &/S.->SS.",
+    "source_flag": "the HasDagesh byte (offset -9 in the HebChar record) carries the dagesh; capture confirms e.g. B. and M. with Dag=1."
+  },
+
+  "gutturals_alef_ayin": {
+    "summary": "alef ) and ayin ( are treated identically as a glottal/guttural. They carry a vowel but add no ordinary consonant; the engine emits a glottal token.",
+    "JH": "the usual realization, incl. the bare 'JH<dur,>-' separator emitted between words/syllable groups and the quiescent (silent) alef in matres (e.g. R\")$IYT, B.FRF)).",
+    "AL": "an intervocalic/hiatus variant: seen when the guttural follows a vowel-final prefix or a preceding vowel (HF/)OWR 'ha-or' m112; LF/)OWR m151; WA/Y.A(A& m224). The SAME word )OWR is JH after Y:HIY (m87) but AL after HF/ (m112).",
+    "HHHHAL": "a sustained guttural variant observed in melisma at word-final qamats-he / mater (e.g. L:/MIYN/FH 'leminah', m1145). Context rule not fully pinned; flagged.",
+    "status": "the JH-vs-AL trigger is a documented pattern (boundary=JH, intervocalic=AL), not a byte-exact rule."
+  },
+
+  "vowels": {
+    "_rule": "VowelSound (resolved by GetPhonemes, offset -60 in HebChar) maps IDENTICALLY to the DECtalk vowel token. A leading \"'\" in the command string is a stress/pitch marker, not part of the vowel.",
+    "AH": {"hebrew": "patach / qamats (A, F)", "dectalk": "AH", "example": "B.FRF) 'ba' (m5); HF 'ha' (m13)"},
+    "EH": {"hebrew": "segol (E)", "dectalk": "EH", "example": "$ER... ; HF/)FREC 'retz' (m23)"},
+    "EY": {"hebrew": "tsere (\")", "dectalk": "EY", "example": ")\"T 'et' (m11-12); N\" 'nei' (m50)"},
+    "IY": {"hebrew": "hiriq / hiriq-yod (I, IY)", "dectalk": "IY", "example": "B.:R\")$IYT 'shi/it' (m2-3); HIYM (m9)"},
+    "O":  {"hebrew": "holam / holam-vav (O, OW)", "dectalk": "O", "example": "LO (m8); )OWR 'or' (m87)"},
+    "U":  {"hebrew": "shureq (W.) / qibbuts (U)", "dectalk": "U", "example": "TOHW. 'hu' (m38); RW.XA 'ru' (m55)"},
+    "AX": {"hebrew": "vocal shewa (bare :)", "dectalk": "AX", "note": "silent shewa has empty VowelSound and produces no vowel token.", "example": "B.: 'be' (m0); W:/ 've' (m18); Y: 'ye' (m85)"},
+    "A1": {"hebrew": "chatef-patach (:A)", "dectalk": "A1", "note": "written as 'A1<...>'; the trailing 1 is part of the token.", "example": "):A$ER 'a' (m257)"},
+    "E1": {"hebrew": "chatef-segol (:E)", "dectalk": "E1", "example": "):ELOHIYM 'e' (m7,m59)"}
+  },
+
+  "coverage": {
+    "consonants_present_in_sample": [")", "B", "G", "D", "H", "W", "Z", "X", "+", "Y", "K", "L", "M", "N", "(", "P", "C", "Q", "R", "$", "&", "T"],
+    "consonants_missing_from_sample": ["S (samekh)"],
+    "consonant_coverage": "22 of 23 Kinnor consonant letters are directly evidenced; only samekh (S) is absent (would need e.g. a verse with a samekh word).",
+    "dagesh_pairs_evidenced": {
+      "both_dagesh_and_rafe": ["bet (B./B)", "kaf (K./K)", "pe (P./P)"],
+      "gemination_evidenced": ["MM", "NN", "DD", "GG", "YY", "ZZ", "KK", "TT", "VV"],
+      "gemination_not_seen": ["SS confirmed only as tsadi's 'T S' context in-sample; a true geminate samekh/sin SS not isolated"]
+    },
+    "vowels_present_in_sample": ["AH", "EH", "EY", "IY", "O", "U", "AX", "A1", "E1"],
+    "vowels_missing_from_sample": ["chatef-qamats (O1) and any qamats-qatan distinction were not observed; no O1/U1 tokens appear"],
+    "notation_markers_not_letters": ["]", "!", "/ (morpheme boundary)", "- (maqaf)", ": . (shewa/dagesh marks)", "digit runs (trope codes)"]
+  }
+}
