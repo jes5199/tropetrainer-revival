@@ -452,3 +452,30 @@ encryption implementation.
 Independent annotated scratch listings: `coloraction.txt`, `colorsavewide.txt`,
 `colorread.txt`, `colorread2.txt`, `dbopen.txt`, and `encreg.txt` under
 `/tmp/codex-trope-analysis/`.
+
+### Saving changed color flags through the application
+
+Claude subsequently reported live proof: all three bytes initially read zero;
+setting them to one and reopening B'reisheet produced saturated group colors.
+The earlier blank/weak-color observation therefore did not establish a Wine
+color-rendering defect. This is reported live evidence, not an additional test
+performed by this static-analysis session.
+
+`01b8e6b2` is named **SavePrefs** in the registration at `01a6641d` (name
+pointer `023da5b6`), and occupies the main form's vtable slot `+4a0`.
+Its entry tests byte `0247d2bf` at `01b8ee0d`: **nonzero inhibits saving** and
+jumps to cleanup at `01b971a7`; zero proceeds into the database-write path.
+This gate is not a dirty flag that must be set to one to request saving.
+
+The main form's **Event_CancelClose**, registered at `01a653c4` with name
+pointer `023c4b9c`, is function `01ae6b80`. It calls SavePrefs through slot
+`+4a0` at `01ae6d21`, before its later handling of the inhibit byte. Thus the
+normal close-request path includes a preference save; a completed shutdown
+is not itself required to reach that call. The separate `cmdClose_Action`
+function `0239c6fe` also obtains the main-form singleton and calls SavePrefs
+at `0239c781`.
+
+This provides an application-owned persistence route for the modified flags,
+without reproducing the encryption codec. Clean close followed by restart is
+the pending end-to-end persistence check. Do not change the inhibit flag just
+to force a write without understanding the active shutdown/startup state.
