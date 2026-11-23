@@ -1,8 +1,15 @@
 # DECtalk output PCM — captured from waveOutWrite (live)
 
-Golden-pair **output** for the browser DECtalk emulator (`tropetrainer-revival-js`). This is the actual
-audio the app produced for the same reading as the captured command string
-(`dectalk-speak-breisheet-rishon.txt`), so the two form a matched (input → output) pair.
+Golden-pair **output** for the browser DECtalk emulator (`tropetrainer-revival-js`).
+
+**Matched string:** pair this WAV with **`dectalk-speak-breisheet-rishon-207.txt`**, NOT the original
+`dectalk-speak-breisheet-rishon.txt`. The emulator diff showed the WAV's pitch is +6 semitones above
+that original string (`207/147 ≈ √2`): the two came from different voice/transposition configs. A fresh
+capture of "open B'reisheet, Rishon, Play" produced a string with pitch **207** and **no**
+`[:name paul][:dv hs 105 gf 65]` header, matching this WAV — while the first capture gave **147** *with*
+that header. Same reading, different persisted transposition/voice setting (drifted via intervening
+UI interactions, e.g. the Tehillim Sephardic-Syrian melody auto-set). So: `-207.txt` ↔ this WAV is the
+consistent pair; the `147` string is the fresh-default config and needs its own matching audio.
 
 - Audio file: **`dectalk-pcm-sample.wav`** — B'reisheet Rishon (Gen 1:1…), first **6.66 s**
   (73,417 samples), verified non-silent (peak 5549, rms 1134).
