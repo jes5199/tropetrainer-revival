@@ -90,9 +90,31 @@ Two activation paths (evidence: `docs/evidence/activation-quickactivate.png`,
 `docs/evidence/activation-offline-form.png`):
 
 **A. Quick activation (online)** — `frmQuickActivate`: "Enter your seven digit Key Code" + **Activate**.
-Labeled *"requires your computer to be connected to the internet"* → POSTs to
-`http://www.kinnor.com/apps/activatewe6.cgi/`. Also offers "Continue without activation (Demo mode)",
-"Offline activation", "Help". _(Capturing the exact POST against the local stand-in is the next step.)_
+Labeled *"requires your computer to be connected to the internet"*. **Captured** against the local
+stand-in (it's a GET, not POST):
+```
+GET /apps/activatewe6.cgi/?cmd=act&compname=<COMPUTERNAME>&uid=<32-hex UID>
+    &singleid=0&singlehaftid=0&value=<HEX>
+```
+- `uid` = the same 128-bit challenge shown on the offline form (here `9935EEC8…1AE9`).
+- `value` = `hex( keycode_ascii_bytes || digest16 )`. For key code `1234567`, the prefix is
+  `31323334353637` (ASCII of the 7 digits) followed by a **16-byte digest**
+  `D67FA71D0DA183307B4D07A841BDA22E`.
+- The client renders the server's reply in an embedded browser (a `Status:` label), parsing a
+  `Code=` field (the activation code) from it. So the server returns an activation code; the client
+  then applies/verifies it.
+- The deactivate path is symmetric: `?cmd=deact&compname=…`. There's also a secondary endpoint
+  `https://www.kinnor.com/cgi-bin/kcm.cgi?Command=` (licensing/version management).
+
+**Crux (the actual DRM):** the 16-byte `digest16` is a **keyed hash with an embedded secret** — an
+extensive MD5/SHA preimage search over the public values (keycode, uid raw+hex, computer name, many
+orderings/separators, and a dictionary of likely salts) produced **no match**, so a secret constant
+is mixed in. And the binary is a **Xojo overlay app**: the PE is a 42 KB loader stub (`.text` = 42 KB)
+with the entire ~16 MB of compiled code + string constants in the **overlay** (starts at file
+`0x5aa00`), loaded/executed by `XojoGUIFramework32.dll` at runtime. Ordinary static string-xref
+disassembly doesn't resolve (strings aren't in a normally-mapped section), so the secret/algorithm is
+recovered **dynamically from the running process**, not by static guessing. This matches the public
+record that the v6 scheme has not been bypassed to date.
 
 **B. Offline activation** — "Enter activation information" form, a **client-side challenge/response,
 no network**:
