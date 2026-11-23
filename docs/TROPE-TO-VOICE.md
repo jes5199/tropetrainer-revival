@@ -414,3 +414,66 @@ The remaining compatibility requirements are concrete:
 This document and the exhaustive inventory are the current evidence base for
 those steps. The numerical pitch and duration helpers are traced; the full
 reading-to-voice algorithm is not yet proven end to end.
+
+## 9. Prayer XML as an independent alignment corpus
+
+The extracted Deluxe prayer corpus in `data/prayers/` supplies both lyric
+notation (`Lyrics/Verse/@Heb`) and stored note events (`Music/Elem`). See
+[TEFILLAH-FORMAT.md](TEFILLAH-FORMAT.md) for extraction and format ownership.
+An independent audit on 2026-11-23 parsed all **1,940 files / 485,317 Elem
+nodes**. The original file with whitespace before its XML declaration was
+parsed after stripping leading whitespace in memory, without changing it.
+
+This corpus bridges the lyric notation and the internal duration/pitch tokens:
+Elem carries `Dur`, `Pitch`, `Lyr_Idx`, `Syl_Start`, `Syl_End`, `Upbeat`,
+`Carry`, `Pivot`, `EOP`, and `Motif_Tag`. Most duration/pitch tokens are direct
+examples for the traced Dur2Frac/GetPitchNumber routines. These are stored
+prayer note events, however, not proof of how the Torah XML context selector
+generates the equivalent events from US004.
+
+### Preserve exceptional tokens and repeated indices
+
+The corpus is not limited to the ordinary note alphabets. Observed exceptions:
+
+| Attribute/value | Event count | Handling constraint |
+| --- | ---: | --- |
+| Dur empty | 88,031 | Preserve; do not assign a quarter note by default |
+| Dur literal `""` | 66 | Two quote characters, distinct from empty |
+| Dur `-` | 7 | Outside the ordinary duration table |
+| Dur `s..` | 6 | Dur2Frac checks for a dot's presence, not its count; its traced path gives the same fraction as `s.` |
+| Pitch literal `""` | 67 | Two quote characters, distinct from empty |
+| Pitch `-` | 29,455 | Requires the event/rest/continuation branch; not a named pitched note |
+
+For each song, count distinct **nonnegative** Lyr_Idx values and compare them
+with Elem nodes having nonnegative Lyr_Idx and Syl_Start=TRUE. These quantities
+match in **1,740 songs**, but differ in **200**. Including negative-index
+starts in the latter count reduces the matches to 1,722 songs. Therefore
+`distinct lyric indices == syllable-start count` is a useful diagnostic, not
+a universal invariant or sufficient proof of a correct tokenizer.
+
+Concrete counterexamples:
+
+| Prayer filename | Distinct nonnegative indices | Nonnegative start events |
+| --- | ---: | ---: |
+| `1.1.1.428.3.6d_Chol_Mincha_Orth_Avinu Malkeinu Tshuva_Slicha_A.R.xml` | 839 | 863 |
+| `1.1.1.460.3_Chol_Mincha_Orth_Aleinu_1st part_tune.xml` | 430 | 438 |
+| `1.1.1.460.4_Chol_Mincha_Orth_Aleinu_1st 2 parts_tune.xml` | 430 | 454 |
+
+In the first example, indices 803 through 815 each have two Syl_Start events;
+additional indices also repeat. This establishes repeated realizations of an
+index in the stored events, without yet explaining whether options, musical
+repetition, or another mechanism selects their playback. An alignment model
+must allow one lyric index to participate in multiple note runs.
+
+Negative indices are sentinels, not Python-style indices into the lyric list.
+For example, the Ashrei study-minor file's Elem Idx=9 has Lyr_Idx=-2,
+Pitch=`-`, Dur=`l`, Syl_Start=FALSE, Syl_End=TRUE. A Hallel example has
+Lyr_Idx=-1 with Pitch=`-`, Dur=`k`, EOP=MINOR, and both boundary flags FALSE.
+Other -1 events contain pitched notes. These observations alone do not make
+every negative-index event a rest or every `-` token a tie. The code path and
+audio behavior still determine that distinction.
+
+The alignment work should compare ordered index runs, flags, and selected
+lyric/options alongside totals. It can then supply a real syllable-to-note
+fixture for the phoneme formatter, without assuming that a single count
+validates the full notation grammar.
