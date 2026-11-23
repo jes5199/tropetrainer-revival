@@ -526,3 +526,61 @@ The alignment work should compare ordered index runs, flags, and selected
 lyric/options alongside totals. It can then supply a real syllable-to-note
 fixture for the phoneme formatter, without assuming that a single count
 validates the full notation grammar.
+
+## 10. Locating the authoritative syllabifier
+
+The HebWord class metadata and vtable initialization at `01e22b25`–
+`01e22bd1` identify the following methods in the saved v6 overlay. These
+addresses use the same `015e0000` overlay base as the earlier traces.
+
+| Method | Entry | Vtable byte offset |
+| --- | --- | --- |
+| ReEncode | `01e25424` | `00` |
+| IsVowel | `01e2962f` | `04` |
+| ScanHebChars | `01e29b1c` | `08` |
+| GetPhonemes | `01e378c5` | `0c` |
+| IsNameOfHashem | `01e56a17` | `10` |
+| Syllabicate2 | `01e57944` | `14` |
+| MarkAccentedSyllables | `01e61bc8` | `18` |
+| ParseSound | `01e6b829` | `1c` |
+| GetVowelSound | `01e6bbb4` | `20` |
+| GetConsonantSound | `01e75544` | `24` |
+| GetDisplayChars | `01e7bfee` | `28` |
+| ProcConsonant | `01e90972` | `2c` |
+| ProcVowel | `01e98662` | `30` |
+| ProcTrope | `01e995b0` | `34` |
+| IsSimilarVowel | `01e9c8ed` | `38` |
+| Syllabicate | `01e9d6c3` | `3c` |
+
+The inspected ReEncode path calls ScanHebChars at `01e2583a` when its input
+string is nonempty, then MarkAccentedSyllables at `01e25876`, GetPhonemes at
+`01e258ab`, **Syllabicate** at `01e258c3`, and MarkAccentedSyllables again at
+`01e258d7`. Thus Syllabicate, rather than the similarly named Syllabicate2,
+is the first target for reproducing this path. Phoneme processing precedes
+this syllabification pass; a replacement cannot yet assume it operates on
+unmodified input characters. Syllabicate receives self and two additional
+32-bit arguments, taken from the locals passed by reference to GetPhonemes.
+Their meanings remain unassigned.
+
+IsVowel compares the tokens `A`, `F`, `I`, `E`, `"`, `U`, `:`, `O`, `:A`,
+`:F`, and `:E`, returning true for a match. This is lexical classification,
+not evidence that every shewa produces a syllable. In Syllabicate, literal
+`:` comparisons occur at `01ea1d66`, `01ea3a93`, `01ea49ae`, `01ea4d4d`, and
+`01ea4e54`. Candidate vav/holem branches compare `W` and `O` at
+`01ea0352`/`01ea0459`, `01ea109c`/`01ea1195`, and
+`01ea35ee`/`01ea36f5`. These are branch anchors, not yet a transcription of
+the conditions governing vocal shewa or defective matres.
+
+For a live fixture, stop immediately before and after the call at
+`01e258c3`: the return address is `01e258c6`. At Syllabicate entry, self is
+at `[esp+4]` and the two remaining arguments are at `[esp+8]` and
+`[esp+12]`. Capture the same HebWord and character records before and after
+GetPhonemes as well, to separate sound normalization from syllable assignment.
+Use words containing shewa, bare vav, and `Y:HWFH` as separate fixtures;
+IsNameOfHashem is an additional candidate for the last case, not proof of
+a general bare-vav rule.
+
+Remaining work: map HebChar fields, reconstruct the contextual predicates in
+these branches, and validate ordered syllable boundaries against the prayer
+Elem records. Aggregate nucleus counts, including absence of overcounts,
+cannot establish each individual nucleus or rule out compensating errors.
