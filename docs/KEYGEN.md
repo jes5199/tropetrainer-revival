@@ -36,6 +36,44 @@ code     = 84-A7A0-1E89-7C
 ```
 Tool: `tools/ttkeygen.py --serial a101-34f6-2d52 --name "Zeta Namerson"` → `84-A7A0-1E89-7C`.
 
+## TropeTrainer 5 (.356) — same algorithm, minus the suffix
+
+v5 uses the **same** generator, statically derived by `codex-tropetrainer-revival` from
+`TropeTrainer5.exe` (generator at code-relative `0x5fb813`; digest chain `0x5f4e50 → 0x1abb93 →
+plugin slot → MD5.dll` RVA `0x1880`, i.e. plain one-shot MD5 via the MD5.dll plugin rather than v6's
+Crypto.dll). The **only** difference is the hash material:
+
+```
+material = UCase(clean(prefix)) + ":" + UCase(clean(serial)) + ":" + clean(name)   # NO "V6" suffix
+```
+
+i.e. v6 appends the literal `"V6"` to `material`; **v5 appends nothing** (no `"V5"`/`"V6"` present in
+the v5 generator). `clean` = Trim + strip CR/LF, same as v6. Code format is identical
+(`prefix-XXXX-XXXX-XX`).
+
+```
+# v5 static vector (Codex), reproduced by the keygen:
+serial = A123-B456-C789 ,  name = Elijah ,  prefix = 86
+material = 86:A123-B456-C789:Elijah
+MD5      = ECCF174E4A…
+code     = 86-ECCF-174E-4A
+```
+Tool: `tools/ttkeygen.py --serial a123-b456-c789 --name Elijah --prefix 86 --version v5`.
+
+Differences from v6:
+- **Editions / prefixes:** v5 maps `80` Lite, `81` Single, `82` Megillah, `84` Standard, `86` Deluxe
+  (branch `~0x84d4fe`). **No Tehillim** and none of the combined `88/8A/8C/8E` tiers — those are a v6
+  addition.
+- **Delivery:** v5 is **offline/email only** — no online activation handler exists (no `X-Activate:`
+  parsing, no `activatewe6`-style endpoint). The shipped `Activating-TT5.html` describes emailing
+  Kinnor for a code and entering serial + full name + code in the offline form, which calls the
+  verifier directly. So there is **no server to emulate for v5** — reactivate by entering the keygen
+  code in the offline form.
+
+> **v5 status: algorithm statically derived and matches the keygen, but NOT yet live-tested on a
+> running v5 install.** v5's serial-format/checksum gate and single-word-name handling are untested
+> and may differ. Full detail, offsets, and the comparison table: `docs/V5-ANALYSIS.md`.
+
 ## How to activate (two routes)
 
 Route A (server emulation) is the **tested** path and is recommended; route B is plausible but was
@@ -84,8 +122,10 @@ confirmed — and are **not** part of the activation-code hash.)
   `KinnorP` + served code → activated, surviving restart with no activation dialog. Build **6.0.422**,
   Windows, under Wine.
 - **Not yet tested:** editions/prefixes other than `84` (Standard); non-ASCII registration names
-  (Python `str.upper()`/`strip()` ↔ vintage Xojo parity is only proven for the ASCII vector); v5 /
-  other builds (may use a suffix other than `"V6"`); the Mac build. The dead-server **"Check for
+  (Python `str.upper()`/`strip()` ↔ vintage Xojo parity is only proven for the ASCII vector); the Mac
+  build. **v5 (.356)** is statically solved (same algorithm minus the `"V6"` suffix — see the v5
+  section above and `docs/V5-ANALYSIS.md`) but not yet live-tested on a running install. The
+  dead-server **"Check for
   updates"** window still appears at launch (harmless; could be stubbed by also answering
   `KinnorCommon/Version6.txt` locally).
 - The MD5 hash vector was **independently reproduced** by both the dynamic (live capture) and static
