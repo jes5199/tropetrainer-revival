@@ -67,9 +67,46 @@ There are 12,175 reading rows and 53,940 tutorial rows. Inflated reading text
 is ASCII notation, not direct Unicode cantillation or a byte-per-word array.
 
 Genesis 1:1 (row 3737) begins with the actual word token `B.:]5/R")$I73YT`.
-The numeric and punctuation markers must still be traced through the app's
-parser before assigning them exact trope/stress meanings. Full verse text and
+The numeric trope dispatch is now confirmed for the Genesis markers below;
+other punctuation/stress markers still require parsing. Full verse text and
 the verified schema are in the codec document.
+
+### Encoded Hebrew letters and numeric trope markers
+
+The inflated reading and `tropenames3.xml` HEB_VALUE fields use the same
+encoded-Hebrew notation family. For example, the naming XML spells TIPCHA
+as `+IP.:]-XF73)`, MUNACH as `MUN.A74X`, MERCHA as `M"R:]-KF71)`,
+ETNACHTA as `)ET:NAX:T.F92)`, and SILLUQ as `SIL.W.75Q00`.
+These are accented Hebrew spellings, not DECtalk phonemes. HEB_CHAR_VALUE
+is a separate hexadecimal display representation; it must not be substituted
+for the source notation or interpreted as Unicode without further evidence.
+
+The executable explicitly dispatches the following two-character codes:
+
+| Source code | Internal name | Code comparison | Name assignment |
+| --- | --- | --- | --- |
+| `00` | SOF_PASUK | `02265305` | `0226534a` |
+| `92` | ETNACHTA | `022653cc` | `02265414` |
+| `73` | TIPCHA | `02265a7a` | `02265b10` |
+| `74` | MUNACH | `02266905` | `02266a12` |
+| `71` | MERCHA | `02266a94` | `02266ad7` |
+| `75` | SILLUQ | `02267456` | `0226749e` |
+| `35`, `95` | METEG | `02267520`, `02267555` | `022675c6` |
+
+Thus the first Genesis word's `73` resolves to TIPCHA. The last word's `75`
+and `00` are distinct markers, not a single code `7500`: the accent and verse
+punctuation must both be retained. Do not generalize this into a rule that
+every digit or digit run is a trope: the first word also contains `]5/`, whose
+full parsing remains unresolved here.
+
+The dispatch also produces LEFT/MED/RIGHT classification strings and modifies
+flags based on reading type/neighbor codes. For example, the MUNACH branch
+checks TEHILLIM and a neighboring `75` before setting an output flag.
+Tradition-dependent labels such as MAYELA, ZAKEF, or MUNACH LEGARMEH are a
+later context/naming issue; they do not make the numeric source codes unique
+keys into HEB_VALUE strings. A name's HEB_VALUE can itself contain several
+accent/stress markers. Use the executable's dispatch, rather than extracting
+arbitrary digits from those display spellings to manufacture a lookup table.
 
 The app has methods named `GetPhonemes` (`01e378c5`) and `ProcTrope`
 (`01e995b0`), plus fields named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
