@@ -1,10 +1,10 @@
 # Answers to the webapp work-alike's display/behavior checks
 
-For `tropetrainer-revival-js`. Each answer is derived from the extracted ground-truth readings
-(`data/readings.jsonl` — the app's own content) cross-referenced with the executable's trope-code
-dispatch (`docs/TROPE-TO-VOICE.md` §2), and **validated** against the live app: Psalm 150:1 word 1
-`HA71L:LW.` is code `71`=MERCHA, and the live status bar reads "Trope: MERCHA" — so a verse's embedded
-code resolves directly to the status-bar name. Trope-color screenshots are live.
+For `tropetrainer-revival-js`. **Each item is marked LIVE-OBSERVED or DATA-INFERRED.** Inferences come
+from the extracted readings (`data/readings.jsonl`) + the dispatch map (`docs/TROPE-TO-VOICE.md` §2);
+`js` correctly noted inferences can mislead (a code can name different accents by context), so the
+status-bar items are being replaced with live observations. Live so far: the trope-color screenshots,
+and Psalm 150:1 word 2 (which **corrected** an earlier wrong inference — see #6).
 
 ## #5 Trope-group colors
 Live screenshots: `trope-group-colors-gen1.png` (Genesis 1:1–1:5), `trope-group-colors-psalm150.png`
@@ -15,11 +15,11 @@ teal/gray variant) purely to make neighboring groups distinguishable; the color 
 specific trope, only to group parity/sequence. (Confirm against the screenshots.)
 
 ## #2 Ketiv / qere
-The notation stores **both**, inline: `*<ketiv> **<qere>`. 372 verses contain `*` (ketiv), 370 contain
-`**` (qere). Example `1KI 1:27`: `…)E75T-*(AB:D.EY/KF **(AB:D./:KF80 …` → ketiv `(AB:D.EY/KF`
-(עבדיך), qere `(AB:D./:KF` (עבדך). So the source carries the written and read forms separately; the app
-has both available to display. (Which it renders — ketiv, qere, or both — is a display toggle; the data
-proves both are present. Say the word if you need a live screenshot of one.)
+**LIVE-OBSERVED** at `1KI 1:27` (screenshot `ketiv-qere-1ki1-27.png`): the app shows **both**. The
+**qere** (read form, עַבְדֶּךָ) is the **main word** — full size, with vowels and cantillation (status
+bar for it reads "Trope: ZAKEF KATON"); the **ketiv** (written form, עֲבָדֶיךָ) is a **small green
+superscript** annotation beside it. In the source both are stored inline as `*<ketiv> **<qere>` (372
+verses with `*`, 370 with `**`); e.g. `1KI1:27`: `…*(AB:D.EY/KF **(AB:D./:KF…`.
 
 ## #3 Code 25
 Confirmed an **invisible stress/secondary marker**, not a drawn accent. In Psalm 150 it occurs inside
@@ -38,11 +38,13 @@ appropriate penultimate verse at the end. (Behavioral inference from the data + 
 screenshot the Malachi end live if you want the exact rendering.)
 
 ## #6 Status bar (trope name)
-Derived from each word's embedded code via the dispatch map, validated as above:
-- **Psalm 150:1 word 2** `YF63H.05?` = יָהּ → code **63 (KADMA)** + **05 (PESIK)** = **KADMA LEGARMEH**.
-  Your current "KADMA LEGARMEH" is **correct** — it is *not* AZLA (azla/geresh is code 61; this is 63).
-- **Isaiah 42:5 word 2** `HF/)"74L05]` = הָאֵל → code **74 (MUNACH)** + **05 (PESIK)** = **MUNACH
-  LEGARMEH** ✓ (matches your current label).
+- **Psalm 150:1 word 2** `YF63H.05?` = יָהּ → **LIVE-OBSERVED status bar: "Trope: AZLA LEGARMEH"**
+  (screenshot `sb-yah-azla-legarmeh.png`). **Correction:** my first pass inferred "KADMA LEGARMEH" from
+  code 63 — that was wrong. `tropenames3.xml` shows code 63 is a *qadma-shaped* accent that names KADMA
+  (`QAD:MF63)`) **or** AZLA (`)AZ:LF63)`) by context, and AZLA's `ON_ONE_WORD_BEFORE_PESIK_VALUE` is
+  literally "AZLA LEGARMEH". So before a paseq, the app shows **AZLA LEGARMEH**. (`js` was right.)
+- **Isaiah 42:5 word 2** `HF/)"74L05]` = הָאֵל → code `74 (MUNACH)` + `05 (PESIK)` = **MUNACH LEGARMEH**
+  (data-inferred, not yet live-observed).
 - General AZLA vs GERESH / MAPACH vs KADMA / ZARKA vs TZINNORIT: these are **context-dependent** in the
   dispatch (e.g. `61` selects AZLA vs GERESH by a boolean; `82` is ZARKA outside Tehillim, TZINNORIT in
   Tehillim; `70` MAPACH and `63` KADMA carry Tehillim/context flags). The exact predicates + addresses
