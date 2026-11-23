@@ -85,8 +85,33 @@ named, genuinely hard sub-problems:
    is the vowel), which ~13% of songs need beyond vowels/chatef/shureq/shewa.
 
 The authoritative syllabifier is the executable's own routine; this tool is a documented best-effort
-whose nucleus set is proven and whose shewa/matres rules are explicitly approximate. **It must not be
+whose nucleus set is supported and whose shewa/matres rules are explicitly approximate. **It must not be
 treated as byte-exact.**
+
+### Comparison with the executable (verdict)
+
+`codex-tropetrainer-revival` diffed this tokenizer against the real `Syllabicate` routine
+(`docs/TROPE-TO-VOICE.md` §10, §10.1). Outcome:
+
+- **Matches:** the lexical classification equals the app's `IsVowel` token set
+  (`A F I E " U : O` + chatef `:A :F :E`).
+- **Two bugs it found, now fixed here:** (1) chatef was accepting `:`+*any* vowel; restricted to
+  `:A/:F/:E`. (2) a silent-shewa consonant was attached *forward*; it now attaches *backward* as a coda
+  (`MAL:K.FH` → `MAL:|K.FH` = mal-ka).
+- **Structural divergence that remains (the real limit):** the app syllabifies **after** `GetPhonemes`,
+  on HebChar records carrying a resolved **`VowelSound`** plus explicit `StartOfSyllable`/
+  `EndOfSyllable` flags (field offsets in §10.1). Its silent-shewa boundary is a predicate over
+  `VowelSound==""`, carried state, the next consonant (aleph / maqaf), paired shewas, and position —
+  **not** a function of the raw characters alone. So this raw-char tool gets **counts** approximately
+  right but **cannot place boundaries correctly around matres lectionis** (vav as shureq/holem, yod
+  after tsere/hiriq), because those are folded into `VowelSound` upstream. Example it still mis-splits:
+  `HAL:LW.` / `(FL"Y/NW.`.
+
+**Path to a code-faithful tokenizer:** capture the HebChar records (fields per §10.1) around
+`GetPhonemes` (`01e378c5`) and `Syllabicate` (`01e9d6c3`) for fixtures with vocal+silent shewa, bare
+vav, and `Y:HWFH`. `StartOfSyllable`/`EndOfSyllable` then give per-position boundary ground truth (not
+just the count oracle), and `VowelSound` gives the resolved vowels. Reimplement against that record,
+not the raw string.
 
 ## A worked alignment (concrete, no inference beyond the data)
 
@@ -131,10 +156,11 @@ So the open problem is not "classify the codes" but **segment the notation corre
 code/vowel/consonant end and the next begin) — which is the tokenizer below.
 
 ## Open items (in priority order)
-1. **Finish the Heb→syllable tokenizer** (`tools/tokenize-notation.py` is the best-effort start):
-   nail the vocal/silent-shewa rule and defective matres — ideally from the executable's own
-   syllabifier — to push past the current ~11% exact / ~37%-within-1 count match, then validate
-   per-syllable *boundary positions* against the `<Elem>` stream, not just totals.
+1. **Reimplement the tokenizer against the post-`GetPhonemes` HebChar record** (not the raw string):
+   dynamically capture `VowelSound` + `StartOfSyllable`/`EndOfSyllable` per char around `GetPhonemes`
+   and `Syllabicate` (fixtures: vocal+silent shewa, bare vav, `Y:HWFH`; recipe in
+   `docs/TROPE-TO-VOICE.md` §10/§10.1), then port the recovered boundary predicate. This replaces the
+   current raw-char heuristic and fixes the matres boundaries it cannot place.
 2. **Resolve `25`** (the one frequent code still outside the dispatch) and confirm segmentation of
    multi-code literals like `1462` by positional alignment with the `<Elem>` stream.
 3. Confirm `Lyr_Idx = -1` semantics (melisma?) vs `-2` (rest).
