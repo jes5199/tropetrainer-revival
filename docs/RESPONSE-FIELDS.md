@@ -89,5 +89,42 @@ For a clean **Standard** activation, use:
 set PRO/unlimited export, use `…|<serial>|100|PRO||`. To pin a Single-edition reading (e.g. Genesis),
 use its index in field6 (`0` for B'reisheet).
 
+## Editions and the data they need (Standard vs Deluxe, etc.)
+
+**How to trigger an edition:** generate the code with the matching prefix —
+`python3 tools/ttkeygen.py --serial <s> --name "<n>" --prefix <p>` (e.g. `86` Deluxe, `88` Tehillim,
+`8E` Deluxe+Tehillim) — then activate with it. The prefix *is* the edition selector (see field0 table
+above); any edition's code is accepted by any install (the verifier only checks the MD5, not the
+media).
+
+**Is Deluxe the same data, or a different disc?** Mostly the same data. Comparing the Standard `.422`
+install to the Deluxe `.428` archive:
+
+| content file | Standard `.422` | Deluxe `.428` | note |
+|---|---|---|---|
+| `US004.ttt` (Torah/Haftarah/Megillot reading DB) | 8,902,656 | 8,902,656 | **byte-identical** |
+| `Encodings/tropedef Tehillim.xml` | identical | identical | Tehillim trope *defs* present in both |
+| `Encodings/tropenames3.xml`, `Wav/Intro.mas` | identical | identical | |
+| `Encodings/tropedef.xml`, `tropedef megillot.xml`, `sedrot.xml`, `training.xml` | slightly older | slightly newer | minor `.428` build updates (Deluxe megillot a bit larger) |
+| `Tefillah Trainer/TfTr.db` (prayer/Tehillim **text**) | **absent** | 8,225,792 | **only in Deluxe** |
+
+So: the **Torah, Haftarah and Megillot content is the same** across editions (one shared `US004.ttt`).
+The only substantive extra in Deluxe is the **`TfTr.db` prayer/Tehillim text database** (used by the
+companion Tefillah Trainer and the Tehillim readings). That content is **not** on a Standard disc.
+
+**What happens if you activate a Standard install as Deluxe (prefix `86`)?** (tested live)
+- It activates ("Activation successful") — the code is accepted.
+- **Torah, Haftarah, and Megillot all work** (Esther/Ruth/Shir HaShirim/Kohelet/Eichah open from the
+  identical `US004.ttt`). Evidence: `docs/evidence/deluxe-megillot-unlocked.png`.
+- **Tehillim stays locked** — `86` (Deluxe) does not include Tehillim; that is a separate tier (`88`
+  Tehillim, `8E` Deluxe+Tehillim). And even on the Tehillim tier, a Standard install lacks the
+  `TfTr.db` content, so Tehillim/prayer readings would have no data.
+
+**Bottom line for the owner:** your Deluxe disc is worth keeping for the **`TfTr.db` prayer/Tehillim
+content**; everything else (the Torah/Haftarah/Megillot readings) is the same data already on the
+Standard disc, and the edition is just an activation-code flag. To run full Deluxe+Tehillim with real
+prayer content, install from the Deluxe media (so `TfTr.db` is present) and activate with an `8E` code.
+
 _Credit: field/edition/feature semantics statically traced by `codex-tropetrainer-revival`
-(see `docs/RE-codex-notes.md`); activation + Genesis render confirmed live by `tropetrainer-revival`._
+(see `docs/RE-codex-notes.md`); activation, edition tests, and Genesis/Megillot renders confirmed live
+by `tropetrainer-revival`._
