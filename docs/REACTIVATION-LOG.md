@@ -131,16 +131,48 @@ no network**:
 _All inputs used so far are throwaway (`Test User`, `AAAA-BBBB-CCCC`); the owner's real serials have
 not been entered. The `ID` shown is specific to this disposable container, not sensitive._
 
-## 5. The activation algorithm / LicenseKey derivation
-<!-- TODO: how serial (+ name + computer name) maps to the accepted code / LicenseKey; which
-     symmetric/hash primitive; where any embedded secret lives. Evidence-backed. -->
-_pending_
+## 5. The activation algorithm / LicenseKey derivation  — IN PROGRESS (hard core)
+
+### Live-instrumentation rig (works)
+The Wine process is a native Linux process, so the Windows DLLs + Xojo overlay are all mapped in its
+address space and can be instrumented with **Linux gdb** and `/proc/pid/mem`. Requirements found:
+- Container needs `--cap-add=SYS_PTRACE --security-opt seccomp=unconfined`; attach as **root** inside
+  the container (the `--user 1000` process doesn't get the cap effectively, and host
+  `ptrace_scope=1` blocks non-descendant attach).
+- gdb must pass Wine's threading signals or it detaches:
+  `handle SIGUSR1 SIGUSR2 SIG33 SIG34 SIG35 SIGPWR nostop noprint pass`.
+- `/proc/<pid>/mem` + `/proc/<pid>/maps` scanning (as root) locates strings/structures in the loaded
+  overlay. Main process = the one with `Crypto.dll` mapped.
+
+### Findings
+- **The `ID` is a persisted per-install nonce, not a function of the computer name.** Changing the
+  Windows computer name (`78934D6B8E7C` → `TROPETRAINER`) left the ID unchanged
+  (`9935-EEC8-…-1AE9`); it survives restarts (stored in the encrypted `KinnorP`). So binding is to
+  this stored ID, and the keygen must read the ID from the target install.
+- **Serial is validated client-side** (format = three groups of four lowercase hex, e.g.
+  `a101-34f6-2d52`; a random hex serial is rejected). This gate is independent of activation.
+- **The online `value` digest is NOT Crypto.dll MD5.** Breakpoint on `MD5::Transform`
+  (Crypto.dll+0x1390, found via the `0xd76aa478` constant) got **zero hits** while the online
+  activate fired. So the 16-byte digest is computed elsewhere.
+- **Crypto surface mapped** (by constant signatures): `Crypto.dll` (Xojo Crypto: MD5/SHA/AES, no
+  Blowfish); `XojoGUIFramework32.dll` (MD5/SHA1/SHA256/Blowfish/AES — the likely home of `Crypto.*`
+  and `BlowfishMBS`); `MBS_Encryption_OpenSSL_Plugin` (MD5/SHA/Blowfish); and
+  **`MBS_Util_SystemInformation_Plugin` has MD5 — i.e. `SystemInformationMBS.MachineID()` is an MD5**.
+- **Xojo string constants are referenced by table index, not by address** (the literals sit in a
+  length-prefixed constant table in the overlay ~`0x24xxxxx`; scanning for pointers to the string data
+  yields zero refs). So the verifier function can't be found by a simple string-xref — it needs the
+  crypto-breakpoint route or overlay-format work.
+
+### Current blocker
+To capture the offline verifier `G` directly (enter a sentinel code, watch its memory, read the
+compared/expected value), the offline **"Continue (to activate)"** button must be enabled — and it
+stays disabled even with a two-word name + a valid-format serial + a 16-char code. The remaining
+ungated condition is the **activation-code format** (length/grouping), which isn't yet known (we have
+no example of a real v6 offline code). Next options in §8.
 
 ### 5a. Generalization across serials/versions
-<!-- TODO: confirm the derivation is a pure function of (serial, name, computer-name, version-salt);
-     show it reproduces the accepted code for >1 of the owner's serials; note any per-version
-     differences (3.2 static vs 5.0/6.0). Deliverable: a small local tool `serial -> activation`. -->
-_pending_
+Deliverable remains a local tool `(serial, name, ID) -> activation code`, reproducible for any of the
+owner's serials. Not yet reached — pending recovery of `G`.
 
 ## 6. Reactivating the owner's serial (fresh KinnorP)
 <!-- TODO: performing a genuine activation of the owner's serial, producing a NEW KinnorP (not a
