@@ -1,0 +1,32 @@
+[
+  [
+    "index",
+    "sqlite_autoindex_Preferences_1",
+    "Preferences",
+    null
+  ],
+  [
+    "table",
+    "Preferences",
+    "Preferences",
+    "CREATE TABLE Preferences (FieldName Text Primary Key, FieldValue Text)"
+  ],
+  [
+    "table",
+    "Readings",
+    "Readings",
+    "CREATE TABLE Readings (Reading_IDX Integer Primary Key Autoincrement, Reading_Alt_IDX Integer, Reading_Alt_Tag, Reading_Book, Reading_Chapter Integer, Reading_Verse Integer, Reading_Length Integer, Reading_Text Blob, Reading_XLat_Length Integer, Reading_XLat Blob)"
+  ],
+  [
+    "table",
+    "Tutorials",
+    "Tutorials",
+    "CREATE TABLE Tutorials (Tutorial_IDX Integer Primary Key Autoincrement, Tutorial_Name, Tutorial_Length Integer, Tutorial_Text Blob, Tutorial_XLat_Length Integer, Tutorial_XLat Blob)"
+  ],
+  [
+    "table",
+    "sqlite_sequence",
+    "sqlite_sequence",
+    "CREATE TABLE sqlite_sequence(name,seq)"
+  ]
+]

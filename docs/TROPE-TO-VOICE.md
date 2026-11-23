@@ -3,7 +3,7 @@
 This is the algorithm investigation for the web reimplementation. It connects
 the original XML formats, traced x86 routines, and a live Genesis command
 capture. It is **not yet a complete compatibility specification**: the reading
-blob layout, context-selection precedence, full phoneme rules, and a complete
+internal text notation, context-selection precedence, full phoneme rules, and a complete
 word-level capture remain unresolved. Those gaps are identified at their point
 in the pipeline rather than filled with plausible musical rules.
 
@@ -51,17 +51,25 @@ also needs a syllable/phoneme allocation rule before it can be synthesized.
 `ProgramData/Kinnor Software/Trope Trainer/US004.ttt` is opened with
 EncryptionKey `DaLifneiMiAtt`. The filename setter call is `01ba7a69`;
 key construction and setter are `01ba7b1c..01ba7b71`.
-Database extraction is a separate workstream. **No successful US004 opening or
-`sqlite_master` result is included in this document.**
+The codec has now been reconstructed and US004 decrypted successfully, with
+SQLite integrity_check returning ok. See [REALSQL-CODEC.md](REALSQL-CODEC.md)
+and [the actual sqlite_master result](evidence/US004-schema.json).
 
 The executable contains competing CREATE TABLE definitions. One `Readings`
 definition includes `Reading_WordDescs`, `Reading_WordTropes`,
 `Reading_WordPhonemes`, `Reading_Attribs`, `Reading_DText`, and `Reading_XLat`
 blobs, alongside book/chapter/verse/index columns. Another has `Reading_Text`,
 `Reading_Length`, alternate-reading fields, and translation fields. These are
-schema candidates, not proof of the installed database's actual tables or
-blob encoding. Do not assume that a blob is UTF-8, one byte per word, or a
-direct Unicode cantillation sequence.
+schema candidates. **The actual US004 uses the second definition**, with
+Reading_Text and Reading_XLat. These are zlib streams: all 78,192 nonempty
+text/translation blobs across Readings and Tutorials inflated successfully.
+There are 12,175 reading rows and 53,940 tutorial rows. Inflated reading text
+is ASCII notation, not direct Unicode cantillation or a byte-per-word array.
+
+Genesis 1:1 (row 3737) begins with the actual word token `B.:]5/R")$I73YT`.
+The numeric and punctuation markers must still be traced through the app's
+parser before assigning them exact trope/stress meanings. Full verse text and
+the verified schema are in the codec document.
 
 The app has methods named `GetPhonemes` (`01e378c5`) and `ProcTrope`
 (`01e995b0`), plus fields named `sLyr_Phon`, `sPhon`, `iLyr_TropeGroup`,
@@ -356,7 +364,8 @@ reading or explicitly invalidate the cache through supported app behavior.
 
 The remaining compatibility requirements are concrete:
 
-1. Actual US004 schema, a decoded reading record, and blob/word/syllable layout.
+1. Decode the inflated ASCII reading notation into word/syllable/trope fields;
+   actual schema and zlib inflation are now verified.
 2. Context predicate precedence, alias handling, and passage-override indexing.
 3. PITCHBEND/KEY normalization, XML duration conversion, assimilation, upbeat
    allocation/truncation, continuation/tie behavior, and stress adjustments.
