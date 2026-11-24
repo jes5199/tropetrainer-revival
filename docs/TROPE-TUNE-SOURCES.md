@@ -71,9 +71,21 @@ regional labels; treat as traditional unless a specific publication turns up.
 - **If any style can't be cleared**, it can simply be **dropped** from the shipped build (the engine is
   style-agnostic — it reads whichever `tropedef` styles are present), or replaced with a cleanly
   traditional/PD style (`Common Melody`, etc.).
-- The app's per-style `Composer`/`ComposerCopyright` DB fields (not fully in the extracted XML) may hold
-  Kinnor's own recorded rights status per style — worth extracting from the melody DB to confirm which
-  Kinnor considered owned/licensed/traditional.
+- **This list is complete, not pending a database.** The `TROPEDEF` elements carry only
+  `NAME`/`DESCRIPTION`/`KEY`/`PITCHBEND`/`ASSIMILATE_*`/`ENCODING`/`TYPE` — **no** per-style
+  Composer/Copyright attributes — and no `Designer.db` ships in the content. The `Composer`/
+  `ComposerCopyright`/`AuthorCopyright` strings in the binary are **empty input fields in the app's
+  score editor**, not a populated rights ledger. So the DESCRIPTIONs above are the whole attribution
+  record for the biblical trope tunes.
+
+## Prayer (tefillah) melodies — a separate, low-risk surface
+
+The Deluxe prayer melodies (`data/prayers/`) are distinct from the biblical trope tunes and look
+clean: **all 1,922 are `Nusach="Ashkenaz"`** (traditional liturgical nusach ⇒ public domain), with
+**no composer/copyright field populated** on any `<Song>`. Notably, Kinnor stamped each with explicit
+permission flags — **`AllowAudioRecording="TRUE"` and `AllowMusicPrinting="TRUE"` on all 1,454** that
+carry them — i.e. Kinnor itself treated the prayer melodies as unrestricted to record and print. Low
+clearance risk; no named rights-holders to pursue.
 
 _Compiled by `tropetrainer-revival` from the `tropedef*.xml` style names + descriptions. Not legal
 advice; see `docs/CONTENT-PROVENANCE.md`._
