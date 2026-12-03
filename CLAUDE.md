@@ -11,6 +11,10 @@ it may not read this repo, and it asks us for reference information over clod-sq
 - prose descriptions of **observed behaviour** (what the app does, as a user or an instrument sees it)
 - **output data** the original app produces: DECtalk speak strings, timings, index-mark lists,
   golden input→output pairs
+- the original app's **input data, verbatim** (approved by jes, tg 20904, 2026-12-03):
+  `tropedef.xml` and the decoded `US004` verse text + trope codes (`data/`). This covers **only the data
+  itself**: not the decryptor, not how the data was decoded, and not our code-derived notes on what the
+  fields mean.
 
 **You may NOT send the clean side — in any form, including paraphrase:**
 - source code, decompiled code, disassembly, Ghidra output (`docs/disasm-*`, `docs/ghidra-*`,
