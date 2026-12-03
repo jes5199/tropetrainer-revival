@@ -20,3 +20,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 
 | 2026-12-03 | door M3 items 1a, 4 | 18 screenshots → /home/jes/tt-handoff/shots/ (B'reisheet staff at 1600×1200, 6 playback frames, default-size window, 10 Readings-picker shots); prose: highlight/scroll behaviour, Maftir ranges per option (#50356) | observed (app screenshots/UI text) |
 | 2026-12-03 | door M3 items 2, 3; M4.3 early | 23 staff-pane pages Gen 1:1–2:3 (shots/lyrics-gen1_1-2_3/), 6 click/play shots; prose on click/selection/play-from-selection behaviour + Wine Stop→Play hang artefact (#50377) | observed |
+| 2026-12-03 | door M3 items 1b–1e | 12 screenshots (pazer 1:21, telisha 1:12, Psalm 150, Esther 1, Noach haftarah, pickers, default-melody notices); prose on barlines/accidentals/R1/tab-row/default melodies (#50379+) | observed |

@@ -39,8 +39,12 @@ Everything stays **private** — no public artifacts, no uploads to outside serv
 Durable install (rebuilt 2026-12-03 after the old /tmp prefix was wiped): `~/tropetrainer-box/`
 (`tt6.iso` = archive.org Standard .422, md5 a7e7b822…; `wine/prefix`; `shots/`; `ss.sh` click+screenshot
 helper). Container `trope-box` (tropewine:2, `--cpus 1 --network none`, hostname TROPETRAINER, Xvfb :0
-1600×1200). Activated Deluxe (prefix 86) via `activation-and-crypto/drm/activation-server.py` on
-localhost. Start: `docker start trope-box`, then Xvfb + `wine TropeTrainer6.exe` at nice 19 (see
+1600×1200). Activated 8E (Deluxe+Tehillim; jes OK'd all tiers, tg 20911) via
+`activation-and-crypto/drm/universal-server.py --version-check --report-version "6,0,422,"` on localhost
+(the plain activation-server doesn't answer the update check → OutOfBoundsException on relaunch).
+`TfTr.db` (Tehillim/prayer text) copied in from archive.org item `trope-trainer-6` (Deluxe zip).
+Helpers: `restart.sh` (kill+relaunch, waits for Recent dialog), `fit.sh` (maximize + enlarge staff).
+Known Wine artefact: after Stop, the next Play never starts → restart.sh. Start: `docker start trope-box`, then Xvfb + `wine TropeTrainer6.exe` at nice 19 (see
 `docs/HANDOFF-RE.md` launch line). No window manager: resize with `xdotool windowmove/windowsize`.
 Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list items are unreliable.
 
