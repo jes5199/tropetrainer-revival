@@ -52,6 +52,8 @@ Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list item
 - Two builds side by side: retail **6.0.422** (`Program Files/Kinnor Software/TropeTrainer6`, the reference) and
   **6.0.428** (`TropeTrainer6-428`, from the archive.org Deluxe zip, newer data). `setbuild.sh 422|428` swaps exe dir
   (`wine/BUILD_DIR`, read by restart.sh) and Encodings (`Encodings.422` / `Encodings.428`). **Leave it on 422.**
+  The .428 program dir was deleted to save disk (2026-12-03); to restore, unzip `deluxe-TropeTrainer6.zip` and move
+  `copy content to C Program Files 86/TropeTrainer6` to `TropeTrainer6-428`. **No .428 (CEF) runs without asking boss.**
 - .428 needs Mesa i386 in the container (installed offline into trope-box; lost if the container is recreated) and
   `HKCU\Software\Wine\Direct3D csmt=0`. Its embedded Chromium takes ~1.3 GB RAM — check `free -m` first; kill it after.
 - `cap.sh` (gdb breakpoint) only works on .422. `wine/memscan.py OUT` (run with `docker exec -u 0`) scans process
