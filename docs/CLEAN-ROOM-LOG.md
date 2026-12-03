@@ -29,3 +29,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-03 | boss #50450 (jes-approved data) | data-428/: .428 data revision — sha256 e530af25… sedrot.xml, 764540ef… training.xml, d73f9d37… tropedef megillot.xml, 29e4a96e… tropedef.xml. NOT sent: custom sedrot.xml (uploader's), TfTrP/KinnorP | input data verbatim |
 | 2026-12-03 | door #50408 | Eichah ch5 (5:21 repeat), Shavuot D2 haftarah, Shabbat HaGadol haftarah speak strings; end/label displays for Esther, Eichah, Hab, Mal; Psalm 1 layout; pickers | runtime trace / observed |
 | 2026-12-03 | door #50461 | Simchat Torah from 33:1 full; Psalm 146 default; Psalm 150 end text/staff shots | runtime trace / observed |
+| 2026-12-03 | door #50493 | Psalm 1 row right-edge measurements (correction: stepped); grey vs black pashta observation; unpointed partial bottom row observation; Esther status-bar telisha text | observed |
