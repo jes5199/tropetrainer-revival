@@ -19,3 +19,4 @@ a40a055062e76148370aa89aa019fef972ed6ea53f0a069dfda56a50913f8d2e  encodings/trop
 Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/phoneme-map.json`.
 
 | 2026-12-03 | door M3 items 1a, 4 | 18 screenshots → /home/jes/tt-handoff/shots/ (B'reisheet staff at 1600×1200, 6 playback frames, default-size window, 10 Readings-picker shots); prose: highlight/scroll behaviour, Maftir ranges per option (#50356) | observed (app screenshots/UI text) |
+| 2026-12-03 | door M3 items 2, 3; M4.3 early | 23 staff-pane pages Gen 1:1–2:3 (shots/lyrics-gen1_1-2_3/), 6 click/play shots; prose on click/selection/play-from-selection behaviour + Wine Stop→Play hang artefact (#50377) | observed |
