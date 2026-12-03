@@ -25,3 +25,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-03 | door #50413 extras | speed bars 01–03,05,07,08,10–12; voice vol bars 1,2,4,5; instr max/min; Rishon-only play-from (16 strings) + slider shots + Manage-sections dialog shots | runtime trace / observed |
 | 2026-12-03 | door M5.2–M5.4, M5.7 | Esther, Psalm 150, B'reisheet Binder/Mod 1 + Sephardic Yerushalmi speak strings; What-you-hear panel + dropdown screenshots; Maftir-tab display shot | runtime trace / observed |
 | 2026-12-03 | door #50416 | Vaychi from Sh'vi'i + Simchat Torah from Chatan HaTorah speak strings; end/seam display shots; Esther ch1/2 seam excerpt from m5-2 | runtime trace / observed |
+| 2026-12-03 | door M5.5, M5.6 | RH Day 1 (Shabbat, Holiday Melody) Rishon; Eichah ch1; Ruth whole; picker/notice/open/melody shots | runtime trace / observed |
+| 2026-12-03 | boss #50450 (jes-approved data) | data-428/: .428 data revision — sha256 e530af25… sedrot.xml, 764540ef… training.xml, d73f9d37… tropedef megillot.xml, 29e4a96e… tropedef.xml. NOT sent: custom sedrot.xml (uploader's), TfTrP/KinnorP | input data verbatim |
