@@ -5,3 +5,11 @@ Provenance: **observed** (screenshot / captured app output) vs **RE** (never sen
 
 | Date | Request | Sent | Provenance |
 |------|---------|------|------------|
+| 2026-12-03 | boss hand-off (#50336): data files to /home/jes/tt-handoff/data/ | readings.jsonl (US004 verses verbatim + trope codes, 12,175 rows); encodings/tropedef.xml, tropedef Tehillim.xml, tropedef megillot.xml — sha256 below | input data, verbatim (tg 20904) |
+
+```
+96b7bad0432fca5c7fdd5921ed84925d0c69ed34fbdaf32dd38eb1fe1b959f20  encodings/tropedef Tehillim.xml
+a40a055062e76148370aa89aa019fef972ed6ea53f0a069dfda56a50913f8d2e  encodings/tropedef megillot.xml
+1952c2dd15c5dd93625022f78e6094027fe87c7b8e3b8a47b0bd71bcf3262c0b  encodings/tropedef.xml
+6546e56a542fca2c8c7d9ae1fb752cb1a96b18562c534a87e05a85aa9267c3f5  readings.jsonl
+```

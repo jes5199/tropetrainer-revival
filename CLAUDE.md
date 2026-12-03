@@ -15,6 +15,10 @@ it may not read this repo, and it asks us for reference information over clod-sq
   `tropedef.xml` and the decoded `US004` verse text + trope codes (`data/`). This covers **only the data
   itself**: not the decryptor, not how the data was decoded, and not our code-derived notes on what the
   fields mean.
+- **runtime traces of the original, however detailed** (jes, tg 20906, 2026-12-03: "very detailed traces
+  are allowed as well just not literally trying to crack open the code"): API/call sequences, values
+  in and out, timings, mark streams, logged state. A trace rich enough for the clean side to derive a
+  formula itself is fine; the formula as we read it off the code is not.
 
 **You may NOT send the clean side — in any form, including paraphrase:**
 - source code, decompiled code, disassembly, Ghidra output (`docs/disasm-*`, `docs/ghidra-*`,
