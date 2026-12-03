@@ -35,6 +35,15 @@ it may not read this repo, and it asks us for reference information over clod-sq
 
 Everything stays **private** — no public artifacts, no uploads to outside services.
 
+## Running the original app
+Durable install (rebuilt 2026-12-03 after the old /tmp prefix was wiped): `~/tropetrainer-box/`
+(`tt6.iso` = archive.org Standard .422, md5 a7e7b822…; `wine/prefix`; `shots/`; `ss.sh` click+screenshot
+helper). Container `trope-box` (tropewine:2, `--cpus 1 --network none`, hostname TROPETRAINER, Xvfb :0
+1600×1200). Activated Deluxe (prefix 86) via `activation-and-crypto/drm/activation-server.py` on
+localhost. Start: `docker start trope-box`, then Xvfb + `wine TropeTrainer6.exe` at nice 19 (see
+`docs/HANDOFF-RE.md` launch line). No window manager: resize with `xdotool windowmove/windowsize`.
+Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list items are unreliable.
+
 ## Compute
 The box is shared (4 cores, usually full). Run the original app (Wine) at `nice -n 19`. Ask boss-clod
 before anything multi-core or long-running.

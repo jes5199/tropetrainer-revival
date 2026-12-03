@@ -17,3 +17,5 @@ a40a055062e76148370aa89aa019fef972ed6ea53f0a069dfda56a50913f8d2e  encodings/trop
 | 2026-12-03 | boss relay of jes tg 20908 ("yes, all DATA is allowed") | encodings/sedrot.xml, custom sedrot.xml, training.xml, tropenames3.xml; services.json; prayers-index.jsonl; prayers/ (1,940 songs); tutorials/ (232 files) → /home/jes/tt-handoff/data/. `diff -r` identical to source. Full manifest of everything now in tt-handoff (2,182 files, incl. batch 1): `docs/clean-room/handoff-2026-12-03-full.sha256` | input data, verbatim (tg 20908) |
 
 Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/phoneme-map.json`.
+
+| 2026-12-03 | door M3 items 1a, 4 | 18 screenshots → /home/jes/tt-handoff/shots/ (B'reisheet staff at 1600×1200, 6 playback frames, default-size window, 10 Readings-picker shots); prose: highlight/scroll behaviour, Maftir ranges per option (#50356) | observed (app screenshots/UI text) |
