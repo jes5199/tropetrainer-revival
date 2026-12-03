@@ -1,0 +1,32 @@
+# tropetrainer-revival — agent instructions
+
+## ⛔ CLEAN-ROOM RULE (applies to every agent and subagent in this repo)
+
+This repo is the **DIRTY side** of a clean-room rewrite. It holds the original program, its data, and
+the reverse-engineering work. The JS port (`tropetrainer-revival-js`, "the door") is the **CLEAN side**:
+it may not read this repo, and it asks us for reference information over clod-squad.
+
+**You MAY send the clean side:**
+- screenshots and images of the running original app
+- prose descriptions of **observed behaviour** (what the app does, as a user or an instrument sees it)
+- **output data** the original app produces: DECtalk speak strings, timings, index-mark lists,
+  golden input→output pairs
+
+**You may NOT send the clean side — in any form, including paraphrase:**
+- source code, decompiled code, disassembly, Ghidra output (`docs/disasm-*`, `docs/ghidra-*`,
+  `docs/overlay-*`, `docs/helper-*`, `re-workspace/`)
+- pseudo-code or formulas **transcribed from the original's code** (e.g. the pitch/duration formulas in
+  `docs/TROPE-TO-VOICE.md` and `docs/DURATION-PITCH-PIPELINE.md` came from RE — do not forward them).
+  Describe what it DOES, not how it's written. If the clean side wants a rule, give it enough observed
+  input→output pairs to infer the rule itself.
+- our docs or tools files verbatim (they mix observation with code-derived detail)
+- anything from `activation-and-crypto/`
+
+**If unsure, don't send — ask boss-clod**, who puts it to jes. Log each item sent in
+`docs/CLEAN-ROOM-LOG.md` (date, request, what was sent, provenance: observed vs. RE).
+
+Everything stays **private** — no public artifacts, no uploads to outside services.
+
+## Compute
+The box is shared (4 cores, usually full). Run the original app (Wine) at `nice -n 19`. Ask boss-clod
+before anything multi-core or long-running.
