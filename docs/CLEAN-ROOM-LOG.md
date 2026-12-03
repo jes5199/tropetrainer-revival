@@ -13,3 +13,7 @@ a40a055062e76148370aa89aa019fef972ed6ea53f0a069dfda56a50913f8d2e  encodings/trop
 1952c2dd15c5dd93625022f78e6094027fe87c7b8e3b8a47b0bd71bcf3262c0b  encodings/tropedef.xml
 6546e56a542fca2c8c7d9ae1fb752cb1a96b18562c534a87e05a85aa9267c3f5  readings.jsonl
 ```
+
+| 2026-12-03 | boss relay of jes tg 20908 ("yes, all DATA is allowed") | encodings/sedrot.xml, custom sedrot.xml, training.xml, tropenames3.xml; services.json; prayers-index.jsonl; prayers/ (1,940 songs); tutorials/ (232 files) → /home/jes/tt-handoff/data/. `diff -r` identical to source. Full manifest of everything now in tt-handoff (2,182 files, incl. batch 1): `docs/clean-room/handoff-2026-12-03-full.sha256` | input data, verbatim (tg 20908) |
+
+Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/phoneme-map.json`.
