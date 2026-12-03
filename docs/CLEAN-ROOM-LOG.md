@@ -33,3 +33,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-03 | door #50428 | 19 settings-variant speak strings (accent×6, voice×6, pitch +12/+2/−3, shorten on, rising off, instr on, sing off) + panel shots | runtime trace / observed |
 | 2026-12-03 | door #50499 | audio/: WAV recordings of default playback and sing-off (silent), spectrogram; MIDI open failure note | runtime output / observed |
 | 2026-12-03 | door M6 | What-you-see panel + colour table; B'reisheet/Ps150/Esther display variants; 35 word-step selection frames Gen 1:1-1:4; click-recolour shots | observed |
+| 2026-12-03 | door #50519 | rising-box tests: off-before-open, Casablanca on/off speak strings; persistence screenshots (box not persisted) | runtime trace / observed |
