@@ -78,3 +78,17 @@ activation server as root (`cd /harness && python3 -u universal-server.py --seri
 stamps to wine/midi/NAME.log; `mark.sh NAME label` appends markers. **Gotcha:** Wine's MIDI driver connects at app launch
 to the first writable port it finds — if an aseqdump is already running, Wine connects straight to it (not to 14:0);
 run exactly one logger, started before the app. Old container kept stopped as `trope-box-old` (tropewine:2).
+
+### Tefillah Trainer 2.1 (added 2026-12-04, boss #50946)
+Source: archive.org `tefillahtrainer-2.1-r056-cdr` (ISO md5 f4a5f91d…, verified; ISO deleted, extracted disc files in
+`~/tropetrainer-box/dl/tefillah/iso/`). Installed in its **own prefix** `wine/prefix-tef` (TT6's `wine/prefix` untouched).
+`tefstart.sh` / `tefquit.sh` in `~/tropetrainer-box/`. jes's serial is in `~/tropetrainer-box/secrets/tefillah-serial.txt`
+(mode 600) — **never in git, hand-offs or screenshots** (the activation dialog shows it: delete such shots).
+- First launch accepted the serial with no code ("runs until 12/18/2026"); later launches grey out Continue → Demo mode
+  (Demo lists only Avot, Ashrei, Ein Keiloheinu, Kaddish Yatom).
+- Prefs (`ProgramData/Kinnor Software/Tefillah Trainer/TfTrP`, don't send) are saved only on a clean exit (Alt+F4).
+  The same folder holds `TfTr.db` (prayer data).
+- Speak capture: DECtalk strings in the same `[:phon arpa on] … [JH]` form as TT6 (plus `[:lang he]`, marks per syllable
+  from 4096). **Play svc** builds one string per prayer; toolbar **Play** only speaks the selected word.
+  `wine/tefall.py DIR` (run with `docker exec -u 0`) saves every string ≥300 B from memory; diff before/after a Play svc.
+  Unlike TT6, the highlight follows the words during playback.
