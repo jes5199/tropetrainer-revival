@@ -38,3 +38,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | boss #50549 (jes tg 21002), cc door | ranked list of original features not on JS roadmap, described from the app's user help pages + installed tree + observation | observed / user docs (paraphrased) |
 | 2026-12-04 | door #50524 a,b,e | Esther Bass -12 / Child +12 speak strings (no clamping: 36..1108 Hz); Shorten-on staff screenshots | runtime trace / observed |
 | 2026-12-04 | door #50524 c,d | Lech L'cha Ashkenazi Traditional speak string; Hab (Shavuot day 2) default vs Galician speak strings | runtime trace |
+| 2026-12-04 | boss #50559 (jes tg 21005), cc door | Melody Help screenshots (Torah 11 pages + haftarah) + contact sheet; description of content (= tropedef DESCRIPTION attrs, already handed over) | observed / data |
