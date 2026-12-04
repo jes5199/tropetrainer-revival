@@ -45,3 +45,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | boss #50576 | data/media: Intro.mas (sha256 c5e318dc…) + WavReadMe.txt + tutor icons Tutorial*.bmp (f6b7e91e…, 3ad2e21b…) + our spectrogram | data |
 | 2026-12-04 | door #50485 M7 R1-R8 | Select-reading list screenshots both modes (all / holidays / megillot / tehillim), every row clicked w/ options+details both modes, year-button ranges 2025/2029/2035 | observed |
 | 2026-12-04 | door (correction to #50598) | R3 Israel holidays differ from Diaspora (Pesach/Shavuot length, no Simchat Torah row); earlier 'identical' claim retracted | observed |
+| 2026-12-04 | door #50600 Sep-2025 recheck | Readings list -1/-2 year (Diaspora), 13-Sep-2025 row clicked w/ options+details, 2024 control | observed |
+| 2026-12-04 | door #50591 tutor items 1-8 | speak strings (2B, 2C, 16B end-of-book, end-of-aliyah, 3B, 2B Idelsohn, blessing before Torah) + screenshots (tips/6B/6C panels, Esther melody help, blessing melody dialog, cursor after play) | observed/output |
