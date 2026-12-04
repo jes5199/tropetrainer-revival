@@ -40,3 +40,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50524 c,d | Lech L'cha Ashkenazi Traditional speak string; Hab (Shavuot day 2) default vs Galician speak strings | runtime trace |
 | 2026-12-04 | boss #50559 (jes tg 21005), cc door | Melody Help screenshots (Torah 11 pages + haftarah) + contact sheet; description of content (= tropedef DESCRIPTION attrs, already handed over) | observed / data |
 | 2026-12-04 | boss #50571 / door #50572 | Help-TT6 user guide verbatim (170 files: html, images, uhtoc/uhindex.xml) to tt-handoff/data/help, SHA256SUMS sha256 a86fb48e…; EXCLUDED Code_for_UniHelp.txt (source code), Thumbs.db, .DS_Store | data (vendor user docs) |
+| 2026-12-04 | boss #50560 (jes tg 21007), cc door | Tutor: dialog lists x6, Torah Etnachta lesson/example/test screenshots + contact sheet; lessons-all-sets.md generated from training.xml (data) | observed / data |
