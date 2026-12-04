@@ -54,3 +54,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50633 | Custom HH Torah chapter lists Num/Lev/Deu, Gen 18 & 3 verse lists (screenshots) | observed |
 | 2026-12-04 | door MIDI question (boss #50641) | ALSA sequencer trace of instrument accompaniment: note/program events w/ timestamps + markers, speak strings for comparison, panel screenshots | observed (runtime trace) |
 | 2026-12-04 | door #50663 | Speak strings (Common melody, Diaspora, baseline prefs): Vayeitzei Shabbat Torah from Kohen; Mishpatim 6-Feb-2027 haftarah Shabbat Erev Rosh Chodesh (1Sa 20:18-42); Rosh Chodesh weekday Torah from Kohen; Va'etchanan Shabbat from R'vi'i tab (Deu 5:1-18) + tab-strip screenshot | output |
+| 2026-12-04 | door #50671 | Speak strings (Common, Diaspora, annual, baseline): Mishpatim Shabbat Torah from Kohen (Exo 21:1-19); Vayigash haftarah (Eze 37:15-28) | output |
