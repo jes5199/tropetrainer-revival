@@ -57,6 +57,7 @@ Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list item
 - .428 needs Mesa i386 in the container (installed offline into trope-box; lost if the container is recreated) and
   `HKCU\Software\Wine\Direct3D csmt=0`. Its embedded Chromium takes ~1.3 GB RAM — check `free -m` first; kill it after.
 - wine-gecko 2.47.4 x86 installed in the prefix (2026-12-04; `~/tropetrainer-box/dl/`) — needed for Melody Help and the built-in user guide (blank without it).
+- 2026-12-04 (boss #50708): .428 relaunched once to look for a prayer UI — none in either build (TfTr.db prayers are never opened by TT6). Under Wine .428 drew all control labels blank. Dir deleted again afterwards.
 - `cap.sh` (gdb breakpoint) only works on .422. `wine/memscan.py OUT` (run with `docker exec -u 0`) scans process
   memory for the finished speak string after Play; byte-identical to cap.sh on .422 (positive control 305,845 B).
 
