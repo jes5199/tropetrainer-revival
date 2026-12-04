@@ -47,3 +47,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door (correction to #50598) | R3 Israel holidays differ from Diaspora (Pesach/Shavuot length, no Simchat Torah row); earlier 'identical' claim retracted | observed |
 | 2026-12-04 | door #50600 Sep-2025 recheck | Readings list -1/-2 year (Diaspora), 13-Sep-2025 row clicked w/ options+details, 2024 control | observed |
 | 2026-12-04 | door #50591 tutor items 1-8 | speak strings (2B, 2C, 16B end-of-book, end-of-aliyah, 3B, 2B Idelsohn, blessing before Torah) + screenshots (tips/6B/6C panels, Esther melody help, blessing melody dialog, cursor after play) | observed/output |
+| 2026-12-04 | door #50553 item 1 | speak strings + call timings for menu play options, F2/F3/F4/F5/Space, range select (shift-click / shift-Left), double-click Hebrew/score; screenshots | observed/output |
