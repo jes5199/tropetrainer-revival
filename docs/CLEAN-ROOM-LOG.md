@@ -42,3 +42,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | boss #50571 / door #50572 | Help-TT6 user guide verbatim (170 files: html, images, uhtoc/uhindex.xml) to tt-handoff/data/help, SHA256SUMS sha256 a86fb48e…; EXCLUDED Code_for_UniHelp.txt (source code), Thumbs.db, .DS_Store | data (vendor user docs) |
 | 2026-12-04 | boss #50560 (jes tg 21007), cc door | Tutor: dialog lists x6, Torah Etnachta lesson/example/test screenshots + contact sheet; lessons-all-sets.md generated from training.xml (data) | observed / data |
 | 2026-12-04 | door #50484/#50506 | Psalm coda captures: Ps 41, 72, 106, 148, Book 4 speak strings + end screenshots (no coda; Ps150-only) | runtime trace / observed |
+| 2026-12-04 | boss #50576 | data/media: Intro.mas (sha256 c5e318dc…) + WavReadMe.txt + tutor icons Tutorial*.bmp (f6b7e91e…, 3ad2e21b…) + our spectrogram | data |
