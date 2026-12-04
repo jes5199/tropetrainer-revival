@@ -62,3 +62,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50705 (boss #50708 OK'd .428) | Observed: no prayer UI in .422 or .428 (same Select-reading categories / Tutor types); prayer items blocked; pointed to Torah-blessing capture marks 7-10 | observed |
 | 2026-12-04 | door #50716 | Main-window heading/title screenshots: M'tzora Haftarah Shabbat HaGadol, Noach Haftarah Most Ashkenazim, Vayigash Haftarah, Mishpatim Haftarah Shabbat Erev RC | observed |
 | 2026-12-04 | door #50721 batch-1 tt-0gv | Special maftir: picker/opened/tab screenshots + speak strings for Mishpatim Shekalim maftir, Mikeitz+RC Shvii & Maftir, Tazria+M'tzora Shabbat RC maftir; picker reopen state | observed/output |
+| 2026-12-04 | door #50721 batch-1 tt-jd2 | Partial-play speak strings (Isa 66:24 verse/aliyah, Lam 5:22 verse/aliyah), ketiv double-click result, status-bar shots | observed/output |
