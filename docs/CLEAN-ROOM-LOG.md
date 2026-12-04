@@ -52,3 +52,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50630/#50631 + #50553 item 3 | correction (Rishon play includes Maftir, highlight progress shots), Megillah/HH custom XML entries, Shishi-tab speak string; trope names in status bar under 4 melodies + Jacobson 45-word step montage | observed/output |
 | 2026-12-04 | door tt-80b triennial | Select-reading cycle dropdown options, Details for Vayishlach + Vayeishev under Annual/Tri 1-3 with and without 'Use annual maftir' (screenshots) | observed |
 | 2026-12-04 | door #50633 | Custom HH Torah chapter lists Num/Lev/Deu, Gen 18 & 3 verse lists (screenshots) | observed |
+| 2026-12-04 | door MIDI question (boss #50641) | ALSA sequencer trace of instrument accompaniment: note/program events w/ timestamps + markers, speak strings for comparison, panel screenshots | observed (runtime trace) |

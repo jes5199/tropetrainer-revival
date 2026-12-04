@@ -66,3 +66,14 @@ before anything multi-core or long-running.
 
 ### Ghidra (removed 2026-12-04)
 The exited container `trope` (which held a hand-installed Ghidra 12.2 + JDK) was removed with jes's OK (tg 21042). Ghidra must be reinstalled if RE in Ghidra is ever needed again. Unique helper scripts/logs from its /tmp were copied to `~/tropetrainer-box/from-trope-container/`.
+
+### MIDI trace setup (2026-12-04, boss #50641)
+`trope-box` now runs from **tropewine:3** (commit of the old box, incl. Mesa i386), recreated with
+`--device /dev/snd/seq --group-add 29` (+ same mounts/limits/add-hosts, `--cpus 1 --network none`, uid 1000,
+SYS_PTRACE, seccomp=unconfined). After recreating: `docker exec -d trope-box Xvfb :0 -screen 0 1600x1200x24` and the
+activation server as root (`cd /harness && python3 -u universal-server.py --serial a101-34f6-2d52 --name "Zeta Namerson"
+--version-check --report-version "6,0,422," --bind 127.0.0.1 > /wine/actsrv.log`). `aseqdump`/`aconnect` copied into
+/usr/local/bin from the noble alsa-utils deb (`~/tropetrainer-box/dl/alsa/`). `midilog.sh NAME` logs 14:0 with wall-clock
+stamps to wine/midi/NAME.log; `mark.sh NAME label` appends markers. **Gotcha:** Wine's MIDI driver connects at app launch
+to the first writable port it finds — if an aseqdump is already running, Wine connects straight to it (not to 14:0);
+run exactly one logger, started before the app. Old container kept stopped as `trope-box-old` (tropewine:2).
