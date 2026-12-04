@@ -63,3 +63,6 @@ Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list item
 ## Compute
 The box is shared (4 cores, usually full). Run the original app (Wine) at `nice -n 19`. Ask boss-clod
 before anything multi-core or long-running.
+
+### Ghidra (removed 2026-12-04)
+The exited container `trope` (which held a hand-installed Ghidra 12.2 + JDK) was removed with jes's OK (tg 21042). Ghidra must be reinstalled if RE in Ghidra is ever needed again. Unique helper scripts/logs from its /tmp were copied to `~/tropetrainer-box/from-trope-container/`.
