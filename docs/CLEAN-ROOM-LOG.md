@@ -37,3 +37,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-03 | door #50523 | highlight colour table after each of the 3 preset buttons + Gen 1:1-8 highlight with ten-colour palette | observed |
 | 2026-12-04 | boss #50549 (jes tg 21002), cc door | ranked list of original features not on JS roadmap, described from the app's user help pages + installed tree + observation | observed / user docs (paraphrased) |
 | 2026-12-04 | door #50524 a,b,e | Esther Bass -12 / Child +12 speak strings (no clamping: 36..1108 Hz); Shorten-on staff screenshots | runtime trace / observed |
+| 2026-12-04 | door #50524 c,d | Lech L'cha Ashkenazi Traditional speak string; Hab (Shavuot day 2) default vs Galician speak strings | runtime trace |
