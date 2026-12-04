@@ -57,3 +57,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50671 | Speak strings (Common, Diaspora, annual, baseline): Mishpatim Shabbat Torah from Kohen (Exo 21:1-19); Vayigash haftarah (Eze 37:15-28) | output |
 | 2026-12-04 | door #50675 (tt-j9w) | Select-reading + Details screenshots: Vayakhel+P'kudei 14-Mar-2026 under Annual/Tri 1-3; Rosh Chodesh Iyyar, Tazria+M'tzora (Shabbat RC 18-Apr-2026), Pesach Intermed. Day 1 (on Shabbat) under Annual/Tri 1-3; Calendar dialog | observed |
 | 2026-12-04 | door #50687 (tt-clf) | Select-reading + Details screenshots: Vayakhel alone, Shabbat Shekalim 6-Mar-2027, Diaspora, Tri 1-3 + Annual; Details transcribed | observed |
+| 2026-12-04 | door #50691 (tt-9n3) | Calendar screenshots: opened over Select reading; Sept 2026 month; 6-Apr-2026 cell selected then Open reading -> resulting Select reading state | observed |
