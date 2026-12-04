@@ -44,3 +44,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-04 | door #50484/#50506 | Psalm coda captures: Ps 41, 72, 106, 148, Book 4 speak strings + end screenshots (no coda; Ps150-only) | runtime trace / observed |
 | 2026-12-04 | boss #50576 | data/media: Intro.mas (sha256 c5e318dc…) + WavReadMe.txt + tutor icons Tutorial*.bmp (f6b7e91e…, 3ad2e21b…) + our spectrogram | data |
 | 2026-12-04 | door #50485 M7 R1-R8 | Select-reading list screenshots both modes (all / holidays / megillot / tehillim), every row clicked w/ options+details both modes, year-button ranges 2025/2029/2035 | observed |
+| 2026-12-04 | door (correction to #50598) | R3 Israel holidays differ from Diaspora (Pesach/Shavuot length, no Simchat Torah row); earlier 'identical' claim retracted | observed |
