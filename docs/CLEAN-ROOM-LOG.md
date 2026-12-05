@@ -87,3 +87,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door #51128 batch-17 | shots/b17/: picker range labels -3..+2, volume bars + [:volume att] per voice level, first-open style notices (demo mode, no prefs), Help window behaviour/topics/index/search | observed + speak-string output |
 | 2026-12-05 | door batch-24 | shots/b24/: speak captures YK Rishon, Vayeshev Shishi, B'ha'alotcha haftarah, Chayei Sarah Chamishi | output |
 | 2026-12-05 | boss #51166 / door #51173 batch-19 item 1 | shots/b19/ (partial): installed tropedef sha256s, Es18A exercise capture, Est 1:22 Jacobson capture + status-bar shot | observed + output |
+| 2026-12-05 | door batch-18 | shots/b18/: status bars (two-accent words, Psalms, Esther Jacobson/Spiro notes, Weisberg Journeys), Lev 21:5 speak capture | observed + output |
+| 2026-12-05 | door batch-26 | shots/b26/: Esther status bars Binder/Jacobson, after-tutorial stale ref (EST 11:1) | observed |
