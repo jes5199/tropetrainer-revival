@@ -83,3 +83,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door #51124 batch-15 | shots/b15/: Dalet/Resh vowel option default (unticked), panel + tooltip, Gen 1:1 crops in Vowels-and-Tropes (no change) and STaM:Left/Tropes:Right (vowel moves 3 px) | observed |
 | 2026-12-05 | door #51098 batch-12 | shots/b12/: speak strings Lam 3:66 (ch3+4), Lam ch2 only, ch4 only; status-bar crops Esther/Num/Psalms; Eichah ch3 underline on/off | output/observed |
 | 2026-12-05 | door #51098 batches 13-14 | shots/b13/: Book 2 first tab, custom-reading dialog shots, narrow-window tab rows, Esther tutor blessing-after speak string; shots/b14/: picker labels (clock shifted), TT2.1 Ein Keiloheinu/Kaddish staff scroll | output/observed |
+| 2026-12-05 | door #51128 batch-16 | shots/b16/: Dalet/Resh option in STaM/Tropes font: meteg (Lev 10:6), dehi (Ps 10:2), yetiv (Deu 1:19) crops in 3 states, Gen 1:1 toggle sequence, full tooltip | observed |
