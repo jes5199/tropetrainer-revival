@@ -91,3 +91,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door batch-26 | shots/b26/: Esther status bars Binder/Jacobson, after-tutorial stale ref (EST 11:1) | observed |
 | 2026-12-05 | door #51188 batch-29 | shots/b29/: fresh-launch Jacobson captures Est 1:22, Est 2:4 | output |
 | 2026-12-05 | door batch-19 items 2-4 | shots/b19/: Tefillah 2.1 Shabbat Avot 4/4 mid-staff + [Free], demo prayers' metres, Tehillim tab right-click | observed |
+| 2026-12-05 | door #51182 batch-25 | shots/b25/: Song of Moses + Journeys captures/status, D'varim + Tisha B'Av haftarot Eichah/Standard options (captures, hear panel, banner), tutorial NOTE slot shots; pointers to tef21 for prayer options | observed + output |
