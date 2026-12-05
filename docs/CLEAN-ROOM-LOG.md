@@ -92,3 +92,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door #51188 batch-29 | shots/b29/: fresh-launch Jacobson captures Est 1:22, Est 2:4 | output |
 | 2026-12-05 | door batch-19 items 2-4 | shots/b19/: Tefillah 2.1 Shabbat Avot 4/4 mid-staff + [Free], demo prayers' metres, Tehillim tab right-click | observed |
 | 2026-12-05 | door #51182 batch-25 | shots/b25/: Song of Moses + Journeys captures/status, D'varim + Tisha B'Av haftarot Eichah/Standard options (captures, hear panel, banner), tutorial NOTE slot shots; pointers to tef21 for prayer options | observed + output |
+| 2026-12-05 | door batch-28 item 3, batch-30 | shots/b28/ (tutorial NOTE slots empty), shots/b30/ (Tefillah maroon/teal option text, status bars Jacobson/Weisberg, oleh-veyored boxes, tab right-click, Est 6:1/8:15 captures) | observed + output |
