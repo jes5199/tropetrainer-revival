@@ -44,6 +44,9 @@ helper). Container `trope-box` (tropewine:2, `--cpus 1 --network none`, hostname
 (the plain activation-server doesn't answer the update check → OutOfBoundsException on relaunch).
 `TfTr.db` (Tehillim/prayer text) copied in from archive.org item `trope-trainer-6` (Deluxe zip).
 Helpers: `restart.sh` (kill+relaunch, waits for Recent dialog), `fit.sh` (maximize + enlarge staff).
+- Fake clock (2026-12-05): `FAKE_OFFSET=SECONDS ./br.sh` (or restart.sh) preloads `wine/faketime/faketime{32,64}.so`
+  into the app and its wineserver, shifting REALTIME only for Wine. The i386 ntdll uses the time64 symbols
+  (`__clock_gettime64`...), which the shim also hooks. Gate: `wine cmd /c date /t` shows the shifted date.
 Known Wine artefact: after Stop, the next Play never starts → restart.sh. Start: `docker start trope-box`, then Xvfb + `wine TropeTrainer6.exe` at nice 19 (see
 `docs/HANDOFF-RE.md` launch line). No window manager: resize with `xdotool windowmove/windowsize`.
 Dropdowns need click-then-keyboard (Up/Down + Return); mouse clicks on list items are unreliable.
