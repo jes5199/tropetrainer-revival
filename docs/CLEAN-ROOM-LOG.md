@@ -85,3 +85,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door #51098 batches 13-14 | shots/b13/: Book 2 first tab, custom-reading dialog shots, narrow-window tab rows, Esther tutor blessing-after speak string; shots/b14/: picker labels (clock shifted), TT2.1 Ein Keiloheinu/Kaddish staff scroll | output/observed |
 | 2026-12-05 | door #51128 batch-16 | shots/b16/: Dalet/Resh option in STaM/Tropes font: meteg (Lev 10:6), dehi (Ps 10:2), yetiv (Deu 1:19) crops in 3 states, Gen 1:1 toggle sequence, full tooltip | observed |
 | 2026-12-05 | door #51128 batch-17 | shots/b17/: picker range labels -3..+2, volume bars + [:volume att] per voice level, first-open style notices (demo mode, no prefs), Help window behaviour/topics/index/search | observed + speak-string output |
+| 2026-12-05 | door batch-24 | shots/b24/: speak captures YK Rishon, Vayeshev Shishi, B'ha'alotcha haftarah, Chayei Sarah Chamishi | output |
+| 2026-12-05 | boss #51166 / door #51173 batch-19 item 1 | shots/b19/ (partial): installed tropedef sha256s, Es18A exercise capture, Est 1:22 Jacobson capture + status-bar shot | observed + output |
