@@ -92,3 +92,9 @@ Source: archive.org `tefillahtrainer-2.1-r056-cdr` (ISO md5 f4a5f91d…, verifie
   from 4096). **Play svc** builds one string per prayer; toolbar **Play** only speaks the selected word.
   `wine/tefall.py DIR` (run with `docker exec -u 0`) saves every string ≥300 B from memory; diff before/after a Play svc.
   Unlike TT6, the highlight follows the words during playback.
+- Printing (2026-12-05): no printer in the box. `FAKECUPS=1 ./tefstart.sh` preloads `wine/fakecups/libcups.so.2` (a
+  stub that offers one PS printer "tefps"; jobs land in `/wine/print/job-PID-N.ps`). Wine's PS driver writes the TGB*
+  .otf Hebrew glyphs with EMPTY outlines: `wine/psfill.py IN OUT` (fonttools venv) refills them, then render with gs.
+  Print Prayer Music / Print Motifs produce only a header under Wine (unresolved).
+- Kill the Tefillah wineserver with `docker exec -e WINEPREFIX=/wine/prefix-tef trope-box wineserver -k`: a bare
+  `wineserver -k` hits TT6's prefix and leaves the Tefillah one running.
