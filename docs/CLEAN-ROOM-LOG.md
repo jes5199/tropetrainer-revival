@@ -98,3 +98,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door batch-33 | shots/b33/: first marks of 7 Esther verses (Jacobson/Spiro, fresh), Est 8:14 Jacobson capture, Spiro INVITATIONAL status bars, Tefillah Kaddish teal/maroon + staff under special day No/BtwRHYK | observed + output |
 | 2026-12-05 | door batch-35 | shots/b35/: IN_JOURNEY 1/2 per verse/word via runtime probe (pitch-tagged tropedef copy), Weisberg + Binder, Num 10:11-11:29 and 32:20-33:49; base + probe captures | observed + output (runtime probe) |
 | 2026-12-05 | door batch-37 | shots/b37/: Spiro Est 2:6 capture + status; chapter tabs select w1 (b33 side note withdrawn) | observed + output |
+| 2026-12-06 | door batches 39 + 34 | shots/b39/ (IN_JOURNEY probe: N.Schwartz Num 32:20-33:49, J.Jacobson + Avery/Binder Num 10:11-34), shots/b34/ (Song probe Weisberg + Chabad, Spiro plain capture) | observed + output (runtime probe) |
