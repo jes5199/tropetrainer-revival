@@ -99,3 +99,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-05 | door batch-35 | shots/b35/: IN_JOURNEY 1/2 per verse/word via runtime probe (pitch-tagged tropedef copy), Weisberg + Binder, Num 10:11-11:29 and 32:20-33:49; base + probe captures | observed + output (runtime probe) |
 | 2026-12-05 | door batch-37 | shots/b37/: Spiro Est 2:6 capture + status; chapter tabs select w1 (b33 side note withdrawn) | observed + output |
 | 2026-12-06 | door batches 39 + 34 | shots/b39/ (IN_JOURNEY probe: N.Schwartz Num 32:20-33:49, J.Jacobson + Avery/Binder Num 10:11-34), shots/b34/ (Song probe Weisberg + Chabad, Spiro plain capture) | observed + output (runtime probe) |
+| 2026-12-06 | door batch-40 | shots/b40/: Shir HaShirim + Kohelet ch.1 (Spiro), 1:1 Rosowsky/JTS, Kohelet ch.3 extras, Haftarah/Esther/Tehillim tutorial example strings, Gen 1:1-5 staff in 3 styles | observed + output |
