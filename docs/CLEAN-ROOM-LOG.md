@@ -104,3 +104,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-06 | door batch-41 A (Gen, Deut) | shots/b41/: Rishon captures Gen 1:1, Deut 1:1, Deut 4:25 (Tisha B'Av) in Jacobson, Spiro, Avery/Binder, Weisberg, Halab, Chabad | output |
 | 2026-12-06 | door batch-41 B | shots/b41/B-*: ALSA MIDI traces + markers + speak strings: Est 1:1 Jacobson, Isa 1:1, Ps 1:1, Tefillah Ashrei (Play and Play svc) | observed (runtime trace) + output |
 | 2026-12-06 | door batch-41 A (Exo, partial) | shots/b41/A-exo-*: Sh'mot Rishon in J.Jacobson, Spiro, Avery/Binder, Weisberg; work paused by jes | output |
+| 2026-12-07 | door batch-45 | shots/b45/: Rosowsky/JTS Kohelet ch.1 + ch.2, Avery/Binder Gen 24:53-67, Moroccan Idelsohn Gen Rishon | output |
