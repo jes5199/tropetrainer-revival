@@ -111,3 +111,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-07 | door batch-50 | shots/b50/: Rosowsky/JTS Kohelet 1:7 base + PASHTA-repitched probe (tropedef megillot.xml copy), Hungarian Chayei Sarah Rishon+Sheini extras | output + runtime trace (probe method) |
 | 2026-12-07 | door batch-49 | shots/b49/: staff screenshots, barlines (none) and end bars (thin double at book/haftarah end, none at chapter/aliyah end) | observed (screenshots) |
 | 2026-12-07 | door batch-21 | shots/b21/: Select-reading dialog screenshots: filters, Megillot/Tehillim/Hoshana Rabbah lists, Chanukah triennial, Vayakhel Shekalim 2027, R'eh 2029 RC options | observed (screenshots) |
+| 2026-12-07 | door batch-36 | shots/b36/: Ps 49, 63, 68 chapters, Lech L'cha haftarah, Ps 35:14 per-word status bar | output + observed |
