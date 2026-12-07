@@ -105,3 +105,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-06 | door batch-41 B | shots/b41/B-*: ALSA MIDI traces + markers + speak strings: Est 1:1 Jacobson, Isa 1:1, Ps 1:1, Tefillah Ashrei (Play and Play svc) | observed (runtime trace) + output |
 | 2026-12-06 | door batch-41 A (Exo, partial) | shots/b41/A-exo-*: Sh'mot Rishon in J.Jacobson, Spiro, Avery/Binder, Weisberg; work paused by jes | output |
 | 2026-12-07 | door batch-45 | shots/b45/: Rosowsky/JTS Kohelet ch.1 + ch.2, Avery/Binder Gen 24:53-67, Moroccan Idelsohn Gen Rishon | output |
+| 2026-12-07 | door batch-27 | shots/b27/: Hungarian + Propis Gen 24:53-67, Gaster Gen 6:5-8 (Maftir) | output |
+| 2026-12-07 | door batch-46 | shots/b46/: J.Jacobson Gen 3:21 + 4:3 verses, Casablanca Gen Rishon | output |
