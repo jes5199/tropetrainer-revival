@@ -107,3 +107,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-07 | door batch-45 | shots/b45/: Rosowsky/JTS Kohelet ch.1 + ch.2, Avery/Binder Gen 24:53-67, Moroccan Idelsohn Gen Rishon | output |
 | 2026-12-07 | door batch-27 | shots/b27/: Hungarian + Propis Gen 24:53-67, Gaster Gen 6:5-8 (Maftir) | output |
 | 2026-12-07 | door batch-46 | shots/b46/: J.Jacobson Gen 3:21 + 4:3 verses, Casablanca Gen Rishon | output |
+| 2026-12-07 | door batch-42 | shots/b42/: Song probe (SONG_OF_MOSES TRUE contexts tagged) in Spiro + Rosowsky, Exo 14:26-15:26, base+probe strings, changed-mark tables | runtime trace (probe method) + output |
