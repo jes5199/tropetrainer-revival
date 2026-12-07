@@ -117,3 +117,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-07 | door batch-22 | shots/b22/: picker ±year behaviour, RH Holiday melody default (baseline profile), tooltips absent, Help menu, Help window TOC | observed (screenshots) |
 | 2026-12-07 | door batch-28 items 1-2 | shots/b28/: Haftarah tutorial Segol page 2 (note slot empty), staff spelling D#->Eb (Schwartz HHD) and g#->Ab (Common) | observed (screenshots) |
 | 2026-12-07 | door batch-32 | shots/b32/: D'varim Eichah-melody haftarah capture (Rosen/JTS), Eichah setting shared with Megillat Eichah, staff/status shots | output + observed |
+| 2026-12-07 | door batch-43 | shots/b43/: Spiro Kohelet/Shir/Ruth verse captures, Est 4:5 mah- capture + staff, Torah tutor End of Book staff bars, Wolff/Portnoy staff (PREFER_FLATS FALSE + AUDIOPITCHBEND 1 per tropedef.xml data) | output + observed + input data |
