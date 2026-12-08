@@ -121,3 +121,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-07 | door batch-47 | shots/b47/: MIDI logs Est 1:1 x2, Gen 1:1+1:2, no-gdb control; Tefillah Demo Ashrei toolbar Play instr off/on speak strings (V'hu Rachum not in Demo, skipped) | runtime trace + output + observed |
 | 2026-12-07 | door batch-23b | shots/b23b/: Shavuot Day 2 haftarah (Hab 2:20, 3) speak strings under Ashk Modern, Sephardi, Sephardi Trad, U.S. Sephardi + panel/status shots | output |
 | 2026-12-07 | door batch-48 | speak/psalms/: TT6 speak strings Tehillim Book 2 (PSA42-72) and Book 5 (PSA107-150) + picker/top shots | output |
+| 2026-12-08 | door batch-32b | shots/b32b/: Eichah-melody haftarah staff, Isa 1:27 vs 1:1 register | observed |
