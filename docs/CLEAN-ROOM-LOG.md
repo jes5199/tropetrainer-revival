@@ -136,3 +136,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-58 | shots/b58/: Esther ch4 (Chabad), Ruth ch1 (Rosowsky/JTS), Eichah ch5 (Rosen/JTS) speak strings + staff shots; Es18B blessing in 3 styles; T18A staff + notice; megillot text/status shots | output + observed |
 | 2026-12-08 | door batch-59 | shots/b59/: Eichah/RKS/Esther tutorial M13B exercise speak strings (7 style runs) + staff/page shots; tutorial text pages with trope colours (4); DLL sha256s answered in msg (#51797) | output + observed |
 | 2026-12-08 | door batch-60 | shots/b60/: Tehillim Ps 3/44/79/90/131 staff, colour and status shots (Syrian); picker in Israel: option lists/Details, triennial Nasso, calendar months, holidays list, opening-row and +/-year sequences | observed |
+| 2026-12-08 | door batch-54b | shots/b54b/: Machar Chodesh (1Sa 20:18-42) Eliot Vogel speak string + 3 status shots | output + observed |
