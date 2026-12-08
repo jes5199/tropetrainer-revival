@@ -131,3 +131,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-53 item 3 | shots/b53/3-haftarot: picker haftarah lists at the nearest-miss dates (VP 2026/2029, Vayakhel/P'kudei 2025, Tazria/M'tzora 2035, M'tzora 2027, TM/AK 2026 + Israel 2029) | observed |
 | 2026-12-08 | door batch-54 | shots/b54/: Noach haftarah (Isa 54:1-10) speak strings in 6 haftarah melodies + style/status/staff shots; trope-colours full shot | output + observed |
 | 2026-12-08 | door batch-55 | shots/b55/: Lev 27:32-34 maftir speak strings in 7 Torah melodies, staff-end shots (8 styles), trope-colours full shots, Gen 1:1-5 staff in 3 styles | output + observed |
+| 2026-12-08 | door batch-56 | shots/b56/: Num 36:11-13 (3 styles), Exo 40:34-38 (Yerushalmi), Num 35:5 speak strings; staff-end shots 16; trope-colours full shots | output + observed |
