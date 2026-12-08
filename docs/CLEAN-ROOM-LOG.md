@@ -132,3 +132,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-54 | shots/b54/: Noach haftarah (Isa 54:1-10) speak strings in 6 haftarah melodies + style/status/staff shots; trope-colours full shot | output + observed |
 | 2026-12-08 | door batch-55 | shots/b55/: Lev 27:32-34 maftir speak strings in 7 Torah melodies, staff-end shots (8 styles), trope-colours full shots, Gen 1:1-5 staff in 3 styles | output + observed |
 | 2026-12-08 | door batch-56 | shots/b56/: Num 36:11-13 (3 styles), Exo 40:34-38 (Yerushalmi), Num 35:5 speak strings; staff-end shots 16; trope-colours full shots | output + observed |
+| 2026-12-08 | door batch-57 | shots/b57/: Deu 33:27-34:12 Kreinces speak string + staff run-on shots (8 styles), Deu 34 trope-colours shots + 34:12 status; 4 High Holiday speak strings (YK/RH); Tutor T19 exercise speak string + shots; item 9 skipped | output + observed |
