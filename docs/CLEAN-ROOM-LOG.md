@@ -123,3 +123,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-07 | door batch-48 | speak/psalms/: TT6 speak strings Tehillim Book 2 (PSA42-72) and Book 5 (PSA107-150) + picker/top shots | output |
 | 2026-12-08 | door batch-32b | shots/b32b/: Eichah-melody haftarah staff, Isa 1:27 vs 1:1 register | observed |
 | 2026-12-08 | door batch-51 items 1,3 (partial) | shots/b51/: Ps 58:9 w5 status/staff, Ps 68:36 Play to end of Verse from w1 (+w2 extra); traces not made | output + observed |
+| 2026-12-08 | door batch-52 | shots/b52/: dalet/resh vowel shift: yetiv on resh (Deu 15:5, 4:6) moves; resh with dagesh (Ps 52:5) stays; Hab 3:13 holam | observed |
