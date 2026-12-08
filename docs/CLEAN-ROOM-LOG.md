@@ -128,3 +128,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-53 item 4 | shots/b53/: Ps 65 base + probe (tropedef Tehillim.xml KADMA BEFORE=PESIK last note e->c, file included), chapter and 65:9 verse speak strings | output + runtime probe |
 | 2026-12-08 | door batch-53 item 5 | shots/b53/: Psalm-pin comparison speak strings (Deu 1:12, Exo 34:27, 2Ki 4:15, Deu 32:46, Isa 12:2, Ps 146/72/127/68 empty note) + Ps 119 status bars | output + observed |
 | 2026-12-08 | door batch-53 items 1-2 | shots/b53/1-tooltips, 2-cycle: toolbar tooltip shots (only after a click), cycle dropdown year sequence (= Hebrew cycle year) | observed |
+| 2026-12-08 | door batch-53 item 3 | shots/b53/3-haftarot: picker haftarah lists at the nearest-miss dates (VP 2026/2029, Vayakhel/P'kudei 2025, Tazria/M'tzora 2035, M'tzora 2027, TM/AK 2026 + Israel 2029) | observed |
