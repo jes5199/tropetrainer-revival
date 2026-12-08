@@ -125,3 +125,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-51 items 1,3 (partial) | shots/b51/: Ps 58:9 w5 status/staff, Ps 68:36 Play to end of Verse from w1 (+w2 extra); traces not made | output + observed |
 | 2026-12-08 | door batch-52 | shots/b52/: dalet/resh vowel shift: yetiv on resh (Deu 15:5, 4:6) moves; resh with dagesh (Ps 52:5) stays; Hab 3:13 holam | observed |
 | 2026-12-08 | door batch-43b | shots/b43b/: Haftarah + Esther tutor staves (Segol, End of Chapter): no bars between phrases, double bar at end | observed |
+| 2026-12-08 | door batch-53 item 4 | shots/b53/: Ps 65 base + probe (tropedef Tehillim.xml KADMA BEFORE=PESIK last note e->c, file included), chapter and 65:9 verse speak strings | output + runtime probe |
