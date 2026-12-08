@@ -139,3 +139,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-08 | door batch-54b | shots/b54b/: Machar Chodesh (1Sa 20:18-42) Eliot Vogel speak string + 3 status shots | output + observed |
 | 2026-12-08 | door batch-61 | shots/b61/: Chanukah 5787 speak strings (1Ki 7:40-50, Num 7 Day 2/4/7, Mikeitz maftir 7:54-8:4), Common Melody | output + observed |
 | 2026-12-08 | door #51877 batch 62 | Tutor T13B/H13B in 7 melodies each: as-opened + set style shots, pages, staff, exercise speak strings + times; C: T13B/H13B/T18A/H18A/Es18B pages plain+colours, T18A notice text (shots/b62) | observed/output |
+| 2026-12-08 | door #51929 batch 64 | custom Torah ranges (Gen 1:1, 1:5, 1:1-5, 1:29-2:3, Deu 34:10-12) in Common Melody: dialog shots, speak strings + times, text/status shots first+last word; Haftarah-type book list shot (shots/b64). Unsaved entries, custom sedrot.xml unchanged | observed/output |
