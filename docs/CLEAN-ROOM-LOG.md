@@ -148,3 +148,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-09 | door #52111/#52113 batch 68 | 12 one-verse Gen custom + 9 Chanukah-row speak strings (+2 extras), picker/tab/style/dialog shots (shots/b68) | observed/output |
 | 2026-12-09 | door #52133 batch 69 | 8 whole-reading speak strings (+1 extra), picker/tab/style/dialog shots; b66 item 4 correction (shots/b69) | observed/output |
 | 2026-12-09 | door #52154 batch 70 | 6 whole-reading speak strings, picker/tab/style shots (shots/b70) | observed/output |
+| 2026-12-09 | door #52199 batch 71 | 3 whole-reading speak strings, picker/tab/style shots (shots/b71) | observed/output |
