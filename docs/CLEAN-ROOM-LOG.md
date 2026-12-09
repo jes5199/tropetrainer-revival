@@ -145,3 +145,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-09 | door #52002 batch 66 | 6 whole-reading speak strings (+1 extra Gaster run), style/tab/picker shots, melody list shots (shots/b66) | observed/output |
 | 2026-12-09 | door #52018 batch 65b | Eze 36:1-3 per-verse speak strings (custom chapter), Ps 26/35/14 openings + w2 status shots (shots/b65b) | observed/output |
 | 2026-12-09 | door #52036 batch 67 | Mikeitz/Chanukah 8: 3 one-verse custom + 3 whole-reading speak strings, style/tab/dialog shots, picker-as-opened shot (shots/b67) | observed/output |
+| 2026-12-09 | door #52111/#52113 batch 68 | 12 one-verse Gen custom + 9 Chanukah-row speak strings (+2 extras), picker/tab/style/dialog shots (shots/b68) | observed/output |
