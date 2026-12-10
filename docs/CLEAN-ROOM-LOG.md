@@ -158,3 +158,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52296 batch 75 | 5 whole-reading speak strings, picker/tab/style shots (shots/b75) | observed/output |
 | 2026-12-10 | door #52304 batch qa3 | 1 one-verse speak string (Gen 45:14), dialog/style shots, 6 picker year-button shots with clock date (shots/qa3) | observed/output |
 | 2026-12-10 | door #52309 batch qa4 | 3 one-verse speak strings (Gen 28:9 Schubert, Isa 42:5, Num 15:21), dialog/style shots (shots/qa4) | observed/output |
+| 2026-12-10 | door #52319 batch-76 | shots/b76/: speak strings + .times, picker/style/top/status shots: Pesach Chol HaMoed haftarah EZE37 + Vayeilech Most Ashkenazim haftarah (Gaster), Pinchas afternoon + Tazria+M'tzora haftarah (Common), M'tzora tri1 (Moroccan), Mattot afternoon 19-Jul-2014 (Landau); all 6 size-match | output/observed |
+| 2026-12-10 | door #52328 batch-qa5 | shots/qa5/: Tehillim by Chapter Ps 25 (Syrian) speak string + .times, picker/style/top shots | output/observed |
