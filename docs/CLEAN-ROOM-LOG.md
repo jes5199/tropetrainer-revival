@@ -157,3 +157,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52286 batch qa2 | 1 one-verse speak string (1Ki 8:50), dialog/style shots (shots/qa2) | observed/output |
 | 2026-12-10 | door #52296 batch 75 | 5 whole-reading speak strings, picker/tab/style shots (shots/b75) | observed/output |
 | 2026-12-10 | door #52304 batch qa3 | 1 one-verse speak string (Gen 45:14), dialog/style shots, 6 picker year-button shots with clock date (shots/qa3) | observed/output |
+| 2026-12-10 | door #52309 batch qa4 | 3 one-verse speak strings (Gen 28:9 Schubert, Isa 42:5, Num 15:21), dialog/style shots (shots/qa4) | observed/output |
