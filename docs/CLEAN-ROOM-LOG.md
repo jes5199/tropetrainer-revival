@@ -169,3 +169,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52352 batch-80 | shots/b80/: speak strings + .times, picker/style/top/status shots: 5 Shabbat afternoons (Common x4, Landau), custom ISA42:5-42:7 Spiro (stand-in for Demo - Haftarah), K'doshim triennial yr 3 Moroccan, Ha'azinu haftarah; all 8 size-match | output/observed |
 | 2026-12-10 | door #52354 batch-qa9 | shots/qa9/: picker shots, "-year" from Yom Kippur 5-Oct-2022 and from Shavuot 12-Jun-2024 | observed |
 | 2026-12-10 | door #52358 batch-81 | shots/b81/: speak strings + .times, picker/style/top/status shots: Vayigash + Vayeira afternoons (Common, size-match); Vayakhel+P'kudei 14-Mar-2026 opened as "Shabbat HaChodesh" in Moroccan (plain Shabbat not offered on that date) | output/observed |
+| 2026-12-10 | door #52365 batch-qa10 | shots/qa10/: picker shots, "-year" from Rosh Hashanah 26-Sep-2022, Purim 24-Mar-2024, Shavuot 12-Jun-2024 (Israel) | observed |
