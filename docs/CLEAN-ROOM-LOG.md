@@ -166,3 +166,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52341 batch-qa7 | shots/qa7/: picker shots, Yom Kippur 12-Oct-2024 selected then one "-year" press | observed |
 | 2026-12-10 | door #52346 batch-79 | shots/b79/: speak strings + .times, picker/style/top/status shots: 7 Shabbat afternoons (Propis, Binder Mod 2, Kreinces, Rosowsky, Common x3) + haftarot (Eliot Vogel, Chabad); all 9 size-match | output/observed |
 | 2026-12-10 | door #52349 batch-qa8 | shots/qa8/: picker shots, "-year" from Yom Kippur 25-Sep-2023 and from Pesach 16-Apr-2022 | observed |
+| 2026-12-10 | door #52352 batch-80 | shots/b80/: speak strings + .times, picker/style/top/status shots: 5 Shabbat afternoons (Common x4, Landau), custom ISA42:5-42:7 Spiro (stand-in for Demo - Haftarah), K'doshim triennial yr 3 Moroccan, Ha'azinu haftarah; all 8 size-match | output/observed |
+| 2026-12-10 | door #52354 batch-qa9 | shots/qa9/: picker shots, "-year" from Yom Kippur 5-Oct-2022 and from Shavuot 12-Jun-2024 | observed |
