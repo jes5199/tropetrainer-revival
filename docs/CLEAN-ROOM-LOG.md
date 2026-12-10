@@ -175,3 +175,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52379 batch-qa12 | shots/qa12/: picker shots, option lists of Vayeishev 5-Dec-2026 and Chanukah 5-Dec-2026 rows | observed |
 | 2026-12-10 | door #52384 batch-qa13 | shots/qa13/: picker shots, "-year" from Vayeilech 1-Oct-2022 and from Israel Rosh Hashanah 26-Sep-2022; Shavuot 5-Jun-2022 option list | observed |
 | 2026-12-10 | door #52388 batch-qa14 | shots/qa14/: picker shots, option lists of T'rumah 1-Mar-2025 and Rosh Chodesh Adar 2025 | observed |
+| 2026-12-10 | door #52391 batch-83 | shots/b83/: 7 speak captures (+ .times), picker/style/top shots; items 1,2,4-7 size-match, item 3 marks equal, +9 chars | observed |
+| 2026-12-10 | door #52398 batch-qa15 | shots/qa15/: picker shots, "+year" from Rosh Hashanah 7-Sep-2021 (range unchanged, Ha'azinu 8-Oct-2022 selected) | observed |
