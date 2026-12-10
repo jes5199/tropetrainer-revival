@@ -164,3 +164,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52332 batch-qa6 | shots/qa6/: picker shots after each of 12 "-year" presses (range + selected row), Sukkot 2025 and Pesach 2025 option lists | observed |
 | 2026-12-10 | door #52340 batch-78 | shots/b78/: speak strings + .times, picker/style/top/status shots: 8 readings (Schubert, Gaster, Propis, Hungarian, Moroccan, Common), Tzav Chabad haftarah via 19-Mar-2022; all 8 size-match | output/observed |
 | 2026-12-10 | door #52341 batch-qa7 | shots/qa7/: picker shots, Yom Kippur 12-Oct-2024 selected then one "-year" press | observed |
+| 2026-12-10 | door #52346 batch-79 | shots/b79/: speak strings + .times, picker/style/top/status shots: 7 Shabbat afternoons (Propis, Binder Mod 2, Kreinces, Rosowsky, Common x3) + haftarot (Eliot Vogel, Chabad); all 9 size-match | output/observed |
+| 2026-12-10 | door #52349 batch-qa8 | shots/qa8/: picker shots, "-year" from Yom Kippur 25-Sep-2023 and from Pesach 16-Apr-2022 | observed |
