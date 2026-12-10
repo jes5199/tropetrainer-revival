@@ -152,3 +152,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-09 | door #52201 divine-names L1 | 24 speak strings (3 Torah verses + Ps 68:21 x 6 accents), style/dialog/status/staff shots, accent-persistence shots (shots/dn1) | observed/output |
 | 2026-12-09 | door #52210 batch 72 | 2 whole-reading speak strings (Tazria, Chukkat+Balak, Moroccan), picker/tab/style shots (shots/b72) | observed/output |
 | 2026-12-10 | door #52238 batch 73 | 4 whole-reading speak strings, picker/tab/style shots (shots/b73) | observed/output |
+| 2026-12-10 | door #52271 batch qa1 | 2 one-verse speak strings (Isa 29:18, 1Sa 11:1), dialog/style shots (shots/qa1) | observed/output |
