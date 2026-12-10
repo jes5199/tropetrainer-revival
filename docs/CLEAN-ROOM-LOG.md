@@ -162,3 +162,5 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52328 batch-qa5 | shots/qa5/: Tehillim by Chapter Ps 25 (Syrian) speak string + .times, picker/style/top shots | output/observed |
 | 2026-12-10 | door #52331 batch-77 | shots/b77/: speak strings + .times, picker/style/top/status shots: T'rumah Shlishi-at-25:31 (Moroccan), Simchat Torah-Israel haftarah + Sh'mot afternoon (Gaster), Sh'mot Sephardim haftarah (Rosowsky), Noach Sephardim haftarah (Common); 3 size-match, item 2 -7 chars, item 4 +1 mark/+30 chars | output/observed |
 | 2026-12-10 | door #52332 batch-qa6 | shots/qa6/: picker shots after each of 12 "-year" presses (range + selected row), Sukkot 2025 and Pesach 2025 option lists | observed |
+| 2026-12-10 | door #52340 batch-78 | shots/b78/: speak strings + .times, picker/style/top/status shots: 8 readings (Schubert, Gaster, Propis, Hungarian, Moroccan, Common), Tzav Chabad haftarah via 19-Mar-2022; all 8 size-match | output/observed |
+| 2026-12-10 | door #52341 batch-qa7 | shots/qa7/: picker shots, Yom Kippur 12-Oct-2024 selected then one "-year" press | observed |
