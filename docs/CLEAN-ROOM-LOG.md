@@ -173,3 +173,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52371 batch-82 | shots/b82/: speak strings + .times, picker/style/top/status shots: Mishpatim tri1 Moroccan, T'rumah aft Common, Ha'azinu tri1 Common, Sh'mini Atzeret 2028 RA opt 2 Moroccan, Ps 35 Syrian; all 5 size-match | output/observed |
 | 2026-12-10 | door #52373 batch-qa11 | shots/qa11/: picker shots, "-year" from Fast of Gedalia 28-Sep-2022; Shavuot 2-Jun-2025 option list; fresh 3x "-year" selected row | observed |
 | 2026-12-10 | door #52379 batch-qa12 | shots/qa12/: picker shots, option lists of Vayeishev 5-Dec-2026 and Chanukah 5-Dec-2026 rows | observed |
+| 2026-12-10 | door #52384 batch-qa13 | shots/qa13/: picker shots, "-year" from Vayeilech 1-Oct-2022 and from Israel Rosh Hashanah 26-Sep-2022; Shavuot 5-Jun-2022 option list | observed |
