@@ -183,3 +183,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52437 batch-87 | shots/b87/: 1 speak capture (+ .times), picker/style/top shots; size-match | observed |
 | 2026-12-11 | door #52452 batch-88 | shots/b88/: 8 speak captures (+ .times), picker/style/top shots; items 1-7 size-match, item 8 custom EXO20:12-14 0..152/5,869 | observed |
 | 2026-12-11 | door #52456 batch-89 | shots/b89/: 6 whole HiHoliday speak captures (+ .times), option-list picker shots, style/top shots | observed |
+| 2026-12-11 | door #52464 batch-90 | shots/b90/: 5 speak captures (+ .times), picker/style/top shots; all 5 size-match | observed |
