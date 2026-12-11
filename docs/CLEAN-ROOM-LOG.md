@@ -192,3 +192,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52505 batch-95 | shots/b95/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
 | 2026-12-11 | door #52512 b86 control | shots/b86/control/: the discarded b86-5 Tzav capture (byte-identical to b95-3) + its shots | observed |
 | 2026-12-11 | door #52510 batch-96 | shots/b96/: 7 speak captures (+ .times), picker/style/top shots; 5 size-match, item 4 0..1142/44,466 vs 0..1141/44,435, item 5 +9 chars | observed |
+| 2026-12-11 | door #52516 batch-97 | shots/b97/: 2 speak captures (+ .times), picker/style/top shots; item 2 size-match, item 1 0..5118/203,828 vs 0..5117/203,790 | observed |
