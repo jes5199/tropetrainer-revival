@@ -201,3 +201,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52548 batch-103 | shots/b103/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
 | 2026-12-11 | door #52551 batch-104 | shots/b104/: 4 speak captures (+ .times), picker/style/top shots; items 1,3,4 size-match, item 2 0..1807/69,397 vs 0..1809/69,471 | observed |
 | 2026-12-11 | door #52556 batch-105 | shots/b105/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
+| 2026-12-11 | door #52559 batch-106 | shots/b106/: 4 speak captures (+ .times), picker/style/top shots; items 1,2,4 size-match, item 3 0..1583/61,415 vs 0..1579/61,214 | observed |
