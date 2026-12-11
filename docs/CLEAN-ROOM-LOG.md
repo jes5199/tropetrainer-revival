@@ -196,3 +196,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52521 batch-98 | shots/b98/: 4 speak captures (+ .times), picker/style/top shots; items 2-4 size-match, item 1 0..5247/209,341 vs 0..5248/209,373 | observed |
 | 2026-12-11 | door #52524 batch-99 | shots/b99/: 4 speak captures (+ .times), picker/style/top shots; items 1,4 size-match, item 2 +9 chars, item 3 0..1262/48,725 vs 0..1261/48,688 | observed |
 | 2026-12-11 | door #52531 batch-100 | shots/b100/: 2 speak captures (+ .times), picker/style/top shots; both size-match | observed |
+| 2026-12-11 | door #52536 batch-101 | shots/b101/: 4 speak captures (+ .times), picker/style/top shots; items 1,3,4 size-match, item 2 0..2232/86,744 vs 0..2234/86,812 | observed |
