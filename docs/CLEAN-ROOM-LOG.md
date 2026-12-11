@@ -178,3 +178,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52391 batch-83 | shots/b83/: 7 speak captures (+ .times), picker/style/top shots; items 1,2,4-7 size-match, item 3 marks equal, +9 chars | observed |
 | 2026-12-10 | door #52398 batch-qa15 | shots/qa15/: picker shots, "+year" from Rosh Hashanah 7-Sep-2021 (range unchanged, Ha'azinu 8-Oct-2022 selected) | observed |
 | 2026-12-11 | door #52411 batch-84 | shots/b84/: 7 speak captures (+ .times), picker/style/top shots; all 7 size-match | observed |
+| 2026-12-11 | door #52418 batch-85 | shots/b85/: 4 speak captures (+ .times), picker/style/top shots; items 1,3,4 size-match, item 2 0..933/36,153 vs call 0..932/36,120 | observed |
