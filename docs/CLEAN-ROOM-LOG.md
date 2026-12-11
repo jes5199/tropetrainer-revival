@@ -190,3 +190,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52487 batch-93 | shots/b93/: 4 speak captures (+ .times), picker/style/top shots; items 2-4 size-match, item 1 0..4474/179,024 vs call 0..4475/179,054 | observed |
 | 2026-12-11 | door #52500 batch-94 | shots/b94/: 4 speak captures (+ .times), picker/style/top shots; all 4 size-match | observed |
 | 2026-12-11 | door #52505 batch-95 | shots/b95/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
+| 2026-12-11 | door #52512 b86 control | shots/b86/control/: the discarded b86-5 Tzav capture (byte-identical to b95-3) + its shots | observed |
