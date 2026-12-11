@@ -177,3 +177,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-10 | door #52388 batch-qa14 | shots/qa14/: picker shots, option lists of T'rumah 1-Mar-2025 and Rosh Chodesh Adar 2025 | observed |
 | 2026-12-10 | door #52391 batch-83 | shots/b83/: 7 speak captures (+ .times), picker/style/top shots; items 1,2,4-7 size-match, item 3 marks equal, +9 chars | observed |
 | 2026-12-10 | door #52398 batch-qa15 | shots/qa15/: picker shots, "+year" from Rosh Hashanah 7-Sep-2021 (range unchanged, Ha'azinu 8-Oct-2022 selected) | observed |
+| 2026-12-11 | door #52411 batch-84 | shots/b84/: 7 speak captures (+ .times), picker/style/top shots; all 7 size-match | observed |
