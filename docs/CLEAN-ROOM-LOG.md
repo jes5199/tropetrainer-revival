@@ -188,3 +188,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52474 batch-92 | shots/b92/: 5 speak captures (+ .times), picker/style/top shots; all 5 size-match | observed |
 | 2026-12-11 | door #52481/#52484 QA16 | shots/qa16/: picker shots, list ends with fake clock (4 ranges), Mattot+Masei 2025 haftarah names, Holidays list scan (no Demo row) | observed |
 | 2026-12-11 | door #52487 batch-93 | shots/b93/: 4 speak captures (+ .times), picker/style/top shots; items 2-4 size-match, item 1 0..4474/179,024 vs call 0..4475/179,054 | observed |
+| 2026-12-11 | door #52500 batch-94 | shots/b94/: 4 speak captures (+ .times), picker/style/top shots; all 4 size-match | observed |
