@@ -185,3 +185,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52456 batch-89 | shots/b89/: 6 whole HiHoliday speak captures (+ .times), option-list picker shots, style/top shots | observed |
 | 2026-12-11 | door #52464 batch-90 | shots/b90/: 5 speak captures (+ .times), picker/style/top shots; all 5 size-match | observed |
 | 2026-12-11 | door #52471 batch-91 | shots/b91/: 7 speak captures (+ .times), picker/style/top shots; all 7 size-match | observed |
+| 2026-12-11 | door #52474 batch-92 | shots/b92/: 5 speak captures (+ .times), picker/style/top shots; all 5 size-match | observed |
