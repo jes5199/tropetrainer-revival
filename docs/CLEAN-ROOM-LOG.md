@@ -211,3 +211,6 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52591 batch-110 | shots/b110/: 2 speak captures (+ .times), picker/style/top shots; both size-match | observed |
 | 2026-12-12 | door #52598 batch-111b | shots/b111b/: 1 custom one-verse speak capture (+ .times), dialog/style shots; NUM11:26 Casablanca 0..116/4,363 | observed |
 | 2026-12-12 | door #52606 batch-112 | shots/b112/: 1 speak capture (+ .times), picker/style/top shots; Nasso Moroccan size-match 0..8060/322,342 | observed |
+| 2026-12-12 | door #52594 batch-111 | shots/b111/: 5 speak captures (+ .times), picker/style/top/after-play shots; items 2-4 size-match; item 1 YK 2028 Reform-Holiday plays only tabs 1-3 (0..739/27,702, 1 call in 1,200 s, status DEU 30:4) vs call 0..1987/75,697; tab-4 run inconclusive | observed |
+| 2026-12-12 | door #52595 batch-111a | shots/b111a/: ISA10:31 custom Haftarah type, Common 0..23/1,006; wrong-chapter attempts discarded, not sent | observed |
+| 2026-12-12 | door #52603 batch-111c | shots/b111c/: 3 custom 2KI5:18 / 5:17-18 captures (Common, Spiro), Haftarah-type chapter-list shots, text-pane NA crop | observed |
