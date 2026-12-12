@@ -215,3 +215,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52595 batch-111a | shots/b111a/: ISA10:31 custom Haftarah type, Common 0..23/1,006; wrong-chapter attempts discarded, not sent | observed |
 | 2026-12-12 | door #52603 batch-111c | shots/b111c/: 3 custom 2KI5:18 / 5:17-18 captures (Common, Spiro), Haftarah-type chapter-list shots, text-pane NA crop | observed |
 | 2026-12-12 | door #52677/#52626 b111 tab probe + Isaiah 66 | shots/b111/tabprobe/ (tab-click shots: Sheini selectable, R'vi'i/Chamishi not); shots/b111c/isaiah66/ (Haftarah-type verse list for Isa 66 ends at 24) | observed |
+| 2026-12-12 | door #52613 batch-113 | shots/b113/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
