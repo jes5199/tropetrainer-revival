@@ -225,3 +225,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52767 batch-118a | shots/b118a/: 2 one-verse custom captures (+ .times), dialog/style/status shots, Jeremiah chapter list; DEU28:28 0..29/1,256, JER46:9 0..63/2,491 | observed |
 | 2026-12-12 | door #52761 batch-119 | shots/b119/: 2 speak captures (+ .times), picker/style/top shots; YK 2026 Reform Alt.-Holiday Binder HiHol (whole, to DEU30:20) and Sukkot 2028 Kohelet Spiro; both size-match | observed |
 | 2026-12-12 | door #52777 tt-l1x3 | shots/tt-l1x3-chlists/: Haftarah-type Custom dialog Starting chapter lists for Ezekiel and Judges (screenshots) | observed |
+| 2026-12-12 | door #52779 batch-120 | shots/b120/: 2 speak captures (+ .times), picker/style/top shots; Vayeira tri2 Binder Mod 2 DIFFERS (0..3368/131,927 vs call 0..3366/131,865); Ki Tavo Yerushalmi size-match | observed |
