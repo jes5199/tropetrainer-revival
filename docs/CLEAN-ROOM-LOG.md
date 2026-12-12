@@ -206,3 +206,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52566 batch-106b | shots/b106b/: 2 custom one-verse speak captures (+ .times), dialog/style shots; GEN37:25 0..94/3,652, DEU31:25 0..35/1,493 | observed |
 | 2026-12-11 | door #52571 batch-107 | shots/b107/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
 | 2026-12-12 | door #52576 batch-108 | shots/b108/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match (item 3 recaptured after a date-rollover row shift; first attempt discarded, not sent) | observed |
+| 2026-12-12 | door #52581 batch-108a | shots/b108a/: 2 custom (Haftarah type) one-verse speak captures (+ .times), dialog/style shots; 1KI2:37 0..57/2,280, MIC7:15 0..24/1,099 | observed |
