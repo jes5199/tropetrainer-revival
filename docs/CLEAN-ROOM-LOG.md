@@ -210,3 +210,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52586 batch-109 | shots/b109/: 2 speak captures (+ .times), picker/style/top shots; item 2 size-match, item 1 marks equal +32 chars (266,646 vs 266,614); a wrong-row R'eh attempt was discarded, not sent | observed |
 | 2026-12-12 | door #52591 batch-110 | shots/b110/: 2 speak captures (+ .times), picker/style/top shots; both size-match | observed |
 | 2026-12-12 | door #52598 batch-111b | shots/b111b/: 1 custom one-verse speak capture (+ .times), dialog/style shots; NUM11:26 Casablanca 0..116/4,363 | observed |
+| 2026-12-12 | door #52606 batch-112 | shots/b112/: 1 speak capture (+ .times), picker/style/top shots; Nasso Moroccan size-match 0..8060/322,342 | observed |
