@@ -222,3 +222,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52711 batch-116a | shots/b116a/: YK Shacharit-Some Sephardim tab/Details shots, 1 speak capture (+ .times; 0..1527/58,559, Shishi LEV16:19-34 skipped), tab-click probe shots | observed |
 | 2026-12-12 | door #52722 batch-117 | shots/b117/: 2 speak captures (+ .times), picker/style/top shots; Simchat Torah Some Sephardim N.Schwartz, Ki Tissa tri3 Common; both size-match | observed |
 | 2026-12-12 | door #52743 batch-118 | shots/b118/: 2 speak captures (+ .times), picker/style/top shots; R'eh tri2 Aleppo size-match; Vayeira tri2 Rosowsky DIFFERS (0..3458/134,994 vs call 0..3455/134,898) | observed |
+| 2026-12-12 | door #52767 batch-118a | shots/b118a/: 2 one-verse custom captures (+ .times), dialog/style/status shots, Jeremiah chapter list; DEU28:28 0..29/1,256, JER46:9 0..63/2,491 | observed |
