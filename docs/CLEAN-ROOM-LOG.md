@@ -207,3 +207,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-11 | door #52571 batch-107 | shots/b107/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
 | 2026-12-12 | door #52576 batch-108 | shots/b108/: 3 speak captures (+ .times), picker/style/top shots; all 3 size-match (item 3 recaptured after a date-rollover row shift; first attempt discarded, not sent) | observed |
 | 2026-12-12 | door #52581 batch-108a | shots/b108a/: 2 custom (Haftarah type) one-verse speak captures (+ .times), dialog/style shots; 1KI2:37 0..57/2,280, MIC7:15 0..24/1,099 | observed |
+| 2026-12-12 | door #52586 batch-109 | shots/b109/: 2 speak captures (+ .times), picker/style/top shots; item 2 size-match, item 1 marks equal +32 chars (266,646 vs 266,614); a wrong-row R'eh attempt was discarded, not sent | observed |
