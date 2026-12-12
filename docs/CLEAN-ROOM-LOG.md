@@ -219,3 +219,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52697 batch-114 | shots/b114/: 3 triennial speak captures (+ .times), picker/style/top shots; all 3 size-match | observed |
 | 2026-12-12 | door #52700 batch-115 | shots/b115/: 2 speak captures (+ .times), picker/style/top shots; both size-match | observed |
 | 2026-12-12 | door #52705 batch-116 | shots/b116/: 1 speak capture (+ .times), picker/style/top shots; Pinchas Shabbat Moroccan size-match 0..7447/296,625 | observed |
+| 2026-12-12 | door #52711 batch-116a | shots/b116a/: YK Shacharit-Some Sephardim tab/Details shots, 1 speak capture (+ .times; 0..1527/58,559, Shishi LEV16:19-34 skipped), tab-click probe shots | observed |
