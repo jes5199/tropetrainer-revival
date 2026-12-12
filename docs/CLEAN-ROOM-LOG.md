@@ -221,3 +221,4 @@ Not sent (ours, RE-derived, not app data): `data/tropedef-table.json`, `data/pho
 | 2026-12-12 | door #52705 batch-116 | shots/b116/: 1 speak capture (+ .times), picker/style/top shots; Pinchas Shabbat Moroccan size-match 0..7447/296,625 | observed |
 | 2026-12-12 | door #52711 batch-116a | shots/b116a/: YK Shacharit-Some Sephardim tab/Details shots, 1 speak capture (+ .times; 0..1527/58,559, Shishi LEV16:19-34 skipped), tab-click probe shots | observed |
 | 2026-12-12 | door #52722 batch-117 | shots/b117/: 2 speak captures (+ .times), picker/style/top shots; Simchat Torah Some Sephardim N.Schwartz, Ki Tissa tri3 Common; both size-match | observed |
+| 2026-12-12 | door #52743 batch-118 | shots/b118/: 2 speak captures (+ .times), picker/style/top shots; R'eh tri2 Aleppo size-match; Vayeira tri2 Rosowsky DIFFERS (0..3458/134,994 vs call 0..3455/134,898) | observed |
