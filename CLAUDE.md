@@ -80,7 +80,7 @@ activation server as root (`cd /harness && python3 -u universal-server.py --seri
 /usr/local/bin from the noble alsa-utils deb (`~/tropetrainer-box/dl/alsa/`). `midilog.sh NAME` logs 14:0 with wall-clock
 stamps to wine/midi/NAME.log; `mark.sh NAME label` appends markers. **Gotcha:** Wine's MIDI driver connects at app launch
 to the first writable port it finds — if an aseqdump is already running, Wine connects straight to it (not to 14:0);
-run exactly one logger, started before the app. Old container kept stopped as `trope-box-old` (tropewine:2).
+run exactly one logger, started before the app. The old fallback container `trope-box-old` no longer exists, and the tags tropewine:1/:2 were removed 2026-12-19 (boss #53830). :2's image survives untagged as the parent of :3, so this freed ~0 MB.
 
 ### Tefillah Trainer 2.1 (added 2026-12-04, boss #50946)
 Source: archive.org `tefillahtrainer-2.1-r056-cdr` (ISO md5 f4a5f91d…, verified; ISO deleted, extracted disc files in
